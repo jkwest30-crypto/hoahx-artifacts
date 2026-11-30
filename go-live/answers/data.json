@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-11-30",
  "groups": [],
  "cards": [],
  "answered": [
@@ -3106,7 +3106,7 @@
    ],
    "answer": "agree",
    "rec": "Dan is the named recipient of production alerts, by email and text, with Rustin as the backup, and a one-page \"when this fires\" note: what to check, when to call Jacob, how to pause payments. Jacob is copied through launch and the thirty days after. Say so if it should be the other way round.",
-   "build": "Dan is the named recipient of production alerts, by email and text, with Rustin as the backup, and a one-page \"when this fires\" note: what to check, when to call Jacob, how to pause payments. Jacob is copied through launch and the thirty days after. Say so if it should be the other way round.",
+   "build": "Production alerts go to Jacob only for now, by email and text; Dan's and Rustin's alert emails are switched off. Jacob calls the owners if an alert needs them. Looked at again at launch plus 30 days. (Your answer of October 2, Dan as the named recipient with Rustin as the backup and Jacob copied, is kept here as what you chose then.)",
    "answeredOn": "2026-10-02",
    "acceptedOn": "2026-10-03",
    "status": "planned"
