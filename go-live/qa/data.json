@@ -354,6 +354,22 @@
    "twoStep": false
   },
   {
+   "handle": "president-walk-totp",
+   "name": "Rowan Ashcroft",
+   "roleLabel": "President",
+   "where": "Quail Run",
+   "opening": "President and billing Account Owner of a community whose trial has ended (secret in totp-secrets.json); buys the plan in the subscription billing walk (I-015). Staging walk only",
+   "twoStep": true
+  },
+  {
+   "handle": "homeowner-walk",
+   "name": "Tessa Moreland",
+   "roleLabel": "Homeowner",
+   "where": "Quail Run, 4 Quail Run Drive",
+   "opening": "Owes nothing; keeps payments and documents while the board is read-only in the walk",
+   "twoStep": false
+  },
+  {
    "handle": "s1-fresh",
    "name": "Kira Novak",
    "roleLabel": "Board Member",
@@ -5394,8 +5410,207 @@
    ],
    "added": "2026-11-19",
    "reviewed": "2026-11-19"
+  },
+  {
+   "id": "QA-092",
+   "title": "The president cancels a homeowner's paid clubhouse booking, picks a reason, and the whole amount goes back to the card through the real payment processor",
+   "feature": "refunds",
+   "task": "CB65",
+   "decisions": [
+    "D-403"
+   ],
+   "whyManual": "third-party",
+   "whyManualNote": "The money goes back through NMI's payment sandbox, the real processor's test service: the automated tests use a stand-in for the payment processor, so only a person on the test site can see that a real paid booking, cancelled by staff, comes back as \"Returned\" and not as a refund owed.",
+   "env": "staging",
+   "start": "/my-clubhouse",
+   "accounts": [
+    "homeowner-owes",
+    "president"
+   ],
+   "device": "any",
+   "minutes": 15,
+   "precondition": "Before the run, Jacob has switched booking payments on for Cedar Hollow's test site, has switched the automatic return of booking payments on, and has given one amenity a booking fee and a deposit; ask him which amenity. That amenity must confirm bookings right away, without the staff's approval. If the booking shows \"Pending\" in step 4, record Blocked. If the payment window in step 3 says \"Online payments are not yet available for this community\", or the booking is confirmed with no payment window, record Blocked. If the card fields never appear, the payment sandbox is down: record Blocked, not Fail. If the line in step 7 says the money \"is owed back\" and the button reads \"Cancel the booking\", the automatic return is off: record Blocked. The calendar needs a free hour at least a week ahead; if none is free, record Blocked.",
+   "steps": [
+    {
+     "do": "As the homeowner: sign in as Jordan Pryce and choose \"My Amenities\" in the menu (on a phone, \"More\" first). Among the spaces at the top of the \"Explore spaces\" tab, press the amenity Jacob named.",
+     "see": "The heading reads \"Book the\" and the amenity's name, with \"Select Date\" and a calendar below it."
+    },
+    {
+     "do": "As the homeowner: under \"Select Date\" choose a day at least a week ahead, under \"Select Time\" choose a start and an end one hour apart at a free time, type \"Hands-on check: staff cancel\" in \"Event Name\" and 2 in \"Number of Attendees\", then press \"Confirm reservation\".",
+     "see": "A window titled \"Pay for your booking\" opens. It lists \"Booking fee\", \"Deposit\" and \"Total\" with amounts. Write down the amount on the line \"Total\"."
+    },
+    {
+     "do": "As the homeowner: type the sandbox test card number, its expiry date, security code and ZIP code (they are on the account panel) into the card fields and press the button that reads \"Pay\" followed by the Total (for example \"Pay $75.00\").",
+     "see": "The window closes and the message \"Payment received. Your booking is paid.\" appears for a few seconds."
+    },
+    {
+     "do": "As the homeowner: open the \"My reservations\" tab and find \"Hands-on check: staff cancel\" under \"Upcoming\" in \"My Bookings\". Then sign out.",
+     "see": "The booking is listed with \"Approved\" and the chip \"Paid\"."
+    },
+    {
+     "do": "As the president: sign in as Dana Whitfield (password, then the two-step code) and choose \"Clubhouse Reservations\" in the menu (on a phone, \"More\" first).",
+     "see": "The page \"Clubhouse Management\" opens with the tabs \"Calendar\", \"All requests\" and \"Access history\"."
+    },
+    {
+     "do": "As the president: open the \"All requests\" tab, type \"staff cancel\" in \"Search by title or resident…\", and press the booking \"Hands-on check: staff cancel\".",
+     "see": "A window titled \"Hands-on check: staff cancel\" opens with the chip \"Paid\" and, under \"Admin Actions\", the buttons \"Mark Checked In\" and \"Cancel Reservation\"."
+    },
+    {
+     "do": "As the president: type \"Hands-on check: the room is closed for repairs\" in \"Admin Notes\", then press \"Cancel Reservation\".",
+     "see": "A box opens asking \"Why are you cancelling this paid booking?\" with a list that reads \"Pick a reason\". Under it, one line reads the Total you wrote down in step 2, followed by \"goes back to the card ending\" and the last four digits of the sandbox test card. The buttons are \"Cancel and return the money\" (greyed out until a reason is picked) and \"Keep the booking\"."
+    },
+    {
+     "do": "As the president: open the reason list.",
+     "see": "It offers exactly: \"The amenity is unavailable\", \"The booking breaks a community rule\", \"A duplicate booking\", \"The homeowner asked\" and \"Other (say why in the note)\"."
+    },
+    {
+     "do": "As the president: choose \"The amenity is unavailable\" and press \"Cancel and return the money\".",
+     "see": "The window closes. In the list, \"Hands-on check: staff cancel\" now shows \"Cancelled\" and the chip \"Returned\". It does not show \"Refund owed\"."
+    },
+    {
+     "do": "As the president: press the booking again to open it.",
+     "see": "The window shows the chip \"Returned\" and the line \"<the Total from step 2> returned to the card or account the resident paid with.\" The \"Admin Notes\" part shows your note, and the actions read \"This reservation is cancelled.\" There is no \"Try the return again\" button."
+    },
+    {
+     "do": "As the president: sign out. As the homeowner: sign in as Jordan Pryce again, choose \"My Amenities\", open the \"My reservations\" tab and press \"Hands-on check: staff cancel\".",
+     "see": "The booking shows \"Cancelled\" and the chip \"Returned\", with the line \"<the Total from step 2> returned to the card or account it was paid with.\" There is no button to pay or to cancel."
+    }
+   ],
+   "lookFor": [
+    "Before you confirmed, could you tell exactly how much would go back and to which card?",
+    "Is it clear to the homeowner, from the booking alone, that the booking was cancelled and that the whole amount came back?"
+   ],
+   "reset": "The booking stays cancelled and returned on Jordan Pryce's account, and the payment stays voided (or refunded, if it had settled) at the payment sandbox, until the next reset of the test accounts. Run \"The homeowner gets an e-mail the next morning…\" (the card after this one) the next morning, before the reset.",
+   "complements": [
+    "tests/unit/booking-returns.test.js",
+    "tests/unit/reservation-staff-end-confirm.test.tsx",
+    "tests/integration/amenity-booking-charge.test.ts",
+    "tests/ui/homeowner/homeowner-amenity-booking.spec.ts"
+   ],
+   "added": "2026-11-30",
+   "reviewed": "2026-11-30"
+  },
+  {
+   "id": "QA-093",
+   "title": "The homeowner gets an e-mail the next morning saying the staff cancelled the booking, with the president's note and the amount that goes back to the card",
+   "feature": "refunds",
+   "task": "CB65",
+   "decisions": [
+    "D-403"
+   ],
+   "whyManual": "third-party",
+   "whyManualNote": "The notice is a real e-mail sent through HOA HX's e-mail service by the morning job (08:00, Denver time); the automated tests check its words with no e-mail sent. The time is produced by the next run: this card is finished the morning after \"The president cancels a homeowner's paid clubhouse booking…\".",
+   "env": "staging",
+   "start": "/my-clubhouse",
+   "accounts": [
+    "homeowner-owes"
+   ],
+   "device": "phone",
+   "minutes": 6,
+   "precondition": "The card \"The president cancels a homeowner's paid clubhouse booking, picks a reason, and the whole amount goes back to the card through the real payment processor\" passed yesterday, after the last reset of the test accounts, and the test accounts have not been reset since. You have the Total it wrote down. If someone else ran that card, ask them for it, or read it at step 4 from the line \"… returned to the card or account it was paid with.\" and compare it with step 3 there. Before this morning, the person who looks after the test site has switched reservation reminders on for the test site and pointed Jordan Pryce's address at an inbox you can read on your phone; ask Jacob which inbox, and if that is not so, record Blocked. Start after 8:30 in the morning, Denver time. If the e-mail service itself is down, record Blocked, not Fail.",
+   "steps": [
+    {
+     "do": "On the phone, open the inbox Jacob set up for Jordan Pryce (look in spam too).",
+     "see": "Exactly one e-mail about the booking has arrived, in the inbox and not in spam. Its subject starts \"Your reservation at\", names the amenity and the booking's day, and ends \"was cancelled — Cedar Hollow\"."
+    },
+    {
+     "do": "Open the e-mail and read it.",
+     "see": "It starts \"Cedar Hollow's staff cancelled your reservation \"Hands-on check: staff cancel\"\" and gives the amenity, the day and the hours. It then reads: Their note: \"Hands-on check: the room is closed for repairs\"."
+    },
+    {
+     "do": "Read the sentence about the money.",
+     "see": "It reads \"The <the Total you wrote down> you paid is being\", then either \"refunded to the card you paid with\" or \"released back to the card you paid with\", and says how long it may take to show. It then says \"Nothing else is needed from you.\""
+    },
+    {
+     "do": "Tap \"Open My Reservations\" in the e-mail (sign in as Jordan Pryce if asked).",
+     "see": "HOA HX opens on the booking \"Hands-on check: staff cancel\", or on \"My Bookings\" where it is listed, with \"Cancelled\" and the chip \"Returned\"."
+    },
+    {
+     "do": "Choose \"Notifications\" in the menu (on a phone, \"More\" first).",
+     "see": "One notice with the same title as the e-mail is listed, and not a second one."
+    }
+   ],
+   "lookFor": [
+    "Would a homeowner know from the e-mail alone how much comes back, to which card, and that they have nothing to do?",
+    "Does the sender name read as HOA HX or the community, not a test name or a stranger's address?",
+    "Does the sentence about the money match what happened (the whole amount, back to the card)?"
+   ],
+   "reset": "The e-mail and the notice stay where they are; the next reset of the test accounts clears the notice and the booking.",
+   "complements": [
+    "tests/unit/reservation-reminders.test.js",
+    "tests/ui/homeowner/homeowner-reservation-reminders.spec.ts"
+   ],
+   "added": "2026-11-30",
+   "reviewed": "2026-11-30"
+  },
+  {
+   "id": "QA-094",
+   "title": "The president takes a 2,000-row spreadsheet through the import on an iPhone, and every step and list stays quick",
+   "feature": "import",
+   "task": "CB68",
+   "decisions": [],
+   "whyManual": "real-device",
+   "whyManualNote": "How a 2,000-row file feels on a real iPhone (Safari's own engine, a phone's processor, the rows read in pages while you scroll and search) is not what a desktop browser narrowed to phone width shows.",
+   "env": "staging",
+   "start": "/properties/import",
+   "accounts": [
+    "president"
+   ],
+   "device": "iphone",
+   "minutes": 15,
+   "precondition": "A spreadsheet made on a computer in Excel or Numbers and saved to the iPhone (Files or iCloud Drive) as .xlsx or .csv: a header row with \"Address\", \"Owner\" and \"Balance\", then 2,000 rows filled down: the address \"1 Test Lane\" to \"2000 Test Lane\", the owner \"Test Owner 1\" to \"Test Owner 2000\", and 100 as every balance. No empty cells. Use Safari. If the page after you choose the file shows a note that starts \"One match was suggested from its heading\" or contains \"matches were suggested from their headings\", the Assistant is switched on and the matches will differ from this card: record Blocked. If the test site is down, record Blocked. Throughout, if a step takes more than about two seconds to appear after your tap, or the page stops scrolling or answering for a moment, record Fail and say which step.",
+   "steps": [
+    {
+     "do": "On the iPhone, sign in as Dana Whitfield (password, then the two-step code) then tap \"More\" at the bottom of the screen and tap \"Import a Spreadsheet\".",
+     "see": "The page \"Import a Spreadsheet\" opens with a button \"Import a spreadsheet\"."
+    },
+    {
+     "do": "Tap \"Import a spreadsheet\", then \"Choose a file\", and pick your 2,000-row file.",
+     "see": "Within about ten seconds the step \"Match columns\" opens and the line above the button reads \"3 of 3 columns matched\"."
+    },
+    {
+     "do": "Tap \"Continue to check rows\".",
+     "see": "The step \"Check the rows\" opens, reading \"2000 rows read. Nothing is left that would stop the import.\" The count under \"Ready to go in\" reads 2,000 (or 2000), and a notice says \"Every row can go in\"."
+    },
+    {
+     "do": "Tap the filter \"Ready\" and scroll to the bottom of the list.",
+     "see": "Each row is a card, not a table. Under the cards a line reads \"Showing 50 of 2,000 rows\" and a button reads \"Show 50 more\"."
+    },
+    {
+     "do": "Tap \"Show 50 more\" three times, scrolling down each time.",
+     "see": "Each tap adds 50 cards right away, starting at the first new row, and the line reads \"Showing 200 of 2,000 rows\" after the third tap. Scrolling stays smooth."
+    },
+    {
+     "do": "Tap \"Search rows\" at the top of the list and type \"Test Owner 1999\".",
+     "see": "The list narrows to one card, \"Row 2000\" (the heading row is row 1), with \"1999 Test Lane\", while you type and with no pause. The keyboard does not cover the card."
+    },
+    {
+     "do": "Clear the search and tap \"Continue to opening balances\".",
+     "see": "The step \"Opening balances\" opens within about a second, with a total of $200,000.00 and a notice that starts \"Waiting for Nadia Adeyemi\"."
+    },
+    {
+     "do": "Scroll to \"Every home's opening balance (2000)\" (it may read 2,000) and tap \"Search rows\" in that section; type \"1500 Test\".",
+     "see": "One home is listed, \"1500 Test Lane\", with $100.00."
+    },
+    {
+     "do": "Clear the search, scroll to the bottom of that list, and tap \"Show 50 more\".",
+     "see": "The line under the list changes from \"Showing 50 of 2,000 rows\" to \"Showing 100 of 2,000 rows\" right away."
+    }
+   ],
+   "lookFor": [
+    "Did every step and every tap answer within about a second, with no freeze or blank screen?",
+    "Could you always tell how many rows you were looking at and how to see more?",
+    "Was the phone still easy to use (no heat, no lag in scrolling) by the end?"
+   ],
+   "reset": "The import waits on the treasurer on the list \"Imports not finished yet\" until the next reset of the test accounts; nothing is approved and no home is created. Nadia Adeyemi gets the usual notice that an import is waiting.",
+   "complements": [
+    "tests/ui/president/president-community-import.spec.ts",
+    "tests/unit/community-import-chunked.test.js"
+   ],
+   "added": "2026-11-30",
+   "reviewed": "2026-11-30"
   }
  ],
- "build": "586101dcd",
- "generated": "2026-11-23T12:57:08.732Z"
+ "build": "32b7a7e11",
+ "generated": "2026-11-30T11:07:02.399Z"
 }
