@@ -1,5 +1,5 @@
 {
- "updated": "2026-10-17",
+ "updated": "2026-12-01",
  "drive": "https://drive.google.com/drive/folders/1yrLpnPhmn8mZ3bE-DEwZ5RO2fRRCWaxe",
  "waiting": [
   {
@@ -198,12 +198,6 @@
        "d": "Colours, type, and every component with live examples.",
        "href": "https://hoahx.netlify.app/#/design-system",
        "by": "Tenyson"
-      },
-      {
-       "k": "page",
-       "t": "Design reference",
-       "d": "The tokens, components and layout rules the screens follow.",
-       "href": "https://hoahx-requirements.netlify.app/design/"
       }
      ]
     },
