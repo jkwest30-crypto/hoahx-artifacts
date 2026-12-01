@@ -1,7 +1,7 @@
 {
- "run": "2026-11-30",
- "title": "Run 2026-11-30 · the gate (stopped: nothing spawns until you press Send)",
- "previous_run": "2026-11-28",
+ "run": "2026-12-01",
+ "title": "Run 2026-12-01 · the gate (stopped: nothing spawns until you press Send)",
+ "previous_run": "2026-11-30",
  "sections": [
   {
    "name": "Run status",
@@ -11,245 +11,226 @@
      "id": "Stopped at the gate",
      "item": "Run stopped at the gate: nothing spawns until you press Send",
      "rec": "Nothing to answer here; answer the rows below, then press Send",
-     "why": "you started this run with the stop-at-the-gate switch, so intake and the plan are done and everything else waits",
+     "why": "you started this run at 01:15 with the stop-at-the-gate switch, so intake and the plan are done and everything else waits",
      "kind": "For your information (nothing to answer)",
      "details": {
       "ask": "Nothing to answer on this row.",
       "who": "Nobody decides; this is for your information.",
-      "background": "Intake and the plan ran. No lane, no landing and no publish has started. After your Send the run reads your answers, writes the briefs and starts the lanes you approved. A reply of 'stop' ends the run with nothing built.",
+      "background": "Intake and the plan ran. No lane, no landing and no publish has started. After your Send the run reads your answers, writes the briefs and starts what you approved. A reply of 'stop' ends the run with nothing built. The window is short: the cutoff is 06:00.",
       "owners_next": "No."
      },
-     "link": "docs/launch/runs/2026-11-30/plan.md"
+     "link": "docs/launch/runs/2026-12-01/plan.md"
     },
     {
      "n": 2,
      "id": "Tonight's load",
-     "item": "Tonight's load: nothing is owed on the pace; 16.0 estimated hours are loaded in lanes and 15.3 wait in the refill queue",
+     "item": "Tonight's load: nothing is owed on the pace; 13.6 estimated hours are loaded in lanes and 10.0 wait in the refill queue",
      "rec": "Nothing to answer",
-     "why": "the work is 58 estimated hours ahead of what Monday Nov 30 (day 61 of 81) needs, so tonight is defects, staging proof and run-tooling repairs",
+     "why": "Tuesday Dec 1 is day 62 of 81 with nothing scheduled, and the work is 58 estimated hours ahead of its target lead",
      "kind": "For your information (nothing to answer)",
      "details": {
       "ask": "Nothing to answer on this row.",
       "who": "Nobody decides; this is for your information.",
-      "background": "Scheduled through day 61: 441.75 estimated hours; earned 545.75; the target lead is 46. Day 61 schedules nothing and days 62 to 81 carry nothing new, so nothing built tonight counts on the pace (your earlier ruling that unscheduled work earns no pace hours). The plan uses about 19 of the 34 weekly usage points allowed while ahead. The Work account has used 24% of its week, Other Work 23%.",
+      "background": "Need 0: 441.75 estimated hours scheduled through day 62, plus the target lead of 46, minus 545.75 earned, is minus 58.0. Nothing built tonight counts on the pace. Usage: about 14 of the 34 weekly points allowed; both accounts have 66% of their week left. The two groups the landing queue may merge tonight are both work that is already built, so the short window goes to landing, reviews and the wrap.",
       "owners_next": "No."
      },
-     "link": "docs/launch/runs/2026-11-30/plan.md"
+     "link": "docs/launch/runs/2026-12-01/plan.md"
     },
     {
      "n": 3,
      "id": "Intake",
-     "item": "Intake found: the code is on dev at pull request #233 and the test site is green; no owner answers came in; the two side branches reported as lost are already on dev",
+     "item": "Intake found: the code is on dev at pull request #239 and the test site is green; no owner answers came in; five items you sent from your page are carried; December Actions spend is $0.00",
      "rec": "Nothing to answer",
-     "why": "these are the facts the plan below is built on",
+     "why": "the full intake report is one page; this is what changed since last night",
      "kind": "For your information (nothing to answer)",
      "details": {
       "ask": "Nothing to answer on this row.",
       "who": "Nobody decides; this is for your information.",
-      "background": "Dev is at commit 13d61dae7 (pull request #233, Sun Nov 29, 8:35 pm); production is unchanged. Of 46 rows carried from earlier runs, 6 were dropped as already on dev. Intake's count listed two finished side branches as lost (the project instructions' rule about Linear, and the cap on emulator slots): both have been on dev since Nov 24 and their branches are gone, so nothing lands and the wrap closes the record. The month's GitHub Actions figure was still being computed; the last reading was $104.75 of the $150 credit on Nov 28. Calendar: the HOA HX Onboarding Sync with Dan and Tenyson moved to Mon Nov 30 at 2 pm MST.",
+      "background": "Disk 69 GB free against a floor of 65: fine. The owners' page pull found 229 answers already decided and none new. NMI closed support ticket 1352946 on Nov 30 without the follow-up David Madrigal promised on Nov 24 (row 19). Sixteen leftover run-day-redesign build files (briefs and reports) were swept; the wrap lane archives them after tonight's tooling patches are applied; none waits on you. Calendar: Rustin added a Quick Sync on Wed Dec 2 at 10:00 MST and an Onboarding and Design Sync on Fri Dec 4 at 10:00 MST with Dan and Tenyson.",
       "owners_next": "No."
      },
-     "link": "docs/launch/runs/2026-11-30/intake.md"
+     "link": "docs/launch/runs/2026-12-01/intake.md"
     }
    ]
   },
   {
-   "name": "Disk",
+   "name": "Landing tonight (already built)",
    "rows": [
     {
      "n": 4,
-     "id": "Disk low",
-     "item": "The Mac has 64 GB free and the run's floor is 65 GB: let tonight's build lanes run anyway?",
-     "rec": "Send: `run anyway`",
-     "why": "it is 1 GB under the floor, tonight has four small build lanes, and intake already removed nine old work folders",
+     "id": "Landing 1",
+     "item": "Land the account lockout fixes built last night: suspending, deleting or retiring an account ends every signed-in phone, an emailed password reset refuses the old phone, and two smaller access fixes",
+     "rec": "Approve",
+     "why": "built, reviewed twice (second review passed) and ready since last night; it only waited because last night had used its two merges",
      "kind": "Your decision",
      "details": {
-      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or type your own words), then press Send at the bottom. No deadline: it waits for Send, and nothing in tonight's run starts before it.",
+      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or No, or type your own words), then press Send at the bottom. By when: before you sleep; nothing in tonight's run starts before Send, and the run's cutoff is 06:00.",
       "who": "Only you can decide this.",
-      "background": "The run refuses to start build lanes under 65 GB free because a full disk in the middle of a proof fails a group for a reason that has nothing to do with the code. A better option, if you have a minute before Send: in Finder, choose Finder, then Empty Trash, which most likely frees more than the 1 GB needed; then still send `run anyway` so the row is answered. The run reads the disk again before the landing queue's first proof and reports it to you if it has dropped further.",
-      "if_yes": "The four build lanes start after Send.",
-      "if_no": "Type `wait`: the build lanes do not start; the process lanes (staging, documents, questions, wrap) still run, and the build lanes start when you free about 2 GB and say so in chat.",
+      "background": "This is last night's access lane, draft pull request #234. It changes who stays signed in, so it is access work and lands only with your approval on record; your Approve here is that record. It still merges into dev with no conflict. The landing queue proves it, opens one group pull request with the pipeline lane (next row) and merges when the checks are green. The way back is a revert of its seven commits.",
+      "if_yes": "It lands in tonight's first group, about 90 minutes after Send; the staging lane then proves the two phone rows on the test site.",
+      "if_no": "It stays parked and is offered again tomorrow night; the opening-balances branch (two rows down) can then land without waiting for it.",
       "owners_next": "No."
      },
-     "link": "docs/launch/runs/2026-11-30/intake.md"
-    }
-   ]
-  },
-  {
-   "name": "Build lanes",
-   "rows": [
+     "link": "https://github.com/starlordhoa/hoahx/pull/234"
+    },
     {
      "n": 5,
-     "id": "Landing first",
-     "item": "Land the one finished side branch: Dan's and Rustin's alert emails stay switched off when the monitoring setup script is run again",
-     "rec": "Send: `approve`",
-     "why": "you asked for this on Nov 28, the live alert channels are already off, and without this change the next run of the script would switch them back on",
+     "id": "Landing 2",
+     "item": "Land the pipeline repairs built last night: the screen-test group that kept losing its machine is capped, and three small test fixes",
+     "rec": "Approve",
+     "why": "built and ready since last night; it changes how tests run, not which tests run",
      "kind": "Your decision",
      "details": {
-      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or type your own words), then press Send at the bottom. No deadline: it waits for Send, and nothing in tonight's run starts before it.",
+      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or No, or type your own words), then press Send at the bottom. By when: before you sleep; nothing in tonight's run starts before Send, and the run's cutoff is 06:00.",
       "who": "Only you can decide this.",
-      "background": "The branch changes the monitoring setup script, its unit test and one note in the operations runbook (21 lines added, 3 removed); nothing in the server functions, the rules or money. Its own checks pass and no independent review is owed. The landing queue merges dev into it, proves it, opens a group pull request into dev and merges on green CI. It goes with your item J-634 (record that production alerts go to Jacob only), which the documents lane records tonight.",
-      "if_yes": "The branch lands on dev tonight as the queue's first group.",
-      "if_no": "It stays parked; a later run of the monitoring script would re-enable the two channels until it lands.",
+      "background": "This is last night's pipeline lane, draft pull request #235. It rides in the first group after the account lockout fixes and merges cleanly on top of them.",
+      "if_yes": "It lands in tonight's first group.",
+      "if_no": "It stays parked for tomorrow night.",
       "owners_next": "No."
      },
-     "link": "docs/launch/side-tasks/2026-11-28/reports/alert-recipients-1.md"
+     "link": "https://github.com/starlordhoa/hoahx/pull/235"
     },
     {
      "n": 6,
-     "id": "Lane AX",
-     "item": "Access lane (1.4 estimated hours): four sign-in and role fixes, one after another, landed as one access change set",
-     "rec": "Send: `approve` (this is your word to land the four access fixes together in one night)",
-     "why": "three of them are the same gap: an ended account or a reset password still leaves a phone's sign-in working for up to an hour",
+     "id": "Lane AD",
+     "item": "Land your laptop's opening-balances work tonight, as you asked: the spreadsheet import holds opening balances as a draft a Treasurer approves before Go Live, and no dues are taken meanwhile",
+     "rec": "Approve: land it as tonight's second group, after the first group is on dev",
+     "why": "you said on Nov 30 \"I want it to go in tonights run\"; it is built, tested and its review passed, but it collides with the account lockout fixes in one reference file, so it has to go second",
      "kind": "Your decision",
      "details": {
-      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or type your own words), then press Send at the bottom. No deadline: it waits for Send, and nothing in tonight's run starts before it.",
+      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or No, or type your own words), then press Send at the bottom. By when: before you sleep; nothing in tonight's run starts before Send, and the run's cutoff is 06:00.",
       "who": "Only you can decide this.",
-      "background": "In order: (1) changing a custom role's base to the resident class is refused while someone holding it has no home (0.1). (2) Suspending, deleting or retiring an account also refuses the phone's token at once (defect F761, 0.5). (3) A password reset by emailed link also refuses a lost phone's token (defect F762, 0.5). (4) The confirm-who-you-are sheet no longer leaves a half-working sign-in after a backup code (defect F763, 0.3). Items 2 to 4 start only after tonight's architectural bug review says go for each. The standing rule is one access change per run unless you say otherwise, so this row asks for your word. Each change gets an independent review before it lands. Your approval here is also the recorded approval the landing queue needs for an access change, so it does not stop in the night to ask again.",
-      "if_yes": "The lane starts after Send and lands through the queue's second group.",
-      "if_no": "Type which to keep, for example `only F761`; the rest stay open defects for the next run.",
+      "background": "The branch is the one adopted from your second laptop (63 commits on the homeowner-money files: the import, launch readiness, payments and AutoPay scheduling). Its checks passed (integration 1,161, rules 1,347, the President's screen tests 783 with 0 failed) and its review passed. The plan checked it against tonight's other landings: it merges cleanly into dev today, but once the account lockout fixes are on dev both have added entries to the same list of server calls (docs/reference/callables.md). So a small carrier lane (AD, about 0.3 estimated hours) waits for the first group, merges dev into the branch, keeps both sets of entries, re-runs the pre-landing checks and hands it to the queue as the second group. Nothing else on the branch is changed. It is money work, so your Approve here is the approval on record. Timing: two groups need about three hours of proofs and checks; if the second is not merged by the 06:00 cutoff it lands first tomorrow night.",
+      "if_yes": "The carrier lane starts at Send; the branch lands as the second group tonight, or first tomorrow night if the clock runs out.",
+      "if_no": "It stays parked. Type `first` instead if you want it to go before the account lockout fixes: those then wait for tomorrow night.",
       "owners_next": "No."
      },
-     "link": "docs/launch/runs/2026-11-30/plan.md"
+     "link": "docs/launch/side-tasks/2026-12-01/reports/l2-draft-balances-launch-gate-1.md"
     },
     {
      "n": 7,
-     "id": "Lane HM",
-     "item": "Homeowner money lane (0.9 estimated hours): the three follow-ups left on the dues payment record fix, and one AutoPay test enrollment in the test site's seed data",
-     "rec": "Send: `approve`",
-     "why": "the follow-ups are review notes on a money fix that must be closed before the first real charge, and the seed row unblocks staging steps that have waited two runs",
-     "kind": "Your decision",
-     "details": {
-      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or type your own words), then press Send at the bottom. No deadline: it waits for Send, and nothing in tonight's run starts before it.",
-      "who": "Only you can decide this.",
-      "background": "The fix for the dues payment record saved with no version check (defect F737) landed on Nov 28 with three small follow-ups from its reviews: raise the 'could not be confirmed' alert before the error is passed on when the marker cannot be saved back (0.1); save the marker back only after a sale that left (0.2); close the short window between the second read and saving the mark (0.3). Then one AutoPay enrollment that is due on a Cedar Hollow test home is added to the test site's seed data, create-only and refused without the staging confirmation flag (0.3). An independent review runs before it lands. Nothing here touches production or a real charge.",
-      "if_yes": "The lane starts after Send and lands with the access and pipeline lanes in the second group.",
-      "if_no": "The follow-ups stay on the list of items before the first real charge.",
-      "owners_next": "No."
-     },
-     "link": "docs/launch/runs/2026-11-28/reports/HM-2.md"
-    },
-    {
-     "n": 8,
-     "id": "Lane CI",
-     "item": "Pipeline lane (1.1 estimated hours): stop the screen-test group that lost its machine four times last night, and find the cause of two tests that fail at random",
-     "rec": "Send: `approve`",
-     "why": "each lost machine re-ran CI on a group, cost Actions money and kept the queue waiting; last night's one lane needed three tries",
-     "kind": "Your decision",
-     "details": {
-      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or type your own words), then press Send at the bottom. No deadline: it waits for Send, and nothing in tonight's run starts before it.",
-      "who": "Only you can decide this.",
-      "background": "Screen-test group E lost its GitHub-hosted machine four times in run 2026-11-29. The lane reads the group's memory peak, then splits it or lightens its heaviest test file through the planner's settings (never by hand in the workflow file), 0.5. Three small notes from last night's review, 0.2. The parking screen test keeps the box it already found instead of looking it up twice, 0.1. Root cause for two tests that fail at random: a payment-preview server test and a notification screen test, 0.3. No change to which tests run.",
-      "if_yes": "The lane starts after Send and lands in the second group.",
-      "if_no": "Group E stays as it is; the queue is started with a longer CI wait as a stopgap.",
-      "owners_next": "No."
-     },
-     "link": "docs/launch/runs/2026-11-30/plan.md"
-    },
-    {
-     "n": 9,
-     "id": "Lane RD",
-     "item": "Run-tooling lane (1.9 estimated hours, the standing two-hour repair allowance): eight repairs to the run and the landing queue, staged and switched on only after the run ends",
-     "rec": "Send: `approve`",
-     "why": "last night the queue waited 14 hours for an approval it could have asked for at the start, and four sets of approved repairs are still not switched on",
-     "kind": "Your decision",
-     "details": {
-      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or type your own words), then press Send at the bottom. No deadline: it waits for Send, and nothing in tonight's run starts before it.",
-      "who": "Only you can decide this.",
-      "background": "From run 2026-11-29: the queue's CI wait counts from the start of a retry; a short run starts the keep-awake hold at its start; the queue reads a pull request's merged state before writing 'waiting' and asks for an access or money approval up front; while the only open thing is a wait on you, the fallback timer stops. Queue repairs: skip a lane that is already on dev and honour a stop; three tries on each GitHub call; pick up a group you approved after a wait. Last, every staged set of repairs (four sets since Nov 23, including the two you approved: moving the screen walk off each landing, and running rules and integration tests once at the end) is re-cut into one stack with one ordered list the orchestrator applies after the run's END line. Nothing is switched on while the queue or a lane is running. It earns nothing on the pace.",
-      "if_yes": "The lane starts after Send; the repairs take effect for the next run.",
-      "if_no": "The same stops recur and the staged repairs stay unapplied.",
-      "owners_next": "No."
-     },
-     "link": "docs/launch/runs/2026-11-30/plan.md"
-    },
-    {
-     "n": 10,
-     "id": "Process lanes",
-     "item": "Process lanes (10.7 estimated hours): intake follow-up, questions, staging, documents and the wrap",
-     "rec": "Send: `approve`",
-     "why": "these carry your answers, prove what landed on the test site, and keep your pages current",
-     "kind": "Your decision",
-     "details": {
-      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or type your own words), then press Send at the bottom. No deadline: it waits for Send, and nothing in tonight's run starts before it.",
-      "who": "Only you can decide this.",
-      "background": "Intake follow-up (1.0): records your answers, files the approved tickets, runs the architectural bug reviews. Questions (1.5): the accounting feedback of Nov 25 from Weston Minnick, a CFO and friend of the owners; it checks his two defect reports (one home showing three different balances; 6 of 14 test homes never billed) against dev and three open draft pull requests, files what is a real defect, and drafts his five priorities as candidates for after launch, never as launch work. Staging (3.4): the sandbox check that a void naming another transaction no longer cancels a good charge, the money lane's acceptance on the test site, and the oldest unrun staging steps. Documents (2.5): records your instruction that production alerts go to you only, syncs the pages you approve below, and writes hands-on check cards for the staff-cancellation refund and the spreadsheet import. Wrap (2.3): status, Build Log, the feature tracker, your page, the efficiency review and the next run's seed. Not started tonight: videos, release preparation, the weekly update (it is Monday).",
-      "if_yes": "All five start after Send.",
-      "if_no": "Type which to drop, for example `no questions lane`; the wrap and intake follow-up always run.",
-      "owners_next": "No."
-     },
-     "link": "docs/launch/runs/2026-11-30/plan.md"
-    },
-    {
-     "n": 11,
-     "id": "Refill queue",
-     "item": "Refill queue (15.3 estimated hours, 11 rows): work the lanes pick up when they finish early",
-     "rec": "Send: `approve`",
-     "why": "it keeps finished lanes busy with work already agreed; the first two rows are launch defects",
-     "kind": "Your decision",
-     "details": {
-      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or type your own words), then press Send at the bottom. No deadline: it waits for Send, and nothing in tonight's run starts before it.",
-      "who": "Only you can decide this.",
-      "background": "In order: twelve database triggers stop trusting an actor field the browser wrote (1.5); a board's resident invitation carries a home (2.5); both start only after their tickets are filed and their bug reviews say go. Then run-tooling rows: pre-land also runs the unit tests that load server code from disk (1.0), small carried repairs (0.7, 1.3, 1.0, 1.6), making Linear writes safe for a run (1.5), the Linear backfill batch you approved earlier (1.5), six Linear rows owed since Nov 5 (1.7), and four small items (1.0). A refill row that changes the app's code most likely lands with tomorrow night's first group, because the queue merges at most two groups a night.",
-      "if_yes": "Lanes take rows in this order as they free up.",
-      "if_no": "Lanes stop when their own rows are done.",
-      "owners_next": "No."
-     },
-     "link": "docs/launch/runs/2026-11-30/plan.md"
-    }
-   ]
-  },
-  {
-   "name": "Linear triage",
-   "rows": [
-    {
-     "n": 12,
-     "id": "Proposed ticket PT-084",
-     "item": "Add one proposed ticket to Linear: an unattended lane that deletes a folder through a shell variable raises a permission prompt that times out in 25 seconds unless you approve it",
-     "rec": "Send: `approve`",
-     "why": "it has stopped a lane in the night more than once and has waited three runs",
-     "kind": "Your decision",
-     "details": {
-      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or type your own words), then press Send at the bottom. No deadline: it waits for Send, and nothing in tonight's run starts before it.",
-      "who": "Only you can decide this.",
-      "background": "PT-084 is the proposed ticket for this improvement. The fix (0.3, in the refill queue) changes the lanes' cleanup step so the path is written out, which raises no prompt. The ticket is filed through the ticket path by the intake follow-up lane after Send.",
-      "if_yes": "One ticket is created; the fix becomes available to the run-tooling lane.",
-      "if_no": "It stays proposed and the prompt keeps timing out on unattended nights.",
-      "owners_next": "No."
-     },
-     "link": "docs/launch/runs/2026-11-30/linear/triage.md"
-    },
-    {
-     "n": 13,
-     "id": "Proposed tickets, three",
-     "item": "Add three proposed tickets to Linear: the landing queue holds every group when a finished side branch's draft lacks its ready mark; the landing script misses a review file named in capitals; a notification screen test that fails at random",
-     "rec": "Send: `approve` (add all three)",
-     "why": "all three are real, each has slowed a recent night, and each has waited three runs",
-     "kind": "Your decision",
-     "details": {
-      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or type your own words), then press Send at the bottom. No deadline: it waits for Send, and nothing in tonight's run starts before it.",
-      "who": "Only you can decide this.",
-      "background": "PT-085 (the queue counts a landing-first branch as still building when its draft pull request has no 'Queue: ready' line, and holds every group). PT-086 (the landing script finds no review when the lane named the file in capitals). PT-087 (a screen router unit test failed on a group that changed only server code, then passed: it fails at random). Tonight's pipeline lane looks for the cause of the third; the fixes for the first two are in the refill queue.",
-      "if_yes": "Three tickets are created.",
-      "if_no": "Type which to add, for example `add PT-085`; the others stay proposed.",
-      "owners_next": "No."
-     },
-     "link": "docs/launch/runs/2026-11-30/linear/triage.md"
-    },
-    {
-     "n": 14,
-     "id": "Tickets approved Nov 28",
-     "item": "The four tickets you approved at the Nov 28 gate were never filed; the intake follow-up lane files them tonight without asking again",
-     "rec": "Nothing to answer",
-     "why": "your approval is on record, only the filing step was missed",
+     "id": "Your three drafts",
+     "item": "Your three laptop drafts (pull requests #218, #219 and #220) are reviewed tonight and land only after you mark each one ready yourself",
+     "rec": "Nothing to answer tonight; mark them ready after the reviews",
+     "why": "you approved this on your page (the item about marking your three laptop drafts ready, J-635); no agent marks a draft ready or merges it",
      "kind": "For your information (nothing to answer)",
      "details": {
       "ask": "Nothing to answer on this row.",
       "who": "Nobody decides; this is for your information.",
-      "background": "PT-080 (about twelve database triggers still trust an actor field the browser wrote). PT-081 (one backlog number used for two rows). PT-082 (a board's resident invitation carries no home). PT-083 (a custom role built on the resident class can be given to a person with no home). The first and third are needed before their fixes in the refill queue can start.",
+      "background": "The three are: the financial reports where a returned bank payment counts on Delinquency and balances tie (#218), the dues posting alert that names every home not billed on a due date (#219), and a person no longer able to change their own permissions (#220). Each is money or access work, so tonight each gets its bug review and then a separate code review, read-only; findings come to you and nothing is pushed to your branches. All three change the same server file, so they land one at a time, from tomorrow night. Your step, tomorrow, once the reviews are in the wrap report: on github.com open each pull request and press 'Ready for review'.",
       "owners_next": "No."
      },
-     "link": "docs/launch/runs/2026-11-30/linear/triage.md"
+     "link": "https://github.com/starlordhoa/hoahx/pull/218"
+    },
+    {
+     "n": 8,
+     "id": "Waits a night",
+     "item": "The privacy guard test you parked on Nov 30 waits for tomorrow night",
+     "rec": "Nothing to answer",
+     "why": "tonight's two merges are taken by the first group and the opening-balances branch",
+     "kind": "For your information (nothing to answer)",
+     "details": {
+      "ask": "Nothing to answer on this row.",
+      "who": "Nobody decides; this is for your information.",
+      "background": "The guard is a test that fails when a tracked file carries an engagement detail. It is built and needs no review; the queue takes it in tomorrow night's first group.",
+      "owners_next": "No."
+     },
+     "link": "docs/launch/side-tasks/2026-11-30/reports/i051-privacy-guard-1.md"
+    }
+   ]
+  },
+  {
+   "name": "Lanes",
+   "rows": [
+    {
+     "n": 9,
+     "id": "Lane HM",
+     "item": "Homeowner money and test data lane (1.3 estimated hours): a due AutoPay test enrollment for the test site, demonstration dues that bill every home correctly, and two loose ends in the ledger screens",
+     "rec": "Approve",
+     "why": "the owners' outside CFO is reading the test site, where 7 of 14 Cedar Hollow homes were never billed and some $150 homes show $250; the test enrollment is what lets the morning staging run prove the payment re-check",
+     "kind": "Your decision",
+     "details": {
+      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or No, or type your own words), then press Send at the bottom. By when: before you sleep; nothing in tonight's run starts before Send, and the run's cutoff is 06:00.",
+      "who": "Only you can decide this.",
+      "background": "Three tasks, in order. One: two create-only rows in the test-site seed, behind its confirm flag: an AutoPay enrollment on 9 Birch Court with a placeholder card reference and one pending payment record that is never sent. This is money-path work, so your Approve is the approval on record. Two: the seed bills every home at its class amount, and the hand-entered credit gets a plain note. Three: remove a ledger window nothing opens (or key it by home) and rename one Property Ledger row. It gets a separate code review. It touches none of the opening-balances files. Tonight's two merges are taken, so it is built tonight and lands first tomorrow night.",
+      "if_yes": "The lane starts at Send and waits, built and reviewed, for tomorrow night's first group.",
+      "if_no": "Nothing is built; the three rows stay in the seed.",
+      "owners_next": "No."
+     },
+     "link": "docs/launch/runs/SEED.md"
+    },
+    {
+     "n": 10,
+     "id": "Lane RD",
+     "item": "Run-tooling lane (1.9 estimated hours, the standing two-hour repair allowance): nine small repairs to the run and the landing queue, staged and switched on after the run ends",
+     "rec": "Approve",
+     "why": "two of them failed quietly last night: the landing check passes when git itself errors, and the staging watch missed a green run",
+     "kind": "Your decision",
+     "details": {
+      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or No, or type your own words), then press Send at the bottom. By when: before you sleep; nothing in tonight's run starts before Send, and the run's cutoff is 06:00.",
+      "who": "Only you can decide this.",
+      "background": "The repairs: the landing check goes red on a git error; the staging watch finds the run by its full commit id; the approval record reads a reply wrapped in a code block; the queue takes back a lane re-readied at the same commit; the planner stops tagging a side branch as money work from words in its name; the wrap counts the six-run trial of running the heavy tests once at the final; the tracker sync can read the audit table; the stale-pages check reads a four-digit year; two brief templates get their missing lines. Your sent item on skipping the final screen walk only at zero new and zero regressed findings is already live since last night's patches; this lane only adds its log row. Nothing here changes the app. After the run's END line the orchestrator also applies the build 9 patches you parked at 01:04 and the queue-test fix you filed at 01:05.",
+      "if_yes": "The lane starts at Send; its patches are applied after the END line.",
+      "if_no": "Nothing is staged; the rows stay in the seed.",
+      "owners_next": "No."
+     },
+     "link": "docs/launch/runs/2026-12-01/plan.md"
+    },
+    {
+     "n": 11,
+     "id": "Process lanes",
+     "item": "Process lanes (10.1 estimated hours): gate follow-up, reviews, questions, staging, documents and the wrap",
+     "rec": "Approve",
+     "why": "each carries something you already sent or that tonight's landings need",
+     "kind": "Your decision",
+     "details": {
+      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or No, or type your own words), then press Send at the bottom. By when: before you sleep; nothing in tonight's run starts before Send, and the run's cutoff is 06:00.",
+      "who": "Only you can decide this.",
+      "background": "Gate follow-up (1.0): records your answers and the approval records, files the tickets you approve below, and runs the bug reviews for your three drafts. Reviews (1.5): the code reviews of your three drafts, of the homeowner money lane, and a check that the opening-balances merge changed documents only. Questions (1.5): writes the outside CFO's eight accounting priorities as after-launch candidates, the locked month first, as you approved; nothing goes to the owners, and you get a short summary to forward to Dan. Staging (2.0): proves the two phone sign-out rows once the first group is on the test site, reads the alert channels to confirm Dan's and Rustin's are off, and runs the payment void check. Documents (1.8): drafts the NMI reply (row 19), the hands-on check cards for the draft opening balances and the spreadsheet import, and the publishes below. Wrap (2.3): status, the Build Log, the feature tracker, your page and the seed.",
+      "if_yes": "All six start as their turn comes after Send.",
+      "if_no": "Type which to leave out, for example `no staging`; the wrap always runs.",
+      "owners_next": "No."
+     },
+     "link": "docs/launch/runs/2026-12-01/plan.md"
+    },
+    {
+     "n": 12,
+     "id": "Refill queue",
+     "item": "Refill queue (10.0 estimated hours, 11 rows): work the lanes pick up if they finish early",
+     "rec": "Approve",
+     "why": "with a 06:00 cutoff only the first few rows are likely; approving the whole list lets the run choose without asking",
+     "kind": "Your decision",
+     "details": {
+      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or No, or type your own words), then press Send at the bottom. By when: before you sleep; nothing in tonight's run starts before Send, and the run's cutoff is 06:00.",
+      "who": "Only you can decide this.",
+      "background": "In order: a custom role built on the resident class is refused to a person with no home (0.8, reviewed); a board's resident invitation carries a home (2.5, reviewed); both start only once the account lockout fixes are on dev. Then small rows: a reproduction of the home-sale test that sometimes fails, payment alert grouping, the staging sign-in helper, three run-tooling fixes, the remaining follow-ups on last night's payment record fix, a screen-test group that ran 43 of its 45 minutes, the wrap-refresh guard you approved on Nov 13, six light bug reviews, hands-on check cards and one runbook line. Three tracker rows were taken out because the defect they depend on has no bug review yet. Anything here that changes the app lands tomorrow night.",
+      "if_yes": "A lane that finishes early takes the next row that fits it.",
+      "if_no": "Lanes stop when their own work is done.",
+      "owners_next": "No."
+     },
+     "link": "docs/launch/runs/2026-12-01/plan.md"
+    }
+   ]
+  },
+  {
+   "name": "Proposed tickets",
+   "rows": [
+    {
+     "n": 13,
+     "id": "Proposed tickets, ten",
+     "item": "Add ten proposed tickets to Linear: four from the outside CFO's report review and the own-permissions gap, and six for run tooling and tests",
+     "rec": "Approve: add all ten",
+     "why": "each is real work found in the last two nights, none is a duplicate, and four of them are the tickets your three drafts need before they can land",
+     "kind": "Your decision",
+     "details": {
+      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or No, or type your own words), then press Send at the bottom. By when: before you sleep; nothing in tonight's run starts before Send, and the run's cutoff is 06:00.",
+      "who": "Only you can decide this.",
+      "background": "The four your drafts cover: Monthly Summary's Outstanding lets one home's credit cancel another home's debt; the Delinquency screen leaves out a returned bank payment; the Delinquency report skips a charge on a home with no account holder; a person can change their own permissions. The six others: make the staged tooling swap a written step after the run ends; the dry run tests the landing-queue tools; a lane already on dev wakes the orchestrator once; count the six-run trial and check its revert condition; a screen-test group that ran 43 of its 45 minutes; the staging sign-in helper as a tracked script. One proposal is left out on purpose: the twelve database triggers ticket, whose bug review said to hold it; that question is on hold for your word in chat (row 17), and intake's suggestion to add all eleven is corrected here.",
+      "if_yes": "The gate follow-up lane files the ten through the ticket script tonight.",
+      "if_no": "Type the ones to drop by their title words; the rest are filed.",
+      "owners_next": "No."
+     },
+     "link": "docs/launch/runs/2026-12-01/linear/triage.md"
     }
    ]
   },
@@ -257,19 +238,19 @@
    "name": "Bugs",
    "rows": [
     {
-     "n": 15,
+     "n": 14,
      "id": "Bugs",
-     "item": "Open defects: four are loaded tonight, two wait for a ticket and a review, six stay open with a reason",
+     "item": "Open defects: four land tonight, two reviewed ones wait in the refill queue, and the rest stay open with a reason",
      "rec": "Nothing to answer",
-     "why": "so you can see where every open defect sits",
+     "why": "no defect is waiting on a decision from you tonight",
      "kind": "For your information (nothing to answer)",
      "details": {
       "ask": "Nothing to answer on this row.",
       "who": "Nobody decides; this is for your information.",
-      "background": "Loaded: F761 (an ended account leaves the phone's token working), F762 (a password reset leaves a lost phone's token working), F763 (the confirm-who-you-are sheet leaves a half-working sign-in), and the rest of F737 (a dues payment record saved with no version check). Waiting for a ticket and a bug review: the twelve triggers and the invitation with no home. Open, not loaded: F713 (a home-sale test that sometimes gets a generic server error; waits for a sighting), F650 (Linear writes not safe for a run; refill), F683 (the planner tags a side branch from words in its name; refill), F646 (a removed passkey stays on the phone) and F676 (the iPhone page zooms on a bank field), both of which need the phone builds that wait for your word, and F426 (exported files have no automatic deletion backstop; the staging lane). Your sign-off book holds 15 new bugs, none sent yet.",
+      "background": "Landing tonight: the three phone sign-out and sign-in defects in the account lockout fixes, and the opening-balances draft. Reviewed and queued: the custom role given to a person with no home, and the invitation that carries no home. Open: the home-sale test that sometimes fails (waits for a sighting), two that need new phone builds (your word), the tracker-writes defect (no bug review yet), the privacy guard (tomorrow night). Your sign-off book holds 15 new bugs you have not sent.",
       "owners_next": "No."
      },
-     "link": "docs/launch/backlog.md"
+     "link": "docs/launch/runs/2026-12-01/plan.md"
     }
    ]
   },
@@ -277,97 +258,63 @@
    "name": "Jacob's list",
    "rows": [
     {
-     "n": 16,
-     "id": "J-628",
-     "item": "Confirm done: the run-tooling lane found the one cause behind the repeated landing catches (J-628)",
-     "rec": "Send: `close`",
-     "why": "the lane's report names the cause, and its fix is already queued, so nothing is left on this item",
+     "n": 15,
+     "id": "J-637",
+     "item": "Check the support@hoahx.com inbox for the test-site dispute email of Nov 29 (J-637)",
+     "rec": "Do it, then type `arrived` or `not arrived` on this row",
+     "why": "no agent can read that inbox, and the staging proof of the treasurer's dispute response waits on it",
      "kind": "Your step",
      "details": {
-      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or type your own words), then press Send at the bottom. No deadline: it waits for Send, and nothing in tonight's run starts before it.",
-      "who": "Only you can decide this.",
-      "background": "You asked the run-tooling lane to look for one upstream cause behind the catches the lander kept making. Its report of Nov 28 names it: unit tests that load server code from disk are not picked by the checks a lane runs before landing, so the failure shows only at landing. The fix (those checks also pick such tests, 1.0) is row 3 of tonight's refill queue. The item closes only on your own word.",
-      "if_yes": "The item closes on your page tonight.",
-      "if_no": "Type `keep`: it stays open until the fix lands.",
+      "ask": "1. Open the support@hoahx.com mailbox (if you do not hold that sign-in, Dan does: send him 'Did a STAGING TEST email with the subject Dispute response to enter by Friday, December 4: Cedar Hollow arrive at support@ on Nov 29?'). 2. Search for that subject. 3. On the gate page (https://hoahx-requirements.netlify.app/gate/) type `arrived` or `not arrived` on this row and press Send. By when: no deadline; the staging row stays unproven until then.",
+      "who": "Only you (or Dan) can read that inbox.",
+      "background": "The staging check of the treasurer's dispute response sent one test email on Nov 29 at about 11:49 pm MST to support@hoahx.com, subject 'Dispute response to enter by Friday, December 4: Cedar Hollow'. It says STAGING TEST, no action needed. The app's sender accepted it; only the inbox shows whether it arrived.",
+      "if_yes": "`arrived`: the staging lane ticks the row with your word as evidence.",
+      "if_no": "`not arrived`: it is filed as a defect, reviewed first, for a fix lane.",
+      "owners_next": "No."
+     },
+     "link": "https://hoahx-requirements.netlify.app/launch-list/"
+    },
+    {
+     "n": 16,
+     "id": "Sent",
+     "item": "Five items you answered on your page are carried tonight and not asked again",
+     "rec": "Nothing to answer",
+     "why": "you already decided them",
+     "kind": "For your information (nothing to answer)",
+     "details": {
+      "ask": "Nothing to answer on this row.",
+      "who": "Nobody decides; this is for your information.",
+      "background": "The index change approved on Nov 27: nothing more to write. Skipping the final screen walk only at zero new and zero regressed findings: live since last night. Marking your three laptop drafts ready: the reviews run tonight (row 7). The CFO's eight accounting candidates: the questions lane writes them. The shared-paths and build-guide work: after tonight's END line, type `build I-052` in your /issue tab; the run tells you when.",
       "owners_next": "No."
      },
      "link": "https://hoahx-requirements.netlify.app/launch-list/"
     },
     {
      "n": 17,
-     "id": "J-633",
-     "item": "Ask PlatPay whether the NMI sandbox sends settlement webhooks to our test site (J-633)",
-     "rec": "Send: `approve, add one line to the PlatPay follow-up: does the sandbox send settlement webhooks to our staging endpoint?`",
-     "why": "only PlatPay can say, and the answer decides whether the transfer-fee step can be proven on the test site before live payments",
-     "kind": "Your decision",
+     "id": "Held",
+     "item": "Held for your word in chat: nine items on your list are on hold and are not asked here",
+     "rec": "Nothing to answer",
+     "why": "an item on hold is never a gate row and is never covered by approving everything",
+     "kind": "For your information (nothing to answer)",
      "details": {
-      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or type your own words), then press Send at the bottom. No deadline: it waits for Send, and nothing in tonight's run starts before it.",
-      "who": "Only you can decide this.",
-      "background": "The staging step for the transfer fee waits for a settlement event that never arrived from the sandbox. If the sandbox does not send them, the step can only be proven with the first live payment. You post the line yourself in the Slack channel #platpay-hoahx with your combined follow-up; no agent sends it.",
-      "if_yes": "You add the line to your PlatPay follow-up; when PlatPay answers, the staging lane records the step as provable on the test site or as live-only.",
-      "if_no": "The staging step stays open with no way to tell whether it can ever pass on the test site.",
+      "ask": "Nothing to answer on this row.",
+      "who": "Nobody decides; this is for your information.",
+      "background": "They are: declining the twelve-trigger ticket whose bug review said hold; giving Treasurer, Secretary and HOA Administrator from Assign access; the word for the next phone builds; the live update key in the next store build; the scaling review; showing Dan his seven Oct 16 fixes; the iOS build with the swipe change; republishing the proposal page; the figures on the costs page.",
       "owners_next": "No."
      },
      "link": "https://hoahx-requirements.netlify.app/launch-list/"
     },
     {
      "n": 18,
-     "id": "J-632",
-     "item": "Skip the final screen walk only when it would find nothing new and nothing regressed (J-632)",
-     "rec": "Send: `approve, skip the final walk only at 0 new and 0 regressed`",
-     "why": "today's rule skips at zero regressed findings alone, so a new finding could slip through on a night that falls back to the old landing path",
-     "kind": "Your decision",
-     "details": {
-      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or type your own words), then press Send at the bottom. No deadline: it waits for Send, and nothing in tonight's run starts before it.",
-      "who": "Only you can decide this.",
-      "background": "You approved moving the screen walk off each landing and keeping the final walk. The final walk's skip rule still looks only at regressed findings. This tightens it to also require zero new findings. It costs one walk, only on a night that falls back from the landing queue. One small staged change with a test, in the run-tooling refill.",
-      "if_yes": "The run-tooling lane stages the change tonight; it takes effect with the next applied set.",
-      "if_no": "The skip rule stays as it is and the item closes.",
-      "owners_next": "No."
-     },
-     "link": "https://hoahx-requirements.netlify.app/launch-list/"
-    },
-    {
-     "n": 19,
-     "id": "Sent",
-     "item": "One item you already answered is carried tonight and not asked again: production alerts go to you only (J-634)",
-     "rec": "Nothing to answer",
-     "why": "you sent it from chat on Nov 28",
-     "kind": "For your information (nothing to answer)",
-     "details": {
-      "ask": "Nothing to answer on this row.",
-      "who": "Nobody decides; this is for your information.",
-      "background": "The documents lane records it as your own instruction on the owners' decision about who receives production alerts (D-112), updates the runbook's 'Who gets the alerts' and adds one line for the weekly update. The landing-first branch above keeps the two other channels off.",
-      "owners_next": "No."
-     },
-     "link": "https://hoahx-requirements.netlify.app/launch-list/"
-    },
-    {
-     "n": 20,
-     "id": "Held",
-     "item": "Held for your word in chat: 8 items on your list are on hold and are not asked here",
-     "rec": "Nothing to answer; say the word in chat when you want one moved",
-     "why": "each is marked hold, explicit consent only",
-     "kind": "For your information (nothing to answer)",
-     "details": {
-      "ask": "Nothing to answer on this row.",
-      "who": "Nobody decides; this is for your information.",
-      "background": "J-582 (give Treasurer, Secretary and HOA Administrator from Assign access); J-418 (give the word for the next phone builds); J-421 (put the live update key in the next production store build); J-362 (scaling review of the whole repo, no second run without your word); J-368 (show Dan his seven Oct 16 fixes before launch); J-393 (upload an iOS build that carries the swipe change); J-397 (approve republishing the proposal page after a cold read); J-398 (name the figures the owners see on the costs page).",
-      "owners_next": "No."
-     },
-     "link": "https://hoahx-requirements.netlify.app/launch-list/"
-    },
-    {
-     "n": 21,
      "id": "Still yours",
-     "item": "Still with you on your page: the read-only production check for Residents with no home, the 15 sign-off bugs to send, and eight items whose dates passed",
+     "item": "Still with you on your page: the PlatPay question about settlement webhooks, the 15 sign-off bugs to send, and naming the hands-on tester",
      "rec": "Nothing to answer",
-     "why": "none needs an answer at this gate; the wrap re-dates the eight tonight",
+     "why": "each is your own step and nothing changed on it tonight",
      "kind": "For your information (nothing to answer)",
      "details": {
       "ask": "Nothing to answer on this row.",
       "who": "Nobody decides; this is for your information.",
-      "background": "J-629 (check production for people made Resident with no home) is decided and is your step. J-560 (send the 15 bugs in your sign-off book to triage). J-466 (name who runs the hands-on checks). The list's refresh also counts seven messages drafted for you and not sent; they are listed on your page under each item.",
+      "background": "The PlatPay line is written and ready for you to post in #platpay-hoahx with your follow-up. The sign-off bugs are sent from the sign-off book. One older proposal (letting an agent check whether lanes read a file's catalogue entry) and three efficiency notes from Oct 26 are also still undecided on your page.",
       "owners_next": "No."
      },
      "link": "https://hoahx-requirements.netlify.app/launch-list/"
@@ -375,87 +322,90 @@
    ]
   },
   {
-   "name": "Publishes today",
+   "name": "NMI",
    "rows": [
     {
-     "n": 22,
-     "id": "publish:owners-page",
-     "item": "Publish the owners' open questions page with the decisions recorded since Nov 25",
-     "rec": "Approve",
-     "why": "the decisions file changed since the page was last published, so the page is behind",
-     "kind": "Publish",
-     "details": {
-      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or type your own words), then press Send at the bottom. No deadline: it waits for Send, and nothing in tonight's run starts before it.",
-      "who": "You approve the publish; the owners read the page.",
-      "background": "The documents lane runs the one sync command (answered questions dropped, the Answered Questions tab rebuilt, guards) and publishes. No new question for the owners is added tonight.",
-      "if_yes": "The owners' page matches the decisions file tonight.",
-      "if_no": "It stays as published on Nov 25.",
-      "owners_next": "Yes, the owners read this page."
-     },
-     "link": "https://hoahx-requirements.netlify.app/"
-    },
-    {
-     "n": 23,
-     "id": "publish:qa",
-     "item": "Publish the hands-on checks page with the cards changed since Nov 23",
-     "rec": "Approve",
-     "why": "the cards changed and two new sets are written tonight; the tester you name should see the current ones",
-     "kind": "Publish",
-     "details": {
-      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or type your own words), then press Send at the bottom. No deadline: it waits for Send, and nothing in tonight's run starts before it.",
-      "who": "You approve the publish; you and the tester read the page.",
-      "background": "91 cards, 86 ready, none passed yet. Tonight's documents lane adds cards for the staff-cancellation refund, the Preview payment check and the spreadsheet import, each read cold by a reviewer before it is set ready.",
-      "if_yes": "The page shows the current cards.",
-      "if_no": "It keeps the Nov 23 cards.",
-      "owners_next": "Yes, the owners can open this page."
-     },
-     "link": "https://hoahx-requirements.netlify.app/qa"
-    },
-    {
-     "n": 24,
-     "id": "publish:hub",
-     "item": "Publish the Hub page, which has not been rebuilt since Oct 17",
-     "rec": "Approve",
-     "why": "it is the page that links the others and it is six weeks old",
-     "kind": "Publish",
-     "details": {
-      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or type your own words), then press Send at the bottom. No deadline: it waits for Send, and nothing in tonight's run starts before it.",
-      "who": "You approve the publish; the owners read the page.",
-      "background": "The documents lane rebuilds it from the launch files and publishes it with the owners' page.",
-      "if_yes": "The Hub is current.",
-      "if_no": "It stays as of Oct 17.",
-      "owners_next": "Yes, the owners read this page."
-     },
-     "link": "https://hoahx-requirements.netlify.app/"
-    },
-    {
-     "n": 25,
-     "id": "publish:plan",
-     "item": "Publish the Launch Plan page with the two date moves of Nov 21 (launch Fri Jan 1, 2027; go/no-go Mon Dec 28)",
-     "rec": "Approve",
-     "why": "the page still shows the dates from before Nov 21 and no weekly update runs tonight",
-     "kind": "Publish",
-     "details": {
-      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or type your own words), then press Send at the bottom. No deadline: it waits for Send, and nothing in tonight's run starts before it.",
-      "who": "You approve the publish; the owners read the page.",
-      "background": "This was approved at the Nov 28 gate and not carried out that night. Your choice on when the page shows January 1 is on your list as J-616 (choose when the Launch Plan page shows January 1). The documents lane reads the live page, rebuilds it from the plan file and publishes it; the proposal page is not touched.",
-      "if_yes": "The Launch Plan shows the Jan 1 launch tonight.",
-      "if_no": "It keeps the old dates until the next weekly update.",
-      "owners_next": "Yes, the owners read this page."
-     },
-     "link": "https://hoahx-requirements.netlify.app/launch-plan/"
-    },
-    {
-     "n": 26,
-     "id": "Standing publishes",
-     "item": "The Build Log, the feature tracker and your own page are published at the wrap as on every run",
+     "n": 19,
+     "id": "NMI ticket",
+     "item": "NMI closed support ticket 1352946 without the promised answer; the documents lane drafts the reply that reopens it, for you to send",
      "rec": "Nothing to answer",
-     "why": "these are standing publishes; type `no build log` or `no tracker` on this row to hold one",
+     "why": "the open question (does the Query API carry the bank-return reason the same way the webhook does) decides how returned bank payments are read",
      "kind": "For your information (nothing to answer)",
      "details": {
       "ask": "Nothing to answer on this row.",
       "who": "Nobody decides; this is for your information.",
-      "background": "The Build Log and the feature tracker (228 of 255 built) are republished from tonight's results. Your Launch List is refreshed. No weekly update: it is Monday.",
+      "background": "David Madrigal answered on Nov 24 and promised a follow-up on that one point; NMI's system closed the ticket on Nov 30. A reply on the ticket reopens it. The draft will be on your page as a step with the exact text to paste; nothing is sent by an agent.",
+      "owners_next": "No."
+     },
+     "link": "docs/launch/runs/2026-12-01/intake.md"
+    }
+   ]
+  },
+  {
+   "name": "Publishes today",
+   "rows": [
+    {
+     "n": 20,
+     "id": "publish:plan",
+     "item": "Publish the Launch Plan page only if it differs from the plan file",
+     "rec": "Approve",
+     "why": "the stale-pages check flags it against the Nov 21 date moves, but last night the live page already showed the launch on Fri Jan 1, 2027 and go/no-go on Mon Dec 28",
+     "kind": "Publish",
+     "details": {
+      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or No, or type your own words), then press Send at the bottom. By when: before you sleep; nothing in tonight's run starts before Send, and the run's cutoff is 06:00.",
+      "who": "Only you can decide this.",
+      "background": "The documents lane reads the live page first. If it matches the plan file, nothing is published and the lane records why the check is wrong; if it differs, it publishes the rebuilt page. The owners read this page.",
+      "if_yes": "Published only if different.",
+      "if_no": "Nothing is published; the stale flag stays.",
+      "owners_next": "The owners see the page; nothing is sent to them."
+     },
+     "link": "https://hoahx-requirements.netlify.app/launch-plan/"
+    },
+    {
+     "n": 21,
+     "id": "publish:hub",
+     "item": "Rebuild and publish the Hub page",
+     "rec": "Approve",
+     "why": "intake could not tell when it was last rebuilt",
+     "kind": "Publish",
+     "details": {
+      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or No, or type your own words), then press Send at the bottom. By when: before you sleep; nothing in tonight's run starts before Send, and the run's cutoff is 06:00.",
+      "who": "Only you can decide this.",
+      "background": "The Hub is the index page that links the owners' pages. The documents lane rebuilds it from the launch files and publishes it.",
+      "if_yes": "Published tonight.",
+      "if_no": "Left as it is.",
+      "owners_next": "The owners see the page; nothing is sent to them."
+     },
+     "link": "https://hoahx-requirements.netlify.app/"
+    },
+    {
+     "n": 22,
+     "id": "publish:maps",
+     "item": "Publish the workflow map and the other maps whose source changed",
+     "rec": "Approve",
+     "why": "they were held last night only because no approval was on the gate, and the opening-balances work changes the import line",
+     "kind": "Publish",
+     "details": {
+      "ask": "On the gate page (https://hoahx-requirements.netlify.app/gate/) press Approve on this row (or No, or type your own words), then press Send at the bottom. By when: before you sleep; nothing in tonight's run starts before Send, and the run's cutoff is 06:00.",
+      "who": "Only you can decide this.",
+      "background": "The maps are rebuilt from their source files; only maps whose source changed are published. The process maps page stays where it is.",
+      "if_yes": "Published after the opening-balances branch is on dev.",
+      "if_no": "Held again.",
+      "owners_next": "No."
+     },
+     "link": "docs/launch/runs/2026-11-30/reports/D.md"
+    },
+    {
+     "n": 23,
+     "id": "Standing publishes",
+     "item": "The Build Log, the feature tracker and your own page are published at the wrap as on every run",
+     "rec": "Nothing to answer",
+     "why": "standing approvals, shown so you know what goes out; nothing to answer",
+     "kind": "For your information (nothing to answer)",
+     "details": {
+      "ask": "Nothing to answer on this row.",
+      "who": "Nobody decides; this is for your information.",
+      "background": "The owners' open questions page was published last night and has nothing new to carry, so it is not published tonight. No weekly update (Tuesday). No release to production is prepared.",
       "owners_next": "No."
      },
      "link": "https://hoahx-requirements.netlify.app/build-log/"
@@ -466,34 +416,19 @@
    "name": "Your sign-offs",
    "rows": [
     {
-     "n": 27,
+     "n": 24,
      "id": "Sign-off book",
-     "item": "Your sign-off book: 136 stories wait for you; web 5 of 517 marked, iPhone 0 of 454, Android 0 of 431; 15 new bugs, none sent",
-     "rec": "Nothing to answer here; keep walking, and send the 15 bugs when you can",
-     "why": "the go/no-go on Mon Dec 28 needs your sign-off, and the 15 bugs cannot be triaged until you send them",
+     "item": "Your sign-off book: 136 stories wait for you; web 5 of 517 marked, iPhone 0 of 454, Android 0 of 431; 15 new bugs not sent",
+     "rec": "Nothing to answer",
+     "why": "the go/no-go on Mon Dec 28 reads these counts",
      "kind": "For your information (nothing to answer)",
      "details": {
       "ask": "Nothing to answer on this row.",
       "who": "Nobody decides; this is for your information.",
-      "background": "To send the bugs: open https://hoahx-requirements.netlify.app/signoff/, open the Bugs tab and press Send. That is your item J-560 (send the 15 bugs in your sign-off book to triage). The next run's intake triages them.",
+      "background": "Keep walking, and press Send on the bugs in the book so they are triaged. Hands-on checks: 91 cards, none passed, no tester named yet. The NMI agreement is still past due on pricing and waits on PlatPay's full terms.",
       "owners_next": "No."
      },
      "link": "https://hoahx-requirements.netlify.app/signoff/"
-    },
-    {
-     "n": 28,
-     "id": "Hands-on checks",
-     "item": "Hands-on checks: 91 cards, none passed, and no tester is named yet; the NMI agreement is still past due on pricing",
-     "rec": "Nothing to answer here",
-     "why": "the go/no-go needs every card passed",
-     "kind": "For your information (nothing to answer)",
-     "details": {
-      "ask": "Nothing to answer on this row.",
-      "who": "Nobody decides; this is for your information.",
-      "background": "Naming the tester is your item J-466 (name who runs the hands-on checks, send the password, and collect results within 48 hours). The NMI agreement waits for PlatPay's full terms, which your follow-up asks for (J-388, send PlatPay the combined follow-up and chase what is owed).",
-      "owners_next": "No."
-     },
-     "link": "https://hoahx-requirements.netlify.app/qa"
     }
    ]
   },
@@ -501,263 +436,78 @@
    "name": "Risks",
    "rows": [
     {
-     "n": 29,
+     "n": 25,
      "id": "Risk 1",
-     "item": "Risk: the disk is 1 GB under the floor, and a full disk fails a proof for no fault of the code",
+     "item": "Risk: two merged groups may not fit before the 06:00 cutoff",
      "rec": "Nothing to answer",
-     "why": "Fix: empty the Trash before Send or say run anyway (the Disk row); the run reads the disk again before the queue's first proof · Owner: you, the orchestrator · Cost: 0",
+     "why": "each group needs about 90 minutes of proof and checks, and the second cannot start until the first is on dev",
      "kind": "For your information (nothing to answer)",
      "details": {
       "ask": "Nothing to answer on this row.",
       "who": "Nobody decides; this is for your information.",
-      "background": "Four small build lanes and at most two group proofs run tonight. Nine old work folders were already removed at intake.",
+      "background": "Fix: the queue starts the first group the minute your approvals are recorded; the carrier lane prepares its merge while it waits; if the second group is not merged by 06:00 the opening-balances branch lands first tomorrow night. Owner: the orchestrator and the carrier lane. Cost: none.",
       "owners_next": "No."
      },
-     "link": "docs/launch/runs/2026-11-30/intake.md"
+     "link": "docs/launch/runs/2026-12-01/plan.md"
     },
     {
-     "n": 30,
+     "n": 26,
      "id": "Risk 2",
-     "item": "Risk: GitHub's machines dropped screen-test group E four times last night, and a drop can hand a group back or use up the queue's CI wait",
+     "item": "Risk: the opening-balances branch is 63 commits on the homeowner-money files and was reviewed at your laptop's commit",
      "rec": "Nothing to answer",
-     "why": "Fix: the pipeline lane's first task is group E; the queue is started with a 150-minute CI wait until the repair is applied · Owner: pipeline lane, the orchestrator · Cost: 0",
+     "why": "two later commits (the workflow-map line, then tonight's merge) are not in that review",
      "kind": "For your information (nothing to answer)",
      "details": {
       "ask": "Nothing to answer on this row.",
       "who": "Nobody decides; this is for your information.",
-      "background": "Last night's one lane needed three tries to merge for this reason alone.",
+      "background": "Fix: the review lane confirms those commits change documents only; the queue's own proof and the test-site watch run on the merged result; the way back is a revert of the group pull request. Owner: the review lane and the queue. Cost: 0.2 estimated hours.",
       "owners_next": "No."
      },
-     "link": "docs/launch/runs/2026-11-30/plan.md"
+     "link": "docs/launch/side-tasks/2026-12-01/reports/l2-draft-balances-launch-gate-1.md"
     },
     {
-     "n": 31,
+     "n": 27,
      "id": "Risk 3",
-     "item": "Risk: this month's GitHub Actions spend was not read tonight; over a projected $135 the queue merges one group, not two",
+     "item": "Risk: a red check in the first group hands a lane back, and last night's lanes are closed",
      "rec": "Nothing to answer",
-     "why": "Fix: the orchestrator reads the figure before starting the queue; the wrap reports the month's close · Owner: the orchestrator, the wrap · Cost: 0",
+     "why": "nobody is holding their context",
      "kind": "For your information (nothing to answer)",
      "details": {
       "ask": "Nothing to answer on this row.",
       "who": "Nobody decides; this is for your information.",
-      "background": "The last reading was $104.75 of the $150 credit on Nov 28, projected about $120 for the month; last night's re-runs come on top. The month ends Mon Nov 30.",
+      "background": "Fix: a fixer lane starts from last night's handoff file for that lane. Owner: the orchestrator. Cost: up to 0.5 estimated hours.",
       "owners_next": "No."
      },
-     "link": "docs/launch/runs/2026-11-30/intake.md"
+     "link": "docs/launch/runs/2026-11-30/reports/handoff-AX.md"
     },
     {
-     "n": 32,
+     "n": 28,
      "id": "Risk 4",
-     "item": "Risk: the access, money and pipeline lanes land as one group, so one red check sends a lane back and the group is proven again",
+     "item": "Risk: intake recommended adding a ticket whose bug review said hold",
      "rec": "Nothing to answer",
-     "why": "Fix: the access lane lands its first item alone if the bug reviews run late; a lane not ready rides tomorrow's first group · Owner: the access lane, the queue · Cost: up to 1.0 of machine time",
+     "why": "the ticket triage does not read the bug-review verdicts or your held items",
      "kind": "For your information (nothing to answer)",
      "details": {
       "ask": "Nothing to answer on this row.",
       "who": "Nobody decides; this is for your information.",
-      "background": "The queue merges at most two groups a night: the landing-first branch is one, the three lanes are the other.",
+      "background": "Fix: left out of tonight's ticket row; the wrap files the tooling fix so triage reads both before it recommends. Owner: the wrap and run-tooling lanes. Cost: 0.1 estimated hours.",
       "owners_next": "No."
      },
-     "link": "docs/launch/runs/2026-11-30/plan.md"
-    },
-    {
-     "n": 33,
-     "id": "Risk 5",
-     "item": "Risk: four sets of run-tooling repairs are staged and none is switched on, so repairs you approved are not in force",
-     "rec": "Nothing to answer",
-     "why": "Fix: tonight's run-tooling lane re-cuts them into one stack with one apply list; the orchestrator applies it after the run's END line · Owner: run-tooling lane, the orchestrator · Cost: 0.3",
-     "kind": "For your information (nothing to answer)",
-     "details": {
-      "ask": "Nothing to answer on this row.",
-      "who": "Nobody decides; this is for your information.",
-      "background": "No step in the run applies a staged set, so each night adds one. The two you approved (moving the screen walk off each landing; rules and integration tests once at the end) are among them.",
-      "owners_next": "No."
-     },
-     "link": "docs/launch/runs/2026-11-28/rd/MANIFEST.md"
+     "link": "docs/launch/bug-review/verdicts/pt-080.md"
     }
    ]
   }
  ],
  "legend": {
-  "J-634": {
+  "J-635": {
    "k": "an item on Jacob's list",
-   "t": "Record that production alerts go to Jacob only",
+   "t": "Mark your three laptop drafts ready to land: report balances that tie (#218), the unbilled-homes alert (#219), no one changes their own permissions (#220)",
    "s": "open"
   },
-  "F761": {
-   "k": "a defect",
-   "t": "Suspending, deleting or retiring an account leaves the phone's token working for up to an hour",
-   "s": ""
-  },
-  "F762": {
-   "k": "a defect",
-   "t": "A password reset by emailed link leaves a lost phone's token working for up to an hour",
-   "s": ""
-  },
-  "F763": {
-   "k": "a defect",
-   "t": "The confirm-who-you-are sheet leaves a half-working sign-in after a backup code",
-   "s": ""
-  },
-  "F737": {
-   "k": "a defect",
-   "t": "A dues payment record is saved whole with no version check",
-   "s": ""
-  },
-  "PT-084": {
-   "k": "a proposed Linear ticket",
-   "t": "An unattended lane's rm -rf on a shell-variable path raises a permission prompt that times out in 25 s unless Jacob approves it",
+  "J-637": {
+   "k": "an item on Jacob's list",
+   "t": "Check support@hoahx.com for the staging dispute-response test email of Nov 29",
    "s": "proposed"
-  },
-  "PT-085": {
-   "k": "a proposed Linear ticket",
-   "t": "queue serve: a --lanes landing-first branch with an open draft PR lacking 'Queue: ready at' counts as building and holds every group",
-   "s": "proposed"
-  },
-  "PT-086": {
-   "k": "a proposed Linear ticket",
-   "t": "batch-land.sh finds no review when the lane named it in uppercase (review-HM.md); lane id is lowercase, so REVIEW-MISSING",
-   "s": "proposed"
-  },
-  "PT-087": {
-   "k": "a proposed Linear ticket",
-   "t": "screen-preview-router unit test failed on group PR #217 (text onMarkRead not found) though the group changed only functions/; dev push passed it: flaky",
-   "s": "proposed"
-  },
-  "PT-080": {
-   "k": "a proposed Linear ticket",
-   "t": "About twelve database triggers still trust an actor field the browser wrote",
-   "s": "proposed"
-  },
-  "PT-081": {
-   "k": "a proposed Linear ticket",
-   "t": "Backlog row F58 is used twice (an open row about a function's first request after a deploy, and a fixed row about a skipped UI shard deploy)",
-   "s": "proposed"
-  },
-  "PT-082": {
-   "k": "a proposed Linear ticket",
-   "t": "A board's resident invitation carries no home (Invite Resident, Add resident, the list import, provisionResidentAccount)",
-   "s": "proposed"
-  },
-  "PT-083": {
-   "k": "a proposed Linear ticket",
-   "t": "A custom role built on the resident class can be given to a person with no home (assignCustomRole)",
-   "s": "proposed"
-  },
-  "F713": {
-   "k": "a defect",
-   "t": "Home-sale tenant confirmation test sometimes gets a generic server error instead of the not-yet refusal",
-   "s": ""
-  },
-  "F650": {
-   "k": "a defect",
-   "t": "Linear writes through the API are not safe for a run",
-   "s": ""
-  },
-  "F683": {
-   "k": "a defect",
-   "t": "The run planner tags a side branch with a serial track from words in its name even when it has the branch's…",
-   "s": ""
-  },
-  "F646": {
-   "k": "a defect",
-   "t": "Inside the iPhone and Android apps a removed passkey is not dropped from the phone, so the app shows the…",
-   "s": ""
-  },
-  "F676": {
-   "k": "a defect",
-   "t": "In the iPhone app the page zooms in on an NMI bank field and stays zoomed",
-   "s": ""
-  },
-  "F426": {
-   "k": "a defect",
-   "t": "community-exports/ has no bucket lifecycle backstop, so a file nobody returns for stays after its 7 days",
-   "s": ""
-  },
-  "J-628": {
-   "k": "an item on Jacob's list",
-   "t": "Have the RD lane look for the one upstream cause behind repeated landing catches",
-   "s": "open"
-  },
-  "J-633": {
-   "k": "an item on Jacob's list",
-   "t": "Ask PlatPay whether the NMI sandbox sends settlement webhooks to staging",
-   "s": "proposed"
-  },
-  "J-632": {
-   "k": "an item on Jacob's list",
-   "t": "Tighten the final screen-walk skip to zero new and zero regressed findings",
-   "s": "proposed"
-  },
-  "D-112": {
-   "k": "a decision for the owners",
-   "t": "Who receives production alerts, and what do they do when one fires",
-   "s": "answered"
-  },
-  "J-582": {
-   "k": "an item on Jacob's list",
-   "t": "Give Treasurer, Secretary and HOA Administrator from Assign access, rename the Residents heading, and file the staff access page bug",
-   "s": "answered"
-  },
-  "J-418": {
-   "k": "an item on Jacob's list",
-   "t": "Give the word for the next phone builds",
-   "s": "open"
-  },
-  "J-421": {
-   "k": "an item on Jacob's list",
-   "t": "Put the live update key in the next production store build (F464)",
-   "s": "open"
-  },
-  "J-362": {
-   "k": "an item on Jacob's list",
-   "t": "Scaling review of the whole repo: ran Nov 10 on your word, the report is in (HOLD stays: no second run without your word)",
-   "s": "open"
-  },
-  "J-368": {
-   "k": "an item on Jacob's list",
-   "t": "Show Dan his seven Oct 16 fixes before launch (asked at the run-day gate, Jacob 2026-10-31)",
-   "s": "open"
-  },
-  "J-393": {
-   "k": "an item on Jacob's list",
-   "t": "Upload an iOS build that carries the swipe change (build 8 is uploaded; next free number 12)",
-   "s": "open"
-  },
-  "J-397": {
-   "k": "an item on Jacob's list",
-   "t": "Approve republishing the proposal page after a cold read",
-   "s": "open"
-  },
-  "J-398": {
-   "k": "an item on Jacob's list",
-   "t": "Name the figures the owners see on the costs page",
-   "s": "open"
-  },
-  "J-629": {
-   "k": "an item on Jacob's list",
-   "t": "Check production for people made Resident with no home",
-   "s": "open"
-  },
-  "J-560": {
-   "k": "an item on Jacob's list",
-   "t": "Send the 15 bugs in your sign-off book to triage",
-   "s": "open"
-  },
-  "J-466": {
-   "k": "an item on Jacob's list",
-   "t": "Name who runs the hands-on checks, send the password, and collect results within 48 hours",
-   "s": "open"
-  },
-  "J-616": {
-   "k": "an item on Jacob's list",
-   "t": "Choose when the Launch Plan page shows January 1",
-   "s": "open"
-  },
-  "J-388": {
-   "k": "an item on Jacob's list",
-   "t": "Send PlatPay the combined follow-up and chase what is owed",
-   "s": "open"
   }
  }
 }
