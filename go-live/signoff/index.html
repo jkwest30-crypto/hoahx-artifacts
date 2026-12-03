@@ -361,10 +361,10 @@ textarea{resize:vertical;min-height:40px}
 
 <script id="catalog" type="application/json">{
  "version": 1,
- "generated": "2026-11-27T07:42:21-07:00",
+ "generated": "2026-12-03T12:16:22-07:00",
  "source": {
   "ref": "origin/dev",
-  "devCommit": "e5d5173b0",
+  "devCommit": "28dc78e7e",
   "mapGenerated": "2026-10-27"
  },
  "builds": {
@@ -378,12 +378,12 @@ textarea{resize:vertical;min-height:40px}
   },
   "iphone": {
    "commit": "3c5c94ea6",
-   "label": "TestFlight 1.0 (7)",
+   "label": "TestFlight 1.0 (12)",
    "version": "1.0",
-   "build": "7",
+   "build": "12",
    "date": "2026-11-03",
-   "source": "hand",
-   "readAt": null,
+   "source": "device",
+   "readAt": "2026-11-27T12:46:27-07:00",
    "note": "Build number not read from the phone yet: main's project file says 5, dev's says 7, and the last recorded upload number is 10; the release script sets the number at archive time and records no commit, so the commit stays a hand entry. Plug the iPhone in and run build.py devices."
   },
   "android": {
@@ -12843,12 +12843,7 @@ textarea{resize:vertical;min-height:40px}
     "tests/unit/auth-password-floor-ui.test.tsx"
    ],
    "cards": [],
-   "defects": [
-    {
-     "id": "F406",
-     "title": "The staging password-reset email is Firebase's default and its link opens Firebase's own page, so a reset skips /auth/reset-password: the 15-character rule a…"
-    }
-   ],
+   "defects": [],
    "oneShot": false,
    "oneShotPlan": "Each link works once, for one hour: ask for a new link (Before you start) for each try and each device. The same own-address account can be reset again and again.",
    "phoneCue": true,
@@ -18788,7 +18783,12 @@ textarea{resize:vertical;min-height:40px}
    "storyHash": "440ec453ae9c",
    "specs": [],
    "cards": [],
-   "defects": [],
+   "defects": [
+    {
+     "id": "F791",
+     "title": "After Apple hides the email, the invitation page says \"create a password\" but only offers log in · Cause: unknown · Mechanism: unknown"
+    }
+   ],
    "oneShot": false,
    "oneShotPlan": null,
    "phoneCue": false,
@@ -57520,7 +57520,7 @@ textarea{resize:vertical;min-height:40px}
     },
     {
      "do": "Read the table.",
-     "see": "One row per community with Assessed, Collected and Outstanding."
+     "see": "One row per community with Assessed, Collected and Outstanding. Outstanding is what the homes in debt owe, each home on its own balance (equal to the community's Invoices open total when no home carries an opening balance or a returned payment not yet matched): one home's credit never lowers another home's debt, and a sold home's credit held for its former owner is not counted as paying the buyer's dues."
     },
     {
      "do": "Read the last row.",
@@ -57532,7 +57532,7 @@ textarea{resize:vertical;min-height:40px}
     "We couldn't load the portfolio, with Try again"
    ],
    "handoff": null,
-   "storyHash": "91dbe279fcc1",
+   "storyHash": "1faa13d83514",
    "specs": [
     "tests/ui/management-admin/management-admin-access.spec.ts"
    ],
@@ -59332,6 +59332,323 @@ textarea{resize:vertical;min-height:40px}
     "Cedar Hollow's 2026 budget is already published, so the Treasurer starts an amendment of it: the same draft, review, approval and publishing path."
    ],
    "entryMenu": "Financial › Budget",
+   "ids": []
+  },
+  {
+   "id": "card-qa-093",
+   "kind": "card",
+   "status": "live",
+   "mapStatus": null,
+   "title": "The homeowner gets an e-mail the next morning saying the staff cancelled the booking, with the president's note and the amount that goes back to the card",
+   "area": "finance-payments",
+   "entry": "/my-clubhouse",
+   "entryLabel": null,
+   "entrySection": null,
+   "summary": "",
+   "preconditions": [],
+   "steps": [
+    {
+     "do": "On the phone, open the inbox Jacob set up for Jordan Pryce (look in spam too).",
+     "see": "Exactly one e-mail about the booking has arrived, in the inbox and not in spam. Its subject starts \"Your reservation at\", names the amenity and the booking's day, and ends \"was cancelled — Cedar Hollow\".",
+     "who": "homeowner-owes"
+    },
+    {
+     "do": "Open the e-mail and read it.",
+     "see": "It starts \"Cedar Hollow's staff cancelled your reservation \"Hands-on check: staff cancel\"\" and gives the amenity, the day and the hours. It then reads: Their note: \"Hands-on check: the room is closed for repairs\".",
+     "who": "homeowner-owes"
+    },
+    {
+     "do": "Read the sentence about the money.",
+     "see": "It reads \"The <the Total you wrote down> you paid is being\", then either \"refunded to the card you paid with\" or \"released back to the card you paid with\", and says how long it may take to show. It then says \"Nothing else is needed from you.\"",
+     "who": "homeowner-owes"
+    },
+    {
+     "do": "Tap \"Open My Reservations\" in the e-mail (sign in as Jordan Pryce if asked).",
+     "see": "HOA HX opens on the booking \"Hands-on check: staff cancel\", or on \"My Bookings\" where it is listed, with \"Cancelled\" and the chip \"Returned\".",
+     "who": "homeowner-owes"
+    },
+    {
+     "do": "Choose \"Notifications\" in the menu (on a phone, \"More\" first).",
+     "see": "One notice with the same title as the e-mail is listed, and not a second one.",
+     "who": "homeowner-owes"
+    }
+   ],
+   "outcome": null,
+   "states": [],
+   "handoff": null,
+   "storyHash": "572f8a01855a",
+   "specs": [],
+   "cards": [],
+   "defects": [],
+   "oneShot": false,
+   "oneShotPlan": null,
+   "phoneCue": true,
+   "inHand": false,
+   "minutes": {
+    "full": 6,
+    "spot": 2
+   },
+   "tier": {
+    "web": null,
+    "iphone": 2,
+    "android": 4
+   },
+   "behind": {
+    "iphone": {
+     "state": "ok",
+     "dated": false
+    },
+    "android": {
+     "state": "ok",
+     "dated": false
+    }
+   },
+   "roles": [
+    {
+     "role": "homeowner",
+     "primary": true,
+     "rec": {
+      "web": "skip",
+      "iphone": "full",
+      "android": "spot"
+     },
+     "reason": {
+      "web": "a hands-on check not asked on this device",
+      "iphone": "a hands-on check: every step on this device",
+      "android": "a hands-on check run in full elsewhere: a two-minute look here"
+     },
+     "account": {
+      "web": null,
+      "iphone": "homeowner-owes",
+      "android": "homeowner-owes"
+     },
+     "tier": {
+      "web": null,
+      "iphone": 2,
+      "android": 4
+     }
+    }
+   ],
+   "card": {
+    "id": "QA-093",
+    "n": 93,
+    "label": "Hands-on check 93",
+    "status": "ready",
+    "draft": false,
+    "device": "phone",
+    "env": "staging",
+    "production": false,
+    "setup": "The card \"The president cancels a homeowner's paid clubhouse booking, picks a reason, and the whole amount goes back to the card through the real payment processor\" passed yesterday, after the last reset of the test accounts, and the test accounts have not been reset since. You have the Total it wrote down. If someone else ran that card, ask them for it, or read it at step 4 from the line \"… returned to the card or account it was paid with.\" and compare it with step 3 there. Before this morning, the person who looks after the test site has switched reservation reminders on for the test site and pointed Jordan Pryce's address at an inbox you can read on your phone; ask Jacob which inbox, and if that is not so, record Blocked. Start after 8:30 in the morning, Denver time. If the e-mail service itself is down, record Blocked, not Fail.",
+    "reset": "The e-mail and the notice stay where they are; the next reset of the test accounts clears the notice and the booking.",
+    "lookFor": [
+     "Would a homeowner know from the e-mail alone how much comes back, to which card, and that they have nothing to do?",
+     "Does the sender name read as HOA HX or the community, not a test name or a stranger's address?",
+     "Does the sentence about the money match what happened (the whole amount, back to the card)?"
+    ],
+    "always": [
+     "No error message, blank screen or spinner that never stops, at any step.",
+     "Nothing cut off, overlapping, or too small to read or tap.",
+     "Every button says what it does, and the words are plain and calm.",
+     "You always knew what to do next."
+    ],
+    "whyManual": "third-party",
+    "expectNotProvable": null,
+    "missing": [],
+    "split": false,
+    "near": "pr-clubhouse-approval"
+   },
+   "order": {
+    "group": "now",
+    "why": ""
+   },
+   "entryLink": true,
+   "entryNeeds": [],
+   "checked": [
+    {
+     "account": "homeowner-owes",
+     "as": "homeowner-owes",
+     "device": "android,iphone,web",
+     "ok": false,
+     "heading": "Access Denied",
+     "problem": "no_access",
+     "at": "2026-11-05T02:13:45.883Z",
+     "finalPath": "/access-denied"
+    }
+   ],
+   "entryMenu": "Property › My Amenities",
+   "ids": []
+  },
+  {
+   "id": "card-qa-092",
+   "kind": "card",
+   "status": "live",
+   "mapStatus": null,
+   "title": "The president cancels a homeowner's paid clubhouse booking, picks a reason, and the whole amount goes back to the card through the real payment processor",
+   "area": "finance-payments",
+   "entry": "/my-clubhouse",
+   "entryLabel": null,
+   "entrySection": null,
+   "summary": "",
+   "preconditions": [],
+   "steps": [
+    {
+     "do": "As the homeowner: sign in as Jordan Pryce and choose \"My Amenities\" in the menu (on a phone, \"More\" first). Among the spaces at the top of the \"Explore spaces\" tab, press the amenity Jacob named.",
+     "see": "The heading reads \"Book the\" and the amenity's name, with \"Select Date\" and a calendar below it.",
+     "who": "homeowner-owes"
+    },
+    {
+     "do": "As the homeowner: under \"Select Date\" choose a day at least a week ahead, under \"Select Time\" choose a start and an end one hour apart at a free time, type \"Hands-on check: staff cancel\" in \"Event Name\" and 2 in \"Number of Attendees\", then press \"Confirm reservation\".",
+     "see": "A window titled \"Pay for your booking\" opens. It lists \"Booking fee\", \"Deposit\" and \"Total\" with amounts. Write down the amount on the line \"Total\".",
+     "who": "homeowner-owes"
+    },
+    {
+     "do": "As the homeowner: type the sandbox test card number, its expiry date, security code and ZIP code (they are on the account panel) into the card fields and press the button that reads \"Pay\" followed by the Total (for example \"Pay $75.00\").",
+     "see": "The window closes and the message \"Payment received. Your booking is paid.\" appears for a few seconds.",
+     "who": "homeowner-owes"
+    },
+    {
+     "do": "As the homeowner: open the \"My reservations\" tab and find \"Hands-on check: staff cancel\" under \"Upcoming\" in \"My Bookings\". Then sign out.",
+     "see": "The booking is listed with \"Approved\" and the chip \"Paid\".",
+     "who": "homeowner-owes"
+    },
+    {
+     "do": "As the president: sign in as Dana Whitfield (password, then the two-step code) and choose \"Clubhouse Reservations\" in the menu (on a phone, \"More\" first).",
+     "see": "The page \"Clubhouse Management\" opens with the tabs \"Calendar\", \"All requests\" and \"Access history\".",
+     "who": "homeowner-owes"
+    },
+    {
+     "do": "As the president: open the \"All requests\" tab, type \"staff cancel\" in \"Search by title or resident…\", and press the booking \"Hands-on check: staff cancel\".",
+     "see": "A window titled \"Hands-on check: staff cancel\" opens with the chip \"Paid\" and, under \"Admin Actions\", the buttons \"Mark Checked In\" and \"Cancel Reservation\".",
+     "who": "homeowner-owes"
+    },
+    {
+     "do": "As the president: type \"Hands-on check: the room is closed for repairs\" in \"Admin Notes\", then press \"Cancel Reservation\".",
+     "see": "A box opens asking \"Why are you cancelling this paid booking?\" with a list that reads \"Pick a reason\". Under it, one line reads the Total you wrote down in step 2, followed by \"goes back to the card ending\" and the last four digits of the sandbox test card. The buttons are \"Cancel and return the money\" (greyed out until a reason is picked) and \"Keep the booking\".",
+     "who": "homeowner-owes"
+    },
+    {
+     "do": "As the president: open the reason list.",
+     "see": "It offers exactly: \"The amenity is unavailable\", \"The booking breaks a community rule\", \"A duplicate booking\", \"The homeowner asked\" and \"Other (say why in the note)\".",
+     "who": "homeowner-owes"
+    },
+    {
+     "do": "As the president: choose \"The amenity is unavailable\" and press \"Cancel and return the money\".",
+     "see": "The window closes. In the list, \"Hands-on check: staff cancel\" now shows \"Cancelled\" and the chip \"Returned\". It does not show \"Refund owed\".",
+     "who": "homeowner-owes"
+    },
+    {
+     "do": "As the president: press the booking again to open it.",
+     "see": "The window shows the chip \"Returned\" and the line \"<the Total from step 2> returned to the card or account the resident paid with.\" The \"Admin Notes\" part shows your note, and the actions read \"This reservation is cancelled.\" There is no \"Try the return again\" button.",
+     "who": "homeowner-owes"
+    },
+    {
+     "do": "As the president: sign out. As the homeowner: sign in as Jordan Pryce again, choose \"My Amenities\", open the \"My reservations\" tab and press \"Hands-on check: staff cancel\".",
+     "see": "The booking shows \"Cancelled\" and the chip \"Returned\", with the line \"<the Total from step 2> returned to the card or account it was paid with.\" There is no button to pay or to cancel.",
+     "who": "homeowner-owes"
+    }
+   ],
+   "outcome": null,
+   "states": [],
+   "handoff": null,
+   "storyHash": "e05fc0e10d02",
+   "specs": [],
+   "cards": [],
+   "defects": [],
+   "oneShot": false,
+   "oneShotPlan": null,
+   "phoneCue": true,
+   "inHand": false,
+   "minutes": {
+    "full": 15,
+    "spot": 2
+   },
+   "tier": {
+    "web": 2,
+    "iphone": 4,
+    "android": 4
+   },
+   "behind": {
+    "iphone": {
+     "state": "ok",
+     "dated": false
+    },
+    "android": {
+     "state": "ok",
+     "dated": false
+    }
+   },
+   "roles": [
+    {
+     "role": "homeowner",
+     "primary": true,
+     "rec": {
+      "web": "full",
+      "iphone": "spot",
+      "android": "spot"
+     },
+     "reason": {
+      "web": "a hands-on check: every step on this device",
+      "iphone": "a hands-on check run in full elsewhere: a two-minute look here",
+      "android": "a hands-on check run in full elsewhere: a two-minute look here"
+     },
+     "account": {
+      "web": "homeowner-owes",
+      "iphone": "homeowner-owes",
+      "android": "homeowner-owes"
+     },
+     "tier": {
+      "web": 2,
+      "iphone": 4,
+      "android": 4
+     }
+    }
+   ],
+   "card": {
+    "id": "QA-092",
+    "n": 92,
+    "label": "Hands-on check 92",
+    "status": "ready",
+    "draft": false,
+    "device": "any",
+    "env": "staging",
+    "production": false,
+    "setup": "Before the run, Jacob has switched booking payments on for Cedar Hollow's test site, has switched the automatic return of booking payments on, and has given one amenity a booking fee and a deposit; ask him which amenity. That amenity must confirm bookings right away, without the staff's approval. If the booking shows \"Pending\" in step 4, record Blocked. If the payment window in step 3 says \"Online payments are not yet available for this community\", or the booking is confirmed with no payment window, record Blocked. If the card fields never appear, the payment sandbox is down: record Blocked, not Fail. If the line in step 7 says the money \"is owed back\" and the button reads \"Cancel the booking\", the automatic return is off: record Blocked. The calendar needs a free hour at least a week ahead; if none is free, record Blocked.",
+    "reset": "The booking stays cancelled and returned on Jordan Pryce's account, and the payment stays voided (or refunded, if it had settled) at the payment sandbox, until the next reset of the test accounts. Run \"The homeowner gets an e-mail the next morning…\" (the card after this one) the next morning, before the reset.",
+    "lookFor": [
+     "Before you confirmed, could you tell exactly how much would go back and to which card?",
+     "Is it clear to the homeowner, from the booking alone, that the booking was cancelled and that the whole amount came back?"
+    ],
+    "always": [
+     "No error message, blank screen or spinner that never stops, at any step.",
+     "Nothing cut off, overlapping, or too small to read or tap.",
+     "Every button says what it does, and the words are plain and calm.",
+     "You always knew what to do next."
+    ],
+    "whyManual": "third-party",
+    "expectNotProvable": null,
+    "missing": [],
+    "split": false,
+    "near": "pr-clubhouse-approval"
+   },
+   "order": {
+    "group": "now",
+    "why": ""
+   },
+   "entryLink": true,
+   "entryNeeds": [],
+   "checked": [
+    {
+     "account": "homeowner-owes",
+     "as": "homeowner-owes",
+     "device": "android,iphone,web",
+     "ok": false,
+     "heading": "Access Denied",
+     "problem": "no_access",
+     "at": "2026-11-05T02:13:45.883Z",
+     "finalPath": "/access-denied"
+    }
+   ],
+   "entryMenu": "Property › My Amenities",
    "ids": []
   },
   {
@@ -63487,7 +63804,12 @@ textarea{resize:vertical;min-height:40px}
     "tests/unit/violations.test.js"
    ],
    "cards": [],
-   "defects": [],
+   "defects": [
+    {
+     "id": "F789",
+     "title": "A resident invited to a home is refused Parking, Requests, Payments and My Household · Cause: the resident Dashboard drew View all requests and Full Parking …"
+    }
+   ],
    "oneShot": false,
    "oneShotPlan": "Each try closes a report. File two new reports before each device.",
    "phoneCue": true,
@@ -67484,47 +67806,49 @@ textarea{resize:vertical;min-height:40px}
    "kind": "workflow",
    "status": "coming",
    "mapStatus": "launch",
-   "title": "Approve, deny or assign an HOA Administrator",
+   "title": "Approve, deny or assign an HOA President",
    "area": "administration-onboarding",
    "entry": "/platform/access-requests",
-   "entryLabel": "HOA Admin Requests",
+   "entryLabel": "HOA President requests",
    "entrySection": "Business",
-   "summary": "Platform staff review requests for HOA Administrator access, approve or deny each with a reason, assign an Administrator directly by e-mail, and remove an Administrator's access. This page deals with HOA Administrators only.",
+   "summary": "Platform staff review requests for a community's HOA President access, approve or deny each with a reason, assign a President directly by e-mail, and remove a President's access. This page deals with the HOA President only; the President is community-wide, so no unit is asked.",
    "preconditions": [
-    "Signed in as Platform Owner or Platform Support"
+    "Signed in as Platform Owner (Platform Support is refused this page)"
    ],
    "steps": [
     {
-     "do": "Open HOA Admin Requests.",
-     "see": "The pending requests, with Filter by HOA and the note that this page is for HOA Administrators only."
+     "do": "Open HOA President requests.",
+     "see": "The pending requests, with Filter by HOA and the note that this page is for HOA President requests only."
     },
     {
      "do": "Choose Approve on a request.",
-     "see": "Approve HOA Admin Request opens; write under Why you're approving this request (at least 10 characters) and choose Approve as HOA Admin. The reason is kept for staff; the person never sees it."
+     "see": "Approve HOA President request opens; write under Why you're approving this request (at least 10 characters) and choose Approve as HOA President. The reason is kept for staff; the person never sees it."
     },
     {
      "do": "Or choose Deny, give the reason and confirm.",
      "see": "Request denied. They are told the reason by email."
     },
     {
-     "do": "To add someone without a request, use Manually Assign HOA Administrator: the person's e-mail, the HOA, a reason, then Assign HOA Admin.",
-     "see": "The e-mail is now an HOA Administrator of that community."
+     "do": "To add someone without a request, use Assign an HOA President: the person's e-mail, the HOA, a reason, then Assign HOA President.",
+     "see": "The e-mail is now an HOA President of that community."
     },
     {
-     "do": "To take access away, choose Remove HOA Admin Access and give the reason.",
-     "see": "HOA Admin access removed; the change is written to the shared history."
+     "do": "To take access away, choose Remove HOA President access and give the reason.",
+     "see": "HOA President access removed; the change is written to the shared history."
     }
    ],
-   "outcome": "Only the right people hold HOA Administrator access, and each grant or removal has a named reason.",
+   "outcome": "Only the right people hold HOA President access, and each grant or removal has a named reason.",
    "states": [
-    "With nothing waiting, No HOA Admin requests shows",
+    "With nothing waiting, No HOA President requests shows",
     "A person with no account yet is refused: they must register first",
     "A missing e-mail or HOA keeps the assign button from going through",
     "A request that cannot be approved or denied says We couldn't approve or We couldn't deny"
    ],
    "handoff": null,
-   "storyHash": "b43007a4093e",
-   "specs": [],
+   "storyHash": "1d37f1c0bcbb",
+   "specs": [
+    "tests/ui/platform-owner/platform-owner-president-requests-f757.spec.ts"
+   ],
    "cards": [],
    "defects": [],
    "oneShot": true,
@@ -67568,30 +67892,6 @@ textarea{resize:vertical;min-height:40px}
       "web": "platform-owner",
       "iphone": "platform-owner",
       "android": "platform-owner"
-     },
-     "tier": {
-      "web": 4,
-      "iphone": null,
-      "android": null
-     }
-    },
-    {
-     "role": "platform-support",
-     "primary": false,
-     "rec": {
-      "web": "spot",
-      "iphone": "skip",
-      "android": "skip"
-     },
-     "reason": {
-      "web": "same family and screen, no automated test as this role: a two-minute look",
-      "iphone": "a desk tool: not checked on a phone (the shell sign-in covers the role once)",
-      "android": "a desk tool: not checked on a phone (the shell sign-in covers the role once)"
-     },
-     "account": {
-      "web": "platform-support",
-      "iphone": "platform-support",
-      "android": "platform-support"
      },
      "tier": {
       "web": 4,
@@ -68273,6 +68573,7 @@ textarea{resize:vertical;min-height:40px}
    "specs": [
     "tests/ui/president/president-community-import.spec.ts",
     "tests/ui/president/president-import-column-suggestions.spec.ts",
+    "tests/ui/president/president-import-draft-balances.spec.ts",
     "tests/ui/treasurer/treasurer-payments-ledger.spec.ts",
     "tests/ui/homeowner/homeowner-opening-balance.spec.ts"
    ],
@@ -70193,7 +70494,12 @@ textarea{resize:vertical;min-height:40px}
     "tests/ui/homeowner/homeowner-preferred-name.spec.ts"
    ],
    "cards": [],
-   "defects": [],
+   "defects": [
+    {
+     "id": "F790",
+     "title": "Activate account with AutoPay chosen lands on Access Denied, not Payments · Cause: the setup wizard offered AutoPay to a resident with no home, whose Activat…"
+    }
+   ],
    "oneShot": false,
    "oneShotPlan": "Setup can be done once per account. For each device, add another new home and invite your own address again with a new plus ending, then set up that account.",
    "phoneCue": true,
@@ -75600,6 +75906,152 @@ textarea{resize:vertical;min-height:40px}
    "ids": []
   },
   {
+   "id": "card-qa-097",
+   "kind": "card",
+   "status": "live",
+   "mapStatus": null,
+   "title": "The president can send a second reminder about waiting opening balances the next day, and not twice in one day",
+   "area": "platform-operations",
+   "entry": "/properties/import",
+   "entryLabel": null,
+   "entrySection": null,
+   "summary": "",
+   "preconditions": [],
+   "steps": [
+    {
+     "do": "As the president, on the computer: sign in as Dana Whitfield (password, then the two-step code), on the page \"Choose a community\", choose the row with the name of the community Jacob named and the tag \"HOA President\", choose \"Import a Spreadsheet\" in the menu, and press \"Review\" on the row of your file under \"Imports not finished yet\".",
+     "see": "The notice \"Waiting for the treasurer\" says \"Reminded on\" followed by yesterday's date written out in full, such as \"December 2, 2026\", and the button \"Send a reminder\" is back.",
+     "who": "president"
+    },
+    {
+     "do": "As the president: press \"Send a reminder\". Note the time.",
+     "see": "The notice now says \"Reminded on\" followed by today's date, and the button \"Send a reminder\" is gone.",
+     "who": "president"
+    },
+    {
+     "do": "As the president: reload the page.",
+     "see": "There is still no \"Send a reminder\" button today.",
+     "who": "president"
+    },
+    {
+     "do": "As the treasurer, on the phone: open the inbox Jacob set up for Nadia Adeyemi and watch it for up to ten minutes (look in spam too).",
+     "see": "Exactly one new reminder e-mail has arrived today, after the time you noted, with the subject \"Reminder: opening balances are waiting for your approval — \" followed by the community's name; yesterday's reminder is still there, so there are two reminders in all.",
+     "who": "president"
+    }
+   ],
+   "outcome": null,
+   "states": [],
+   "handoff": null,
+   "storyHash": "696495ecf648",
+   "specs": [],
+   "cards": [],
+   "defects": [],
+   "oneShot": false,
+   "oneShotPlan": null,
+   "phoneCue": true,
+   "inHand": false,
+   "minutes": {
+    "full": 14,
+    "spot": 2
+   },
+   "tier": {
+    "web": 2,
+    "iphone": 2,
+    "android": null
+   },
+   "behind": {
+    "iphone": {
+     "state": "ok",
+     "dated": false
+    },
+    "android": {
+     "state": "ok",
+     "dated": false
+    }
+   },
+   "roles": [
+    {
+     "role": "president",
+     "primary": true,
+     "rec": {
+      "web": "full",
+      "iphone": "full",
+      "android": "skip"
+     },
+     "reason": {
+      "web": "a hands-on check: every step on this device",
+      "iphone": "a hands-on check: every step on this device",
+      "android": "a hands-on check not asked on this device"
+     },
+     "account": {
+      "web": "president",
+      "iphone": "president",
+      "android": null
+     },
+     "tier": {
+      "web": 2,
+      "iphone": 2,
+      "android": null
+     }
+    }
+   ],
+   "card": {
+    "id": "QA-097",
+    "n": 97,
+    "label": "Hands-on check 97",
+    "status": "ready",
+    "draft": false,
+    "device": "two-devices",
+    "env": "staging",
+    "production": false,
+    "setup": "QA-096 was run on the previous day (write both run names in your notes), and nobody has approved the opening balances since: the test community Jacob named is still in Preview with the balances waiting on Nadia Adeyemi. Run this card after 9 in the morning. Nadia Adeyemi's address is still the inbox Jacob set up. If the e-mail service itself is down, record Blocked, not Fail. This card applies once the change that holds opening balances as a draft is on the test site; until then record Blocked.",
+    "reset": "The balances still wait on Nadia Adeyemi, now with two reminders kept on the import, and the community stays in Preview. Nothing is approved. Jacob clears the test community before QA-095 is run again.",
+    "lookFor": [
+     "On the first look today, was it clear from the date beside \"Reminded on\" that the last reminder went yesterday?"
+    ],
+    "always": [
+     "No error message, blank screen or spinner that never stops, at any step.",
+     "Nothing cut off, overlapping, or too small to read or tap.",
+     "Every button says what it does, and the words are plain and calm.",
+     "You always knew what to do next."
+    ],
+    "whyManual": "time",
+    "expectNotProvable": null,
+    "missing": [],
+    "split": false,
+    "near": "pr-community-import"
+   },
+   "order": {
+    "group": "now",
+    "why": ""
+   },
+   "entryLink": true,
+   "entryNeeds": [],
+   "checked": [
+    {
+     "account": "president",
+     "as": "president",
+     "device": "android,iphone,web",
+     "ok": true,
+     "heading": "Bring homes in from a spreadsheet",
+     "problem": null,
+     "at": "2026-11-05T02:19:03.889Z",
+     "finalPath": "/properties/import"
+    }
+   ],
+   "entryMenu": "Administration › Import a Spreadsheet",
+   "ids": [
+    {
+     "id": "QA-096",
+     "title": "a hands-on check card, ready: The president sends the treasurer a reminder about opening balances that wait, and one reminder e-mail arrives"
+    },
+    {
+     "id": "QA-095",
+     "title": "a hands-on check card, ready: The treasurer gets an e-mail when a community in Setup moves to Preview with opening balances waiting, and its link opens them on a phone"
+    }
+   ]
+  },
+  {
    "id": "card-qa-081",
    "kind": "card",
    "status": "live",
@@ -75926,7 +76378,7 @@ textarea{resize:vertical;min-height:40px}
    "preconditions": [],
    "steps": [
     {
-     "do": "As the president: sign in as Dana Whitfield (password, then the two-step code) and choose \"Import a Spreadsheet\" in the menu.",
+     "do": "As the president: sign in as Dana Whitfield (password, then the two-step code). If the page \"Choose a community\" appears, choose the row Cedar Hollow with the tag \"HOA President\". Then choose \"Import a Spreadsheet\" in the menu.",
      "see": "The page opens with two tabs, \"Import\" and \"Import history\".",
      "who": "president"
     },
@@ -75957,7 +76409,7 @@ textarea{resize:vertical;min-height:40px}
     },
     {
      "do": "Open the inbox of the first person (look in spam too) and wait up to ten minutes.",
-     "see": "Exactly one new e-mail has arrived since you pressed the button, in the inbox, not spam, from HOA HX, inviting that person to join Cedar Hollow (its subject names the community). The e-mail from before is still there, so there are two in all.",
+     "see": "Exactly one new e-mail has arrived since you pressed the button, in the inbox, not spam, from HOA HX, with the subject \"You're invited to join Cedar Hollow on HOA HX\". The e-mail from before is still there, so there are two in all.",
      "who": "president"
     },
     {
@@ -75979,7 +76431,7 @@ textarea{resize:vertical;min-height:40px}
    "outcome": null,
    "states": [],
    "handoff": null,
-   "storyHash": "314b34b962cd",
+   "storyHash": "cd0a08933cdc",
    "specs": [],
    "cards": [],
    "defects": [],
@@ -75992,7 +76444,7 @@ textarea{resize:vertical;min-height:40px}
     "spot": 2
    },
    "tier": {
-    "web": 4,
+    "web": 2,
     "iphone": 4,
     "android": 4
    },
@@ -76026,7 +76478,7 @@ textarea{resize:vertical;min-height:40px}
       "android": "president"
      },
      "tier": {
-      "web": 4,
+      "web": 2,
       "iphone": 4,
       "android": 4
      }
@@ -76036,8 +76488,8 @@ textarea{resize:vertical;min-height:40px}
     "id": "QA-090",
     "n": 90,
     "label": "Hands-on check 90",
-    "status": "draft",
-    "draft": true,
+    "status": "ready",
+    "draft": false,
     "device": "any",
     "env": "staging",
     "production": false,
@@ -76055,6 +76507,332 @@ textarea{resize:vertical;min-height:40px}
      "You always knew what to do next."
     ],
     "whyManual": "third-party",
+    "expectNotProvable": null,
+    "missing": [],
+    "split": false,
+    "near": "pr-community-import"
+   },
+   "order": {
+    "group": "now",
+    "why": ""
+   },
+   "entryLink": true,
+   "entryNeeds": [],
+   "checked": [
+    {
+     "account": "president",
+     "as": "president",
+     "device": "android,iphone,web",
+     "ok": true,
+     "heading": "Bring homes in from a spreadsheet",
+     "problem": null,
+     "at": "2026-11-05T02:19:03.889Z",
+     "finalPath": "/properties/import"
+    }
+   ],
+   "entryMenu": "Administration › Import a Spreadsheet",
+   "ids": []
+  },
+  {
+   "id": "card-qa-096",
+   "kind": "card",
+   "status": "live",
+   "mapStatus": null,
+   "title": "The president sends the treasurer a reminder about opening balances that wait, and one reminder e-mail arrives",
+   "area": "platform-operations",
+   "entry": "/properties/import",
+   "entryLabel": null,
+   "entrySection": null,
+   "summary": "",
+   "preconditions": [],
+   "steps": [
+    {
+     "do": "As the president, on the computer: sign in as Dana Whitfield (password, then the two-step code), on the page \"Choose a community\", choose the row with the name of the community Jacob named and the tag \"HOA President\", and choose \"Import a Spreadsheet\" in the menu.",
+     "see": "Under \"Imports not finished yet\" there is a row with your file name that reads \"Homes saved · opening balances waiting on the treasurer · started by Dana Whitfield\".",
+     "who": "president"
+    },
+    {
+     "do": "As the president: press \"Review\" on that row.",
+     "see": "The import opens with the heading \"The homes and people are saved\", a notice \"Waiting for the treasurer\", and a button \"Send a reminder\" inside the notice.",
+     "who": "president"
+    },
+    {
+     "do": "As the president: press \"Send a reminder\". Note the time.",
+     "see": "The notice now says \"Reminded on\" followed by today's date written out in full, such as \"December 2, 2026\", and the button \"Send a reminder\" is gone.",
+     "who": "president"
+    },
+    {
+     "do": "As the president: reload the page.",
+     "see": "The notice still says \"Reminded on\" with today's date, and there is still no \"Send a reminder\" button.",
+     "who": "president"
+    },
+    {
+     "do": "As the treasurer, on the phone: open the inbox Jacob set up for Nadia Adeyemi and watch it for up to ten minutes (look in spam too).",
+     "see": "Exactly one new e-mail arrives after the time you noted, in the inbox, not spam, with the subject \"Reminder: opening balances are waiting for your approval — \" followed by the community's name.",
+     "who": "president"
+    },
+    {
+     "do": "As the treasurer, on the phone: open the e-mail and read it.",
+     "see": "It says that Dana Whitfield saved the homes from your file (its name is given): 2 homes, that its opening balances are held as a draft, and asks you to check them, then approve them or send them back. It has a link \"Open the import\".",
+     "who": "president"
+    },
+    {
+     "do": "As the treasurer, on the phone: tap \"Open the import\" (sign in as Nadia Adeyemi if asked, and if the page \"Choose a community\" appears, choose the row with the name of the community Jacob named and the tag \"HOA Treasurer\").",
+     "see": "That very import opens, with your file name, the total $150.00 and the button \"Approve the opening balances\". Do not press it.",
+     "who": "president"
+    }
+   ],
+   "outcome": null,
+   "states": [],
+   "handoff": null,
+   "storyHash": "038d68b6debd",
+   "specs": [],
+   "cards": [],
+   "defects": [],
+   "oneShot": false,
+   "oneShotPlan": null,
+   "phoneCue": true,
+   "inHand": false,
+   "minutes": {
+    "full": 15,
+    "spot": 2
+   },
+   "tier": {
+    "web": 2,
+    "iphone": 2,
+    "android": null
+   },
+   "behind": {
+    "iphone": {
+     "state": "ok",
+     "dated": false
+    },
+    "android": {
+     "state": "ok",
+     "dated": false
+    }
+   },
+   "roles": [
+    {
+     "role": "president",
+     "primary": true,
+     "rec": {
+      "web": "full",
+      "iphone": "full",
+      "android": "skip"
+     },
+     "reason": {
+      "web": "a hands-on check: every step on this device",
+      "iphone": "a hands-on check: every step on this device",
+      "android": "a hands-on check not asked on this device"
+     },
+     "account": {
+      "web": "president",
+      "iphone": "president",
+      "android": null
+     },
+     "tier": {
+      "web": 2,
+      "iphone": 2,
+      "android": null
+     }
+    }
+   ],
+   "card": {
+    "id": "QA-096",
+    "n": 96,
+    "label": "Hands-on check 96",
+    "status": "ready",
+    "draft": false,
+    "device": "two-devices",
+    "env": "staging",
+    "production": false,
+    "setup": "QA-095 was run earlier today or on an earlier run, and nobody has approved the opening balances since: the test community Jacob named is in Preview with the balances from your spreadsheet waiting on Nadia Adeyemi, and no reminder has been sent today. Nadia Adeyemi's address is still the inbox Jacob set up (ask him which it is). If the e-mail has not arrived ten minutes after step 3 (look in spam too), record Fail with the time you pressed the button; if the e-mail service itself is down, record Blocked, not Fail. This card applies once the change that holds opening balances as a draft is on the test site; until then record Blocked.",
+    "reset": "The reminder is kept on the import. The balances still wait on Nadia Adeyemi for QA-097, which is run on the next day. Jacob clears the test community before QA-095 is run again.",
+    "lookFor": [
+     "Can you tell from the subject alone that this is a reminder of something already sent, not a new request?",
+     "After pressing \"Send a reminder\", is it clear on the page that the reminder went and when?"
+    ],
+    "always": [
+     "No error message, blank screen or spinner that never stops, at any step.",
+     "Nothing cut off, overlapping, or too small to read or tap.",
+     "Every button says what it does, and the words are plain and calm.",
+     "You always knew what to do next."
+    ],
+    "whyManual": "third-party",
+    "expectNotProvable": null,
+    "missing": [],
+    "split": false,
+    "near": "pr-community-import"
+   },
+   "order": {
+    "group": "now",
+    "why": ""
+   },
+   "entryLink": true,
+   "entryNeeds": [],
+   "checked": [
+    {
+     "account": "president",
+     "as": "president",
+     "device": "android,iphone,web",
+     "ok": true,
+     "heading": "Bring homes in from a spreadsheet",
+     "problem": null,
+     "at": "2026-11-05T02:19:03.889Z",
+     "finalPath": "/properties/import"
+    }
+   ],
+   "entryMenu": "Administration › Import a Spreadsheet",
+   "ids": [
+    {
+     "id": "QA-095",
+     "title": "a hands-on check card, ready: The treasurer gets an e-mail when a community in Setup moves to Preview with opening balances waiting, and its link opens them on a phone"
+    },
+    {
+     "id": "QA-097",
+     "title": "a hands-on check card, ready: The president can send a second reminder about waiting opening balances the next day, and not twice in one day"
+    }
+   ]
+  },
+  {
+   "id": "card-qa-094",
+   "kind": "card",
+   "status": "live",
+   "mapStatus": null,
+   "title": "The president takes a 2,000-row spreadsheet through the import on an iPhone, and every step and list stays quick",
+   "area": "platform-operations",
+   "entry": "/properties/import",
+   "entryLabel": null,
+   "entrySection": null,
+   "summary": "",
+   "preconditions": [],
+   "steps": [
+    {
+     "do": "On the iPhone, sign in as Dana Whitfield (password, then the two-step code) then tap \"More\" at the bottom of the screen and tap \"Import a Spreadsheet\".",
+     "see": "The page \"Import a Spreadsheet\" opens with a button \"Import a spreadsheet\".",
+     "who": "president"
+    },
+    {
+     "do": "Tap \"Import a spreadsheet\", then \"Choose a file\", and pick your 2,000-row file.",
+     "see": "Within about ten seconds the step \"Match columns\" opens and the line above the button reads \"3 of 3 columns matched\".",
+     "who": "president"
+    },
+    {
+     "do": "Tap \"Continue to check rows\".",
+     "see": "The step \"Check the rows\" opens, reading \"2000 rows read. Nothing is left that would stop the import.\" The count under \"Ready to go in\" reads 2,000 (or 2000), and a notice says \"Every row can go in\".",
+     "who": "president"
+    },
+    {
+     "do": "Tap the filter \"Ready\" and scroll to the bottom of the list.",
+     "see": "Each row is a card, not a table. Under the cards a line reads \"Showing 50 of 2,000 rows\" and a button reads \"Show 50 more\".",
+     "who": "president"
+    },
+    {
+     "do": "Tap \"Show 50 more\" three times, scrolling down each time.",
+     "see": "Each tap adds 50 cards right away, starting at the first new row, and the line reads \"Showing 200 of 2,000 rows\" after the third tap. Scrolling stays smooth.",
+     "who": "president"
+    },
+    {
+     "do": "Tap \"Search rows\" at the top of the list and type \"Test Owner 1999\".",
+     "see": "The list narrows to one card, \"Row 2000\" (the heading row is row 1), with \"1999 Test Lane\", while you type and with no pause. The keyboard does not cover the card.",
+     "who": "president"
+    },
+    {
+     "do": "Clear the search and tap \"Continue to opening balances\".",
+     "see": "The step \"Opening balances\" opens within about a second, with a total of $200,000.00 and a notice that starts \"Waiting for Nadia Adeyemi\".",
+     "who": "president"
+    },
+    {
+     "do": "Scroll to \"Every home's opening balance (2000)\" (it may read 2,000) and tap \"Search rows\" in that section; type \"1500 Test\".",
+     "see": "One home is listed, \"1500 Test Lane\", with $100.00.",
+     "who": "president"
+    },
+    {
+     "do": "Clear the search, scroll to the bottom of that list, and tap \"Show 50 more\".",
+     "see": "The line under the list changes from \"Showing 50 of 2,000 rows\" to \"Showing 100 of 2,000 rows\" right away.",
+     "who": "president"
+    }
+   ],
+   "outcome": null,
+   "states": [],
+   "handoff": null,
+   "storyHash": "12bb32bd1e2a",
+   "specs": [],
+   "cards": [],
+   "defects": [],
+   "oneShot": false,
+   "oneShotPlan": null,
+   "phoneCue": true,
+   "inHand": false,
+   "minutes": {
+    "full": 15,
+    "spot": 2
+   },
+   "tier": {
+    "web": null,
+    "iphone": 2,
+    "android": null
+   },
+   "behind": {
+    "iphone": {
+     "state": "ok",
+     "dated": false
+    },
+    "android": {
+     "state": "ok",
+     "dated": false
+    }
+   },
+   "roles": [
+    {
+     "role": "president",
+     "primary": true,
+     "rec": {
+      "web": "skip",
+      "iphone": "full",
+      "android": "skip"
+     },
+     "reason": {
+      "web": "a hands-on check not asked on this device",
+      "iphone": "a hands-on check: every step on this device",
+      "android": "a hands-on check not asked on this device"
+     },
+     "account": {
+      "web": null,
+      "iphone": "president",
+      "android": null
+     },
+     "tier": {
+      "web": null,
+      "iphone": 2,
+      "android": null
+     }
+    }
+   ],
+   "card": {
+    "id": "QA-094",
+    "n": 94,
+    "label": "Hands-on check 94",
+    "status": "ready",
+    "draft": false,
+    "device": "iphone",
+    "env": "staging",
+    "production": false,
+    "setup": "A spreadsheet made on a computer in Excel or Numbers and saved to the iPhone (Files or iCloud Drive) as .xlsx or .csv: a header row with \"Address\", \"Owner\" and \"Balance\", then 2,000 rows filled down: the address \"1 Test Lane\" to \"2000 Test Lane\", the owner \"Test Owner 1\" to \"Test Owner 2000\", and 100 as every balance. No empty cells. Use Safari. If the page after you choose the file shows a note that starts \"One match was suggested from its heading\" or contains \"matches were suggested from their headings\", the Assistant is switched on and the matches will differ from this card: record Blocked. If the test site is down, record Blocked. Throughout, if a step takes more than about two seconds to appear after your tap, or the page stops scrolling or answering for a moment, record Fail and say which step.",
+    "reset": "The import waits on the treasurer on the list \"Imports not finished yet\" until the next reset of the test accounts; nothing is approved and no home is created. Nadia Adeyemi gets the usual notice that an import is waiting.",
+    "lookFor": [
+     "Did every step and every tap answer within about a second, with no freeze or blank screen?",
+     "Could you always tell how many rows you were looking at and how to see more?",
+     "Was the phone still easy to use (no heat, no lag in scrolling) by the end?"
+    ],
+    "always": [
+     "No error message, blank screen or spinner that never stops, at any step.",
+     "Nothing cut off, overlapping, or too small to read or tap.",
+     "Every button says what it does, and the words are plain and calm.",
+     "You always knew what to do next."
+    ],
+    "whyManual": "real-device",
     "expectNotProvable": null,
     "missing": [],
     "split": false,
@@ -77101,6 +77879,201 @@ textarea{resize:vertical;min-height:40px}
    ],
    "entryMenu": "Administration › Import a Spreadsheet",
    "ids": []
+  },
+  {
+   "id": "card-qa-095",
+   "kind": "card",
+   "status": "live",
+   "mapStatus": null,
+   "title": "The treasurer gets an e-mail when a community in Setup moves to Preview with opening balances waiting, and its link opens them on a phone",
+   "area": "platform-operations",
+   "entry": "/community-launch",
+   "entryLabel": null,
+   "entrySection": null,
+   "summary": "",
+   "preconditions": [],
+   "steps": [
+    {
+     "do": "As the president, on the computer: sign in as Dana Whitfield (password, then the two-step code). On the page \"Choose a community\", choose the row with the name of the community Jacob named and the tag \"HOA President\".",
+     "see": "That community opens, not Cedar Hollow, and the menu has \"Launch readiness\" and \"Import a Spreadsheet\".",
+     "who": "president"
+    },
+    {
+     "do": "As the president: choose \"Import a Spreadsheet\" in the menu.",
+     "see": "The part \"Bring homes in from a spreadsheet\" says \"Homes and people are saved when you finish. Opening balances wait as a draft for your treasurer.\"",
+     "who": "president"
+    },
+    {
+     "do": "As the president: press \"Import a spreadsheet\", then \"Browse files\", and choose your spreadsheet.",
+     "see": "The file name is shown and the line above the button reads \"3 of 3 columns matched\".",
+     "who": "president"
+    },
+    {
+     "do": "As the president: press \"Continue to check rows\".",
+     "see": "The step \"Check rows\" opens, the count under \"Ready to go in\" reads 2, and the button at the bottom reads \"Save homes and people\".",
+     "who": "president"
+    },
+    {
+     "do": "As the president: press \"Save homes and people\" and wait for the page to finish.",
+     "see": "The heading reads \"The homes and people are saved\" and the line under it says the opening balances are saved as a draft, on no home’s account yet, and that your treasurer approves the total before the community can go Live. The total reads $150.00 and a notice reads \"Waiting for the treasurer\". There is no \"Approve the opening balances\" button and no \"Send a reminder\" button.",
+     "who": "president"
+    },
+    {
+     "do": "As the treasurer, on the phone: open the inbox Jacob set up for Nadia Adeyemi, and note the time.",
+     "see": "No e-mail about opening balances for this community has arrived (look in spam too): while a community is in Setup, nobody is e-mailed.",
+     "who": "president"
+    },
+    {
+     "do": "As the president, on the computer: choose \"Launch readiness\" in the menu.",
+     "see": "The page \"Launch your community\" shows three boxes, Setup, Preview and Live, with Setup highlighted, and the line under them starts \"Only administrators can get in while you set up.\" An item reads \"Opening balances approved by the Treasurer\" marked \"Required · blocks Go Live\". Under \"What’s waiting\" it reads \"Draft total of $150.00 across 2 homes, from\" your file name, then \"The Treasurer can log in once the community is in Preview.\" Under \"Who’s responsible\" it reads \"Nadia Adeyemi, Treasurer\", and under \"Next step\" there is a link \"Check and approve the opening balances\".",
+     "who": "president"
+    },
+    {
+     "do": "As the president: press \"Move to Preview\".",
+     "see": "A box headed \"Why move to Preview now?\" asks for a reason.",
+     "who": "president"
+    },
+    {
+     "do": "As the president: type \"Setup is done; the treasurer checks the balances\" as the reason and press \"Move to Preview\" in the box. Note the time.",
+     "see": "The Preview box is now highlighted, and the line under the boxes starts \"Your board and managers can try everything.\" The item \"Opening balances approved by the Treasurer\" is still there and no longer says the Treasurer can log in once the community is in Preview. The button \"Open to residents (Go Live)\" cannot be pressed, and the line beside it reads \"Finish the blocking items first.\"",
+     "who": "president"
+    },
+    {
+     "do": "As the treasurer, on the phone: watch the inbox for up to ten minutes (look in spam too).",
+     "see": "Exactly one new e-mail about opening balances arrives, after the time you noted in step 9 and none before it, in the inbox, not spam, with the subject \"Opening balances are waiting for your approval — \" followed by the community's name.",
+     "who": "president"
+    },
+    {
+     "do": "As the treasurer, on the phone: open the e-mail and read it.",
+     "see": "It says that while the community was being set up, Dana Whitfield saved the homes from your file (its name is given): 2 homes; that its opening balances are held as a draft; and that you can log in to the community now to check them, then approve them or send them back. It has a link \"Open the import\" and a line saying you get it because you approve opening balances for that community.",
+     "who": "president"
+    },
+    {
+     "do": "As the treasurer, on the phone: tap \"Open the import\". If HOA HX asks you to sign in, sign in as Nadia Adeyemi (password, then the two-step code); if the page \"Choose a community\" appears, choose the row with the name of the community Jacob named and the tag \"HOA Treasurer\".",
+     "see": "HOA HX opens on that community, not Cedar Hollow.",
+     "who": "president"
+    },
+    {
+     "do": "As the treasurer, on the phone: look at the page that opens.",
+     "see": "It is that very import, with your file name, the heading \"The homes and people are saved\", a line asking you to check the total below, then approve it or send it back, and the total $150.00. The button \"Approve the opening balances\" is on the page (it opens only after you compare your own figure). Do not press it.",
+     "who": "president"
+    }
+   ],
+   "outcome": null,
+   "states": [],
+   "handoff": null,
+   "storyHash": "2f0acd106ac8",
+   "specs": [],
+   "cards": [],
+   "defects": [],
+   "oneShot": false,
+   "oneShotPlan": null,
+   "phoneCue": true,
+   "inHand": false,
+   "minutes": {
+    "full": 20,
+    "spot": 2
+   },
+   "tier": {
+    "web": 2,
+    "iphone": 2,
+    "android": null
+   },
+   "behind": {
+    "iphone": {
+     "state": "ok",
+     "dated": false
+    },
+    "android": {
+     "state": "ok",
+     "dated": false
+    }
+   },
+   "roles": [
+    {
+     "role": "president",
+     "primary": true,
+     "rec": {
+      "web": "full",
+      "iphone": "full",
+      "android": "skip"
+     },
+     "reason": {
+      "web": "a hands-on check: every step on this device",
+      "iphone": "a hands-on check: every step on this device",
+      "android": "a hands-on check not asked on this device"
+     },
+     "account": {
+      "web": "president",
+      "iphone": "president",
+      "android": null
+     },
+     "tier": {
+      "web": 2,
+      "iphone": 2,
+      "android": null
+     }
+    }
+   ],
+   "card": {
+    "id": "QA-095",
+    "n": 95,
+    "label": "Hands-on check 95",
+    "status": "ready",
+    "draft": false,
+    "device": "two-devices",
+    "env": "staging",
+    "production": false,
+    "setup": "Before the run, Jacob has set up a second test community, still in Setup (not Cedar Hollow), in which Dana Whitfield is the President and Nadia Adeyemi is the Treasurer, and no other board member is in it. Ask him its name. He has also changed Nadia Adeyemi's address on the test site to an inbox you can read; ask him which inbox it is and which address she signs in with. Her import e-mails are on (they are by default). Have a small spreadsheet ready on the computer: a header row with the three headings \"Address\", \"Owner\" and \"Balance\", and two rows below it with street addresses that start with a house number (such as \"12 Test Lane\" and \"14 Test Lane\"), names you make up (no real people) and balances of 100 and 50. Save it as a .csv or .xlsx file. Use a browser window at full screen width. If the page after you choose the file shows a note that starts \"One match was suggested from its heading\" or contains \"matches were suggested from their headings\", the Assistant is switched on and the column matches will differ from this card: record Blocked. If the e-mail has not arrived ten minutes after step 9 (look in spam too), record Fail with the time you pressed the button; if the e-mail service itself is down, record Blocked, not Fail. This card applies once the change that holds opening balances as a draft is on the test site; until then record Blocked.",
+    "reset": "The test community stays in Preview, with its two homes saved and the opening balances waiting on Nadia Adeyemi. QA-096 and QA-097 use it next; nobody approves the balances until QA-097 is done. Jacob clears the community before this card is run again.",
+    "lookFor": [
+     "Does the e-mail show a sender name that reads as HOA HX, not a stranger's address or a test name?",
+     "Is it clear from the e-mail alone that the homes are already saved and only the opening balances wait for you?",
+     "On Launch readiness, can you tell from the opening balances item alone what is waiting, who must act and what to press next?",
+     "Did the link open the waiting balances in one tap, with no detour through a list, a blank page or the wrong community?"
+    ],
+    "always": [
+     "No error message, blank screen or spinner that never stops, at any step.",
+     "Nothing cut off, overlapping, or too small to read or tap.",
+     "Every button says what it does, and the words are plain and calm.",
+     "You always knew what to do next."
+    ],
+    "whyManual": "third-party",
+    "expectNotProvable": null,
+    "missing": [],
+    "split": false,
+    "near": "pr-community-import"
+   },
+   "order": {
+    "group": "now",
+    "why": ""
+   },
+   "entryLink": true,
+   "entryNeeds": [],
+   "entryOnPhones": false,
+   "checked": [
+    {
+     "account": "president",
+     "as": "president",
+     "device": "android,iphone,web",
+     "ok": true,
+     "heading": "Launch readiness",
+     "problem": null,
+     "at": "2026-11-05T02:19:06.266Z",
+     "finalPath": "/community-launch"
+    }
+   ],
+   "entryNotInMenu": true,
+   "ids": [
+    {
+     "id": "QA-096",
+     "title": "a hands-on check card, ready: The president sends the treasurer a reminder about opening balances that wait, and one reminder e-mail arrives"
+    },
+    {
+     "id": "QA-097",
+     "title": "a hands-on check card, ready: The president can send a second reminder about waiting opening balances the next day, and not twice in one day"
+    }
+   ]
   },
   {
    "id": "card-qa-079",
@@ -79547,10 +80520,16 @@ textarea{resize:vertical;min-height:40px}
   "QA-088": "A homeowner unlocks the phone app with the quick code and taps a tab, and no blue frame is drawn around the page",
   "QA-089": "A homeowner pays with Google Pay on a real Android phone",
   "QA-090": "The president sends the invitations again to everyone not joined, and each person gets one new e-mail whose link works",
-  "QA-091": "A homeowner pays for a clubhouse booking with the real card form, and is offered no bank account"
+  "QA-091": "A homeowner pays for a clubhouse booking with the real card form, and is offered no bank account",
+  "QA-092": "The president cancels a homeowner's paid clubhouse booking, picks a reason, and the whole amount goes back to the card through the real payment processor",
+  "QA-093": "The homeowner gets an e-mail the next morning saying the staff cancelled the booking, with the president's note and the amount that goes back to the card",
+  "QA-094": "The president takes a 2,000-row spreadsheet through the import on an iPhone, and every step and list stays quick",
+  "QA-095": "The treasurer gets an e-mail when a community in Setup moves to Preview with opening balances waiting, and its link opens them on a phone",
+  "QA-096": "The president sends the treasurer a reminder about opening balances that wait, and one reminder e-mail arrives",
+  "QA-097": "The president can send a second reminder about waiting opening balances the next day, and not twice in one day"
  },
  "counts": {
-  "stories": 381,
+  "stories": 387,
   "live": 195,
   "coming": 76,
   "shell": 7,
@@ -79570,21 +80549,21 @@ textarea{resize:vertical;min-height:40px}
   "minutes": {
    "web": 2080,
    "phone": 965,
-   "tier1": 2004,
+   "tier1": 2158,
    "byTier": {
     "web": {
-     "2": 1059,
-     "4": 50,
+     "2": 1143,
+     "4": 30,
      "3": 763
     },
     "iphone": {
-     "2": 514,
-     "4": 957,
+     "2": 584,
+     "4": 972,
      "1": 403,
      "3": 188
     },
     "android": {
-     "4": 1121,
+     "4": 1142,
      "3": 648,
      "1": 28
     }
@@ -79608,16 +80587,16 @@ textarea{resize:vertical;min-height:40px}
   "rentalManagerLive": 2,
   "cardsLinked": 0,
   "cardsUnlinked": [],
-  "cardRows": 90,
-  "cardRowsDraft": 4,
-  "cardSteps": 1515,
+  "cardRows": 96,
+  "cardRowsDraft": 3,
+  "cardSteps": 1564,
   "cardStepsMissing": 118,
   "cardRowsByDevice": {
-   "web": 50,
-   "iphone": 65,
-   "android": 42
+   "web": 54,
+   "iphone": 71,
+   "android": 44
   },
-  "defectsLinked": 6,
+  "defectsLinked": 8,
   "pendingAccounts": [],
   "clarity": {
    "stories": 209,
@@ -79657,7 +80636,7 @@ textarea{resize:vertical;min-height:40px}
     "po-directory-analytics step 4",
     "pv-aggregate-analytics step 1"
    ],
-   "checked": 253,
+   "checked": 259,
    "menuFixed": [
     {
      "story": "card-qa-052",
@@ -80230,6 +81209,18 @@ textarea{resize:vertical;min-height:40px}
      "line": 417
     },
     {
+     "story": "card-qa-093",
+     "before": "",
+     "after": "Property › My Amenities",
+     "line": 401
+    },
+    {
+     "story": "card-qa-092",
+     "before": "",
+     "after": "Property › My Amenities",
+     "line": 401
+    },
+    {
      "story": "card-qa-087",
      "before": "",
      "after": "Financial › Financials",
@@ -80344,6 +81335,12 @@ textarea{resize:vertical;min-height:40px}
      "line": 467
     },
     {
+     "story": "card-qa-097",
+     "before": "",
+     "after": "Administration › Import a Spreadsheet",
+     "line": 336
+    },
+    {
      "story": "card-qa-081",
      "before": "",
      "after": "Administration › Import a Spreadsheet",
@@ -80357,6 +81354,18 @@ textarea{resize:vertical;min-height:40px}
     },
     {
      "story": "card-qa-090",
+     "before": "",
+     "after": "Administration › Import a Spreadsheet",
+     "line": 336
+    },
+    {
+     "story": "card-qa-096",
+     "before": "",
+     "after": "Administration › Import a Spreadsheet",
+     "line": 336
+    },
+    {
+     "story": "card-qa-094",
      "before": "",
      "after": "Administration › Import a Spreadsheet",
      "line": 336
@@ -80428,7 +81437,7 @@ textarea{resize:vertical;min-height:40px}
      "line": 327
     }
    ],
-   "notInMenu": 25,
+   "notInMenu": 26,
    "noResult": [
     "ho-resident-onboarding step 5",
     "ho-resident-onboarding step 8"
@@ -80464,8 +81473,8 @@ textarea{resize:vertical;min-height:40px}
    "pv-aggregate-analytics step 1"
   ],
   "idsInMapText": {
-   "stories": 45,
-   "ids": 58,
+   "stories": 48,
+   "ids": 61,
    "unnamed": []
   },
   "idsInChipTitles": {
@@ -80501,7 +81510,7 @@ textarea{resize:vertical;min-height:40px}
  }
 }
 </script>
-<script id="changes" type="application/json">[{"date": "2026-11-27", "previousGenerated": "2026-11-26T04:56:13-07:00", "new": [], "changed": [{"id": "pr-review-join-request", "from": "3a832540bcb2", "to": "c690c41a7730"}, {"id": "pr-join-requests-and-codes", "from": "f311dc3e8208", "to": "f39ca8c897d7"}, {"id": "pr-clubhouse-approval", "from": "1350159c2e04", "to": "82ec77bb6ce2"}, {"id": "card-qa-091", "from": "75ee8f3cf931", "to": "51045f7ad443"}, {"id": "pr-assign-board-staff-role", "from": "66c31cc06b85", "to": "a2f57cb90a0c"}, {"id": "card-qa-090", "from": "9a7a14a9af58", "to": "314b34b962cd"}], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "0 new, 6 changed, 0 now live, 0 retired"}, {"date": "2026-11-26", "previousGenerated": "2026-11-25T02:21:47-07:00", "new": ["card-qa-091", "card-qa-090"], "changed": [], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "2 new, 0 changed, 0 now live, 0 retired"}, {"date": "2026-11-25", "previousGenerated": "2026-11-24T11:07:24-07:00", "new": [], "changed": [], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "0 new, 0 changed, 0 now live, 0 retired"}, {"date": "2026-11-24", "previousGenerated": "2026-11-23T21:37:55-07:00", "new": [], "changed": [], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "0 new, 0 changed, 0 now live, 0 retired"}, {"date": "2026-11-23", "previousGenerated": "2026-11-22T06:05:23-07:00", "new": [], "changed": [{"id": "card-qa-038", "from": "f597da5ddf53", "to": "79e1f09003e1"}, {"id": "po-billing-accounts", "from": "fce648e52ca8", "to": "e66cbeefad59"}], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "0 new, 2 changed, 0 now live, 0 retired"}, {"date": "2026-11-22", "previousGenerated": "2026-11-20T09:58:20-07:00", "new": ["card-qa-089"], "changed": [{"id": "notification-preferences", "from": "2f08fd9ef3d3", "to": "da145e2c3f78"}, {"id": "ho-delete-account", "from": "2e5a4df03522", "to": "5f254f5989fe"}, {"id": "all-linked-log-in-methods", "from": "b04f8e04bcab", "to": "a39e1ae275ea"}, {"id": "all-passkeys", "from": "4482d5adf305", "to": "832dd505a4f2"}, {"id": "ps-impersonate-readonly", "from": "45c68f05adc2", "to": "39bd05c65420"}, {"id": "all-sign-out-everywhere", "from": "88b00435ce36", "to": "e16336e9bb58"}, {"id": "all-where-logged-in", "from": "c82c6c1053e2", "to": "5ad55cf224f7"}], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "1 new, 7 changed, 0 now live, 0 retired"}, {"date": "2026-11-20", "previousGenerated": "2026-11-18T10:41:42-07:00", "new": ["card-qa-084", "card-qa-085", "card-qa-088", "ho-switch-home-other-window", "card-qa-087", "card-qa-086"], "changed": [], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "6 new, 0 changed, 0 now live, 0 retired"}, {"date": "2026-11-18", "previousGenerated": "2026-11-12T17:32:32-07:00", "new": ["card-qa-083", "all-verify-email", "pr-assign-board-staff-role", "card-qa-081", "card-qa-080", "card-qa-082", "card-qa-079"], "changed": [{"id": "all-create-account", "from": "9bec0b11aa04", "to": "cc54db461f39"}, {"id": "ho-get-started", "from": "869f626efe96", "to": "87d36f9f56c9"}, {"id": "board-get-started", "from": "48067e49fb15", "to": "1c9695bd73b5"}, {"id": "invite-resident", "from": "b5f9fa0f2556", "to": "960b14437d05"}, {"id": "pr-amenity-setup", "from": "5560d790b3dd", "to": "e67fd482cca3"}, {"id": "ho-clubhouse-reservation", "from": "b2993382d5eb", "to": "b7a4ef9503cb"}, {"id": "tr-ledger-adjustment", "from": "e08eaffa031d", "to": "a5179ea1294d"}, {"id": "tr-adjustment-approval", "from": "f26b76e363d4", "to": "6b82df02fcfc"}, {"id": "tr-returned-payment-or-dispute", "from": "c54c7affd3ba", "to": "469f81c21c6d"}, {"id": "pm-refund-screen", "from": "99af385222c6", "to": "2144147cf036"}, {"id": "pr-name-financial-approvers", "from": "e8a729698344", "to": "6db1d53d569e"}, {"id": "tr-refund-with-approver", "from": "8f1a0ceb71db", "to": "f9e062bc95c2"}, {"id": "tr-dues-reminders", "from": "69deda0cdf0e", "to": "b8e130172961"}, {"id": "tr-payment-plan-setup", "from": "5ffaf6ef3b1f", "to": "83f8a0faa9df"}, {"id": "pr-manager-money-tasks", "from": "adbb33dab691", "to": "ff79259de132"}, {"id": "pr-community-import", "from": "9223d7a240d1", "to": "32fd650d4e02"}, {"id": "hoa-setup-wizard", "from": "a1cc086d150b", "to": "e32b14d0b7d1"}, {"id": "ho-resident-onboarding", "from": "de66e309608b", "to": "46ad7a338c38"}], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "7 new, 18 changed, 0 now live, 0 retired"}, {"date": "2026-11-12", "previousGenerated": "2026-11-10T18:57:20-07:00", "new": ["card-qa-032", "card-qa-044", "card-qa-070", "card-qa-031", "card-qa-026", "card-qa-052", "card-qa-051", "card-qa-062", "card-qa-067", "card-qa-066", "card-qa-053", "card-qa-028", "card-qa-072", "card-qa-063", "card-qa-045", "card-qa-078", "card-qa-029", "card-qa-064", "card-qa-057", "card-qa-050", "card-qa-049", "card-qa-077", "card-qa-065", "card-qa-075", "card-qa-061", "card-qa-060", "card-qa-047", "card-qa-046", "card-qa-068", "card-qa-074", "card-qa-071", "card-qa-059", "card-qa-076", "card-qa-038", "card-qa-036", "card-qa-041", "card-qa-009", "card-qa-010", "card-qa-014", "card-qa-042", "card-qa-015", "card-qa-018", "card-qa-037", "card-qa-054", "card-qa-025", "card-qa-004", "card-qa-034", "card-qa-001", "card-qa-013", "card-qa-033", "card-qa-008", "card-qa-007", "card-qa-003", "card-qa-023", "card-qa-016", "card-qa-058", "card-qa-027", "card-qa-039", "card-qa-073", "card-qa-035", "card-qa-002", "card-qa-019", "card-qa-030", "card-qa-020", "card-qa-040", "card-qa-043", "card-qa-069", "card-qa-011", "card-qa-055", "card-qa-017", "card-qa-012", "card-qa-005", "card-qa-006", "card-qa-048", "card-qa-021", "card-qa-022", "card-qa-024"], "changed": [{"id": "pr-clubhouse-approval", "from": "e0205c2ea481", "to": "1350159c2e04"}, {"id": "po-directory-analytics", "from": "5d98d6bc010b", "to": "91228eef909e"}, {"id": "pv-aggregate-analytics", "from": "2ff3876d880c", "to": "a9d8087c5fbf"}], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "77 new, 3 changed, 0 now live, 0 retired"}, {"date": "2026-11-10", "previousGenerated": "2026-11-07T21:44:11-07:00", "new": ["pr-community-home-count"], "changed": [{"id": "re-engage-policy-acknowledge", "from": "adfeb09a6abc", "to": "0e5d094db6e6"}], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "1 new, 1 changed, 0 now live, 0 retired"}, {"date": "2026-11-07", "previousGenerated": "2026-11-04T20:30:36-07:00", "new": [], "changed": [{"id": "all-accept-invitation", "from": "737e98ebe8e0", "to": "0e313579da91"}, {"id": "all-create-account", "from": "ae6bfec010ec", "to": "9bec0b11aa04"}, {"id": "ho-get-started", "from": "342954049b86", "to": "869f626efe96"}, {"id": "ho-manage-tenants", "from": "3889911ed4c0", "to": "df002e068133"}, {"id": "ho-invite-tenant", "from": "9ec7feee72dd", "to": "49734549a23f"}, {"id": "pr-community-import", "from": "8cc1b0fb9b44", "to": "9223d7a240d1"}], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "0 new, 6 changed, 0 now live, 0 retired"}, {"date": "2026-11-04", "previousGenerated": null, "new": ["all-accept-invitation", "all-ask-password-reset", "ho-ask-to-join", "ma-assign-property-manager", "all-idle-sign-out", "notification-preferences", "all-choose-new-password", "all-create-account", "ho-delete-account", "ho-get-started", "pm-get-started", "po-grant-revoke-access", "all-install-app-sign-in", "ma-invite-property-manager", "all-linked-log-in-methods", "all-passkeys", "ps-user-projections", "ps-impersonate-readonly", "shell-account-selector", "all-communities-load-error", "po-repair-community-access", "all-request-access-review", "po-recover-owner-access", "pr-review-join-request", "ho-dashboard-overview", "all-two-step-sign-in", "resident-removed-sign-in-again", "shell-passkey-sign-in", "shell-sign-in", "shell-sign-out", "all-sign-out-everywhere", "board-get-started", "shell-switch-community", "pr-join-requests-and-codes", "shell-two-step-code", "profile-update", "ho-profile-directory-opt-in", "shell-more-page", "po-impersonate-resident", "all-where-logged-in", "re-engage-policy-acknowledge", "rm-act-for-home", "pr-directory-contact", "pr-add-property", "pr-add-tenant", "pr-archive-property", "ad-run-re-engagement", "pr-change-primary-owner", "ho-manage-tenants", "pr-confirm-sale-handoff", "se-export-roster", "ho-hoa-directory", "ad-neighbor-directory", "ho-home-requests", "invite-resident", "ho-invite-tenant", "ho-owner-profile", "pr-reveal-private-contact", "pr-name-owner", "pm-rental-manager-at-owner-request", "ho-name-rental-manager", "pr-title-package", "pr-household-setup", "ho-report-sale", "maintenance-to-vendor", "se-bulk-requests", "pm-add-vendor", "ho-answer-request-question", "pr-maintenance-triage", "pr-completion-photos", "se-export-requests-violations", "resident-after-hours-help", "admin-maintenance-request", "ve-private-changes-refused", "ve-read-work-order-history", "ve-resolve-assigned-work", "ve-review-assigned-work", "ve-reply-on-work-order", "ve-start-assigned-work", "resident-maintenance-request", "all-guest-arrival", "pr-amenity-setup", "resident-vehicle-pet", "architectural-request-to-decision", "pr-clubhouse-approval", "ad-visitor-access-log", "all-gate-check-pass", "ho-architectural-assigned-review", "pr-edit-home-record", "ho-guest-parking-pass", "resident-visitor", "bm-architectural-intake", "ho-household-administrator", "pr-home-building", "pr-architectural-committee", "se-vehicle-permit", "ho-dog-park-checkin", "ho-clubhouse-reservation", "se-review-pet-record", "pr-architectural-review", "ho-home-designations", "staff-parking-analytics", "ho-gate-and-guest-codes", "pr-set-gate-codes", "pr-home-designation", "staff-parking-rules", "ad-manage-dog-park", "pr-architectural-types", "resident-architectural", "refund-two-person", "resident-ask-assistant", "ho-feed-comment-react", "resident-contact-help", "pr-feed-comment-moderation", "announcement-post", "pr-feed-post-photo", "bm-official-feed-post", "event-publish", "ho-read-urgent-alert", "staff-notification-center", "ho-read-notifications", "te-read-community-updates", "ho-event-rsvp", "ho-calendar-schedule", "se-mass-communication", "message-board", "pr-urgent-alert", "se-message-templates", "ad-communication-hub", "staff-notification-templates", "vote-to-certification", "survey-answered", "te-voting-rep-request", "pr-meeting-minutes", "tr-cast-ballot", "resident-ballot", "vote-run", "se-export-board-roster", "bd-own-home-conflict", "pr-board-terms", "ho-survey-response", "ho-architectural-assigned", "pr-vote-certify", "survey-run", "ho-see-board-and-decisions", "document-signature", "at-access-ends-when-matter-expires", "pr-request-signatures", "at-find-matter-document", "pr-legal-matter-end-date", "pr-confidential-document", "au-open-assigned-audit-document", "pr-document-actions", "se-upload-document", "tr-document-versions", "te-read-community-documents", "ho-sign-document", "at-review-signature-history", "card-payment-to-ledger", "ho-accept-payment-plan", "tr-ledger-charge", "tr-refund-request-close", "pr-budget-publish", "tr-ledger-adjustment", "te-refund-ask", "pr-buy-subscription", "tr-assessment-groups", "ho-verify-account-letter", "tr-reports-reconciliation", "tr-adjustment-approval", "budget-draft", "dues-to-payment", "tr-financial-report-export", "tr-payments-export", "ho-payments-tabs", "tr-returned-payment-or-dispute", "pm-refund-screen", "tr-budget-import", "ho-saved-methods", "pr-billing-contacts", "tr-reconcile-deposits", "pr-name-financial-approvers", "tr-collections-assign-follow-up", "ho-pay-dues-online", "tr-ledger-payment-history", "po-platform-invoices", "invoices-late-fees", "tr-reconcile-entry", "tr-manual-payment", "tr-budget-statement", "tr-double-payment-refund", "tr-refund-with-approver", "tr-unexplained-credit-review", "te-finance-violations-review", "tr-one-time-assessment", "po-billing-accounts-list", "ho-my-assessments", "tr-dues-reminders", "ma-portfolio-financials", "po-subscription-renewals", "ho-see-budget", "ho-my-ledger", "tr-collections-letters", "dues-schedule", "tr-payment-plan-setup", "ho-autopay", "pr-community-payment-setup", "tr-sale-credit-settle", "pr-manager-money-tasks", "pr-community-export", "budget-approval", "ma-update-monthly-dues", "pr-trial-ended", "pr-subscription-past-due", "violation-to-delinquency", "ho-violation-acknowledge-correction", "se-bulk-violations", "bd-hoa-admin-no-escalation", "pr-escalation-fine-decision", "ho-violation-hearing", "violation-report-close", "pr-decide-violation-appeal", "bm-escalation-fine", "pr-escalation-hold-cancel", "violation-issue", "pr-violation-types", "pr-violation-fee-schedule", "ho-violation-history", "pr-violation-history", "pr-escalation-hearing-second-approval", "ho-report-community-issue", "te-violation-response", "ho-home-violation-notices", "tr-delinquency-escalation", "pr-violation-notice-review", "bd-keep-a-president", "managed-community", "pr-community-logo", "po-hoa-admin-requests", "ad-re-engagement-campaign", "ad-member-permissions", "pr-give-homeowner-board-role", "pr-community-import", "pr-invite-hoa-administrator", "ma-launch-managed-community", "community-launch-stages", "ma-open-portfolio-community", "bm-board-summary", "pr-board-controls", "pr-remove-from-community", "community-not-open-yet", "hoa-setup-wizard", "ho-resident-onboarding", "pr-board-new-button", "pm-view-hoa-settings", "pr-board-work-queue", "community-onboarding", "ps-directory-readonly", "po-plan-catalogue", "po-deactivate-account", "po-notifications-not-enabled", "po-onboard-hoa", "po-restore-deleted-account", "feedback-review", "po-billing-accounts", "po-directory-analytics", "ps-platform-dashboard", "ps-see-support-authorization", "po-provision-demo-access", "po-suspend-reactivate-hoa", "community-subscription", "po-community-modules-reason", "pr-authorize-support-access", "au-export-monthly-summary", "pr-auditor-access", "pr-legal-holds", "pm-property-history", "tr-audit-records", "pv-aggregate-analytics", "pr-activity-log", "po-billing-events-log", "ad-read-analytics", "po-review-impersonation-log", "po-review-platform-activity", "ma-portfolio-audit", "ho-activity-and-home-timeline", "au-view-assigned-financial-month"], "changed": [], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "287 new, 0 changed, 0 now live, 0 retired"}]</script>
+<script id="changes" type="application/json">[{"date": "2026-12-03", "previousGenerated": "2026-11-27T07:42:21-07:00", "new": ["card-qa-093", "card-qa-092", "card-qa-097", "card-qa-096", "card-qa-094", "card-qa-095"], "changed": [{"id": "ma-portfolio-financials", "from": "91dbe279fcc1", "to": "1faa13d83514"}, {"id": "po-hoa-admin-requests", "from": "b43007a4093e", "to": "1d37f1c0bcbb"}, {"id": "card-qa-090", "from": "314b34b962cd", "to": "cd0a08933cdc"}], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "6 new, 3 changed, 0 now live, 0 retired"}, {"date": "2026-11-27", "previousGenerated": "2026-11-26T04:56:13-07:00", "new": [], "changed": [{"id": "pr-review-join-request", "from": "3a832540bcb2", "to": "c690c41a7730"}, {"id": "pr-join-requests-and-codes", "from": "f311dc3e8208", "to": "f39ca8c897d7"}, {"id": "pr-clubhouse-approval", "from": "1350159c2e04", "to": "82ec77bb6ce2"}, {"id": "card-qa-091", "from": "75ee8f3cf931", "to": "51045f7ad443"}, {"id": "pr-assign-board-staff-role", "from": "66c31cc06b85", "to": "a2f57cb90a0c"}, {"id": "card-qa-090", "from": "9a7a14a9af58", "to": "314b34b962cd"}], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "0 new, 6 changed, 0 now live, 0 retired"}, {"date": "2026-11-26", "previousGenerated": "2026-11-25T02:21:47-07:00", "new": ["card-qa-091", "card-qa-090"], "changed": [], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "2 new, 0 changed, 0 now live, 0 retired"}, {"date": "2026-11-25", "previousGenerated": "2026-11-24T11:07:24-07:00", "new": [], "changed": [], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "0 new, 0 changed, 0 now live, 0 retired"}, {"date": "2026-11-24", "previousGenerated": "2026-11-23T21:37:55-07:00", "new": [], "changed": [], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "0 new, 0 changed, 0 now live, 0 retired"}, {"date": "2026-11-23", "previousGenerated": "2026-11-22T06:05:23-07:00", "new": [], "changed": [{"id": "card-qa-038", "from": "f597da5ddf53", "to": "79e1f09003e1"}, {"id": "po-billing-accounts", "from": "fce648e52ca8", "to": "e66cbeefad59"}], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "0 new, 2 changed, 0 now live, 0 retired"}, {"date": "2026-11-22", "previousGenerated": "2026-11-20T09:58:20-07:00", "new": ["card-qa-089"], "changed": [{"id": "notification-preferences", "from": "2f08fd9ef3d3", "to": "da145e2c3f78"}, {"id": "ho-delete-account", "from": "2e5a4df03522", "to": "5f254f5989fe"}, {"id": "all-linked-log-in-methods", "from": "b04f8e04bcab", "to": "a39e1ae275ea"}, {"id": "all-passkeys", "from": "4482d5adf305", "to": "832dd505a4f2"}, {"id": "ps-impersonate-readonly", "from": "45c68f05adc2", "to": "39bd05c65420"}, {"id": "all-sign-out-everywhere", "from": "88b00435ce36", "to": "e16336e9bb58"}, {"id": "all-where-logged-in", "from": "c82c6c1053e2", "to": "5ad55cf224f7"}], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "1 new, 7 changed, 0 now live, 0 retired"}, {"date": "2026-11-20", "previousGenerated": "2026-11-18T10:41:42-07:00", "new": ["card-qa-084", "card-qa-085", "card-qa-088", "ho-switch-home-other-window", "card-qa-087", "card-qa-086"], "changed": [], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "6 new, 0 changed, 0 now live, 0 retired"}, {"date": "2026-11-18", "previousGenerated": "2026-11-12T17:32:32-07:00", "new": ["card-qa-083", "all-verify-email", "pr-assign-board-staff-role", "card-qa-081", "card-qa-080", "card-qa-082", "card-qa-079"], "changed": [{"id": "all-create-account", "from": "9bec0b11aa04", "to": "cc54db461f39"}, {"id": "ho-get-started", "from": "869f626efe96", "to": "87d36f9f56c9"}, {"id": "board-get-started", "from": "48067e49fb15", "to": "1c9695bd73b5"}, {"id": "invite-resident", "from": "b5f9fa0f2556", "to": "960b14437d05"}, {"id": "pr-amenity-setup", "from": "5560d790b3dd", "to": "e67fd482cca3"}, {"id": "ho-clubhouse-reservation", "from": "b2993382d5eb", "to": "b7a4ef9503cb"}, {"id": "tr-ledger-adjustment", "from": "e08eaffa031d", "to": "a5179ea1294d"}, {"id": "tr-adjustment-approval", "from": "f26b76e363d4", "to": "6b82df02fcfc"}, {"id": "tr-returned-payment-or-dispute", "from": "c54c7affd3ba", "to": "469f81c21c6d"}, {"id": "pm-refund-screen", "from": "99af385222c6", "to": "2144147cf036"}, {"id": "pr-name-financial-approvers", "from": "e8a729698344", "to": "6db1d53d569e"}, {"id": "tr-refund-with-approver", "from": "8f1a0ceb71db", "to": "f9e062bc95c2"}, {"id": "tr-dues-reminders", "from": "69deda0cdf0e", "to": "b8e130172961"}, {"id": "tr-payment-plan-setup", "from": "5ffaf6ef3b1f", "to": "83f8a0faa9df"}, {"id": "pr-manager-money-tasks", "from": "adbb33dab691", "to": "ff79259de132"}, {"id": "pr-community-import", "from": "9223d7a240d1", "to": "32fd650d4e02"}, {"id": "hoa-setup-wizard", "from": "a1cc086d150b", "to": "e32b14d0b7d1"}, {"id": "ho-resident-onboarding", "from": "de66e309608b", "to": "46ad7a338c38"}], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "7 new, 18 changed, 0 now live, 0 retired"}, {"date": "2026-11-12", "previousGenerated": "2026-11-10T18:57:20-07:00", "new": ["card-qa-032", "card-qa-044", "card-qa-070", "card-qa-031", "card-qa-026", "card-qa-052", "card-qa-051", "card-qa-062", "card-qa-067", "card-qa-066", "card-qa-053", "card-qa-028", "card-qa-072", "card-qa-063", "card-qa-045", "card-qa-078", "card-qa-029", "card-qa-064", "card-qa-057", "card-qa-050", "card-qa-049", "card-qa-077", "card-qa-065", "card-qa-075", "card-qa-061", "card-qa-060", "card-qa-047", "card-qa-046", "card-qa-068", "card-qa-074", "card-qa-071", "card-qa-059", "card-qa-076", "card-qa-038", "card-qa-036", "card-qa-041", "card-qa-009", "card-qa-010", "card-qa-014", "card-qa-042", "card-qa-015", "card-qa-018", "card-qa-037", "card-qa-054", "card-qa-025", "card-qa-004", "card-qa-034", "card-qa-001", "card-qa-013", "card-qa-033", "card-qa-008", "card-qa-007", "card-qa-003", "card-qa-023", "card-qa-016", "card-qa-058", "card-qa-027", "card-qa-039", "card-qa-073", "card-qa-035", "card-qa-002", "card-qa-019", "card-qa-030", "card-qa-020", "card-qa-040", "card-qa-043", "card-qa-069", "card-qa-011", "card-qa-055", "card-qa-017", "card-qa-012", "card-qa-005", "card-qa-006", "card-qa-048", "card-qa-021", "card-qa-022", "card-qa-024"], "changed": [{"id": "pr-clubhouse-approval", "from": "e0205c2ea481", "to": "1350159c2e04"}, {"id": "po-directory-analytics", "from": "5d98d6bc010b", "to": "91228eef909e"}, {"id": "pv-aggregate-analytics", "from": "2ff3876d880c", "to": "a9d8087c5fbf"}], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "77 new, 3 changed, 0 now live, 0 retired"}, {"date": "2026-11-10", "previousGenerated": "2026-11-07T21:44:11-07:00", "new": ["pr-community-home-count"], "changed": [{"id": "re-engage-policy-acknowledge", "from": "adfeb09a6abc", "to": "0e5d094db6e6"}], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "1 new, 1 changed, 0 now live, 0 retired"}, {"date": "2026-11-07", "previousGenerated": "2026-11-04T20:30:36-07:00", "new": [], "changed": [{"id": "all-accept-invitation", "from": "737e98ebe8e0", "to": "0e313579da91"}, {"id": "all-create-account", "from": "ae6bfec010ec", "to": "9bec0b11aa04"}, {"id": "ho-get-started", "from": "342954049b86", "to": "869f626efe96"}, {"id": "ho-manage-tenants", "from": "3889911ed4c0", "to": "df002e068133"}, {"id": "ho-invite-tenant", "from": "9ec7feee72dd", "to": "49734549a23f"}, {"id": "pr-community-import", "from": "8cc1b0fb9b44", "to": "9223d7a240d1"}], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "0 new, 6 changed, 0 now live, 0 retired"}, {"date": "2026-11-04", "previousGenerated": null, "new": ["all-accept-invitation", "all-ask-password-reset", "ho-ask-to-join", "ma-assign-property-manager", "all-idle-sign-out", "notification-preferences", "all-choose-new-password", "all-create-account", "ho-delete-account", "ho-get-started", "pm-get-started", "po-grant-revoke-access", "all-install-app-sign-in", "ma-invite-property-manager", "all-linked-log-in-methods", "all-passkeys", "ps-user-projections", "ps-impersonate-readonly", "shell-account-selector", "all-communities-load-error", "po-repair-community-access", "all-request-access-review", "po-recover-owner-access", "pr-review-join-request", "ho-dashboard-overview", "all-two-step-sign-in", "resident-removed-sign-in-again", "shell-passkey-sign-in", "shell-sign-in", "shell-sign-out", "all-sign-out-everywhere", "board-get-started", "shell-switch-community", "pr-join-requests-and-codes", "shell-two-step-code", "profile-update", "ho-profile-directory-opt-in", "shell-more-page", "po-impersonate-resident", "all-where-logged-in", "re-engage-policy-acknowledge", "rm-act-for-home", "pr-directory-contact", "pr-add-property", "pr-add-tenant", "pr-archive-property", "ad-run-re-engagement", "pr-change-primary-owner", "ho-manage-tenants", "pr-confirm-sale-handoff", "se-export-roster", "ho-hoa-directory", "ad-neighbor-directory", "ho-home-requests", "invite-resident", "ho-invite-tenant", "ho-owner-profile", "pr-reveal-private-contact", "pr-name-owner", "pm-rental-manager-at-owner-request", "ho-name-rental-manager", "pr-title-package", "pr-household-setup", "ho-report-sale", "maintenance-to-vendor", "se-bulk-requests", "pm-add-vendor", "ho-answer-request-question", "pr-maintenance-triage", "pr-completion-photos", "se-export-requests-violations", "resident-after-hours-help", "admin-maintenance-request", "ve-private-changes-refused", "ve-read-work-order-history", "ve-resolve-assigned-work", "ve-review-assigned-work", "ve-reply-on-work-order", "ve-start-assigned-work", "resident-maintenance-request", "all-guest-arrival", "pr-amenity-setup", "resident-vehicle-pet", "architectural-request-to-decision", "pr-clubhouse-approval", "ad-visitor-access-log", "all-gate-check-pass", "ho-architectural-assigned-review", "pr-edit-home-record", "ho-guest-parking-pass", "resident-visitor", "bm-architectural-intake", "ho-household-administrator", "pr-home-building", "pr-architectural-committee", "se-vehicle-permit", "ho-dog-park-checkin", "ho-clubhouse-reservation", "se-review-pet-record", "pr-architectural-review", "ho-home-designations", "staff-parking-analytics", "ho-gate-and-guest-codes", "pr-set-gate-codes", "pr-home-designation", "staff-parking-rules", "ad-manage-dog-park", "pr-architectural-types", "resident-architectural", "refund-two-person", "resident-ask-assistant", "ho-feed-comment-react", "resident-contact-help", "pr-feed-comment-moderation", "announcement-post", "pr-feed-post-photo", "bm-official-feed-post", "event-publish", "ho-read-urgent-alert", "staff-notification-center", "ho-read-notifications", "te-read-community-updates", "ho-event-rsvp", "ho-calendar-schedule", "se-mass-communication", "message-board", "pr-urgent-alert", "se-message-templates", "ad-communication-hub", "staff-notification-templates", "vote-to-certification", "survey-answered", "te-voting-rep-request", "pr-meeting-minutes", "tr-cast-ballot", "resident-ballot", "vote-run", "se-export-board-roster", "bd-own-home-conflict", "pr-board-terms", "ho-survey-response", "ho-architectural-assigned", "pr-vote-certify", "survey-run", "ho-see-board-and-decisions", "document-signature", "at-access-ends-when-matter-expires", "pr-request-signatures", "at-find-matter-document", "pr-legal-matter-end-date", "pr-confidential-document", "au-open-assigned-audit-document", "pr-document-actions", "se-upload-document", "tr-document-versions", "te-read-community-documents", "ho-sign-document", "at-review-signature-history", "card-payment-to-ledger", "ho-accept-payment-plan", "tr-ledger-charge", "tr-refund-request-close", "pr-budget-publish", "tr-ledger-adjustment", "te-refund-ask", "pr-buy-subscription", "tr-assessment-groups", "ho-verify-account-letter", "tr-reports-reconciliation", "tr-adjustment-approval", "budget-draft", "dues-to-payment", "tr-financial-report-export", "tr-payments-export", "ho-payments-tabs", "tr-returned-payment-or-dispute", "pm-refund-screen", "tr-budget-import", "ho-saved-methods", "pr-billing-contacts", "tr-reconcile-deposits", "pr-name-financial-approvers", "tr-collections-assign-follow-up", "ho-pay-dues-online", "tr-ledger-payment-history", "po-platform-invoices", "invoices-late-fees", "tr-reconcile-entry", "tr-manual-payment", "tr-budget-statement", "tr-double-payment-refund", "tr-refund-with-approver", "tr-unexplained-credit-review", "te-finance-violations-review", "tr-one-time-assessment", "po-billing-accounts-list", "ho-my-assessments", "tr-dues-reminders", "ma-portfolio-financials", "po-subscription-renewals", "ho-see-budget", "ho-my-ledger", "tr-collections-letters", "dues-schedule", "tr-payment-plan-setup", "ho-autopay", "pr-community-payment-setup", "tr-sale-credit-settle", "pr-manager-money-tasks", "pr-community-export", "budget-approval", "ma-update-monthly-dues", "pr-trial-ended", "pr-subscription-past-due", "violation-to-delinquency", "ho-violation-acknowledge-correction", "se-bulk-violations", "bd-hoa-admin-no-escalation", "pr-escalation-fine-decision", "ho-violation-hearing", "violation-report-close", "pr-decide-violation-appeal", "bm-escalation-fine", "pr-escalation-hold-cancel", "violation-issue", "pr-violation-types", "pr-violation-fee-schedule", "ho-violation-history", "pr-violation-history", "pr-escalation-hearing-second-approval", "ho-report-community-issue", "te-violation-response", "ho-home-violation-notices", "tr-delinquency-escalation", "pr-violation-notice-review", "bd-keep-a-president", "managed-community", "pr-community-logo", "po-hoa-admin-requests", "ad-re-engagement-campaign", "ad-member-permissions", "pr-give-homeowner-board-role", "pr-community-import", "pr-invite-hoa-administrator", "ma-launch-managed-community", "community-launch-stages", "ma-open-portfolio-community", "bm-board-summary", "pr-board-controls", "pr-remove-from-community", "community-not-open-yet", "hoa-setup-wizard", "ho-resident-onboarding", "pr-board-new-button", "pm-view-hoa-settings", "pr-board-work-queue", "community-onboarding", "ps-directory-readonly", "po-plan-catalogue", "po-deactivate-account", "po-notifications-not-enabled", "po-onboard-hoa", "po-restore-deleted-account", "feedback-review", "po-billing-accounts", "po-directory-analytics", "ps-platform-dashboard", "ps-see-support-authorization", "po-provision-demo-access", "po-suspend-reactivate-hoa", "community-subscription", "po-community-modules-reason", "pr-authorize-support-access", "au-export-monthly-summary", "pr-auditor-access", "pr-legal-holds", "pm-property-history", "tr-audit-records", "pv-aggregate-analytics", "pr-activity-log", "po-billing-events-log", "ad-read-analytics", "po-review-impersonation-log", "po-review-platform-activity", "ma-portfolio-audit", "ho-activity-and-home-timeline", "au-view-assigned-financial-month"], "changed": [], "nowLive": [], "retired": [], "retiredTitles": [], "summary": "287 new, 0 changed, 0 now live, 0 retired"}]</script>
 <script id="retired" type="application/json">[]</script>
 <script id="idwords" type="application/json">[{"pattern": "J-\\d{3}", "word": "item"}, {"pattern": "D-\\d{3}", "word": "decision"}, {"pattern": "A\\d{2,3}(?:-\\d+)?", "word": "card"}, {"pattern": "QA-\\d{3}", "word": "card"}, {"pattern": "F\\d{2,3}", "word": "defect"}, {"pattern": "I-\\d{3}", "word": "issue"}, {"pattern": "E-\\d{3}", "word": "change"}, {"pattern": "HOA-\\d+", "word": "ticket"}, {"pattern": "PT-\\d{3}", "word": "ticket"}, {"pattern": "M\\d{1,2}[a-d]?", "word": "milestone"}, {"pattern": "O\\d{1,2}", "word": "owner"}, {"pattern": "R-\\d+\\.\\d+", "word": "line"}, {"pattern": "CB\\d{1,2}[a-z]?", "word": "package"}, {"pattern": "SB\\d{1,2}[a-z]?", "word": "task"}, {"pattern": "ST\\d{1,2}[a-z]?", "word": "task"}, {"pattern": "AT\\d{1,2}[a-z]?", "word": "task"}, {"pattern": "LV\\d{1,2}", "word": "task"}, {"pattern": "GC\\d{1,2}", "word": "task"}, {"pattern": "SEC\\d{1,2}[a-z]?", "word": "task"}, {"pattern": "CI\\d{1,2}[a-z]?", "word": "task"}, {"pattern": "DS\\d{1,2}[a-z]?", "word": "task"}, {"pattern": "WP\\d{1,2}[a-z]?", "word": "task"}, {"pattern": "SC\\d{1,2}[a-z]?", "word": "task"}, {"pattern": "UX-\\d{1,2}[a-z]?", "word": "task"}, {"pattern": "FO-[A-Z]\\d{2,3}", "word": "task"}, {"pattern": "X\\d{1,2}", "word": "task"}, {"pattern": "U\\d{1,2}", "word": "task"}, {"pattern": "P\\d{1,2}[a-z]?", "word": "package"}, {"pattern": "N\\d{1,2}", "word": "task"}, {"pattern": "T\\d{1,2}", "word": "task"}, {"pattern": "S\\d{1,2}", "word": "task"}, {"pattern": "A\\d[a-z]?", "word": "task"}, {"pattern": "B\\d[a-z]?", "word": "task"}, {"pattern": "C\\d[a-z]?", "word": "task"}]</script>
 <script id="creds" type="application/json">{"site": "https://hoahx-staging.web.app", "pw": "8gbjv5-pzkrt3-2jxqzv-p532zz", "text": "424242", "factor": {"platform-owner": "text", "platform-support": "text", "platform-viewer": "text", "mgmt-admin": "text", "property-manager": "text", "president": "text", "treasurer": "text", "secretary": "text", "board-member": "text", "administrator": "text", "homeowner-owes": null, "homeowner-late": null, "homeowner-autopay": null, "homeowner-paid-up": null, "homeowner-two-communities": null, "committee-reviewer": null, "homeowner-selling": null, "tenant": null, "rental-manager": null, "vendor": null, "auditor": null, "attorney": null, "president-totp": "app", "treasurer-totp": "app", "platform-owner-totp": "app", "platform-support-totp": "app", "board-member-totp": "app", "homeowner-bought": null, "tenant-staying": null, "president-past-trial-totp": "app", "s1-fresh": null}, "app": {"president-totp": "PCHAWA5TSLWSY6BPZ5DA4LVK2RCKQRAM", "treasurer-totp": "JEOTDGOPOGNSQBJBX3XTR2V225WZKITR", "platform-owner-totp": "OVISZDENNOYR5BMZDLLWDWEGKXS7H6JF", "platform-support-totp": "S7C3YYIUW5HYDYDGNL42YYZGTIH7G546", "board-member-totp": "NPUQRGXVYAZZNOROU2NDG723JZJBVJM4", "president-past-trial-totp": "7L2EGRRZFSG6R3AJRD5TKFEX6RYNYMQ3"}}</script>
