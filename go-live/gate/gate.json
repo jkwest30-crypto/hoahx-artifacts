@@ -1,7 +1,7 @@
 {
- "run": "2026-12-03",
- "title": "Run 2026-12-03 · the gate",
- "previous_run": "2026-12-02",
+ "run": "2026-12-04",
+ "title": "Run 2026-12-04 · the gate (stopped here)",
+ "previous_run": "2026-12-03",
  "sections": [
   {
    "name": "Run status",
@@ -9,17 +9,17 @@
     {
      "n": 1,
      "id": "Gate 1",
-     "item": "Approved ahead in chat, shown for the record: the landing order, account lockout held, the bugs you added",
+     "item": "Run stopped at the gate: nothing spawns until you press Send",
      "rec": "No answer needed",
-     "why": "your own words in chat on Dec 2 evening (\"approve 1-10\")",
+     "why": "your word in chat on Dec 3 at 22:04: the early-start row included, no lane starts before your reply",
      "kind": "For your information (nothing to answer)",
      "details": {
-      "ask": "Nothing to answer; this shows what you already approved.",
+      "ask": "Nothing to answer; this tells you the run is waiting for you.",
       "who": "Already decided by you.",
-      "background": "Landing order: the audit fix (PR #252), the workflow map (PR #244), the pipeline batch (PR #235), the privacy guard test (PR #254), own permissions (PR #220), own-role deactivation (PR #246), the unbilled-homes alert (PR #219), the reports that tie (PR #218). The account-lockout batch (PR #234) stays held. Bugs you added: seeded history rows sort first (F783), a series change shown twice (F784); F785 and F786 are gate row 4. The Linear set is held.",
+      "background": "Every lane starts only after your reply is recorded. The window runs from your Send to the 05:45 cutoff, so a late Send shortens it; the money lane (M) and the bug lane (X) then wait a night whatever happens. Fable usage: the second account is at 84 to 85 percent until Fri 20:00, so reviews run on the first account after its 23:59 reset.",
       "owners_next": "No."
      },
-     "link": "docs/launch/runs/2026-12-03/ledger.md"
+     "link": "docs/launch/runs/2026-12-04/plan.md"
     }
    ]
   },
@@ -29,458 +29,337 @@
     {
      "n": 2,
      "id": "Gate 2",
-     "item": "How many group merges into dev tonight: 2 (the queue's default) or 3",
-     "rec": "Send: `2 3 merges`",
-     "why": "eight approved pull requests fall into three groups; with 2 merges the fee cap and both riders wait a night; December Actions spend is 6% of the $150 credit",
+     "item": "How many group merges into dev tonight: one (the spend cap) or two",
+     "rec": "Send: `2 one group`",
+     "why": "December Actions spend is projected at $207.98 against the $150 credit you approved, over the queue's $135 line; one group is enough for the launch blocker",
      "kind": "Your decision",
      "details": {
-      "ask": "Say how many group merges the landing queue may make tonight. Choices: `2 merges` or `3 merges` (recommended). Send it with the other answers on this page.",
-      "who": "You decide; it affects when the money reports and the fee cap reach dev.",
-      "background": "Group 1: pipeline and docs. Group 2: access and the unbilled-homes alert. Group 3: the money reports with the fee cap. Actions spend is $9.20 of $150, under the $135 line.",
+      "ask": "Say how many group merges the landing queue may make tonight. Choices: `one group` (recommended) or `two groups` (the queue is started with a higher spend limit, about $6 more). Send it with your other answers.",
+      "who": "You decide; it affects when the launch blocker and the repair branches reach dev.",
+      "background": "One group would carry the launch blocker (every resident carries a home, PR #257), the passkey upload key fix (F402, the passkey upload key defect), the phone build tool cleanup (PR #263) and the workflow map. The pipeline batch (PR #235) and the account-lockout batch (PR #234) are repaired tonight and land the next night. Actions spend so far is $27.22 of the $150 credit (18 percent).",
       "owners_next": "No.",
-      "if_yes": "The queue serves all three groups, at most 3 merges.",
-      "if_no": "Fee cap and the two riders move to tomorrow."
+      "if_yes": "The queue starts when the access fixer reports the blocker ready, or at 02:00, and makes one merge.",
+      "if_no": "The queue is started with a $250 limit and up to two merges; the second group would carry only repairs not ready before morning."
      },
-     "link": "docs/launch/runs/2026-12-03/intake.md"
+     "link": "docs/launch/runs/2026-12-04/intake.md"
     },
     {
      "n": 3,
      "id": "Gate 3",
-     "item": "Land the card convenience fee cap: the setting accepts the processor's 3.5% program (300 to 350 basis points); no community's fee is switched on",
-     "rec": "Send: `3 approve, land after #218`",
-     "why": "money (class C) needs your approval on record; you asked for the fix on Dec 2; no stored rate on staging or production is touched",
-     "kind": "Your decision",
+     "item": "Approved by your word, shown for the record: the passkey upload key fix (F402) in its own small lane (BT2)",
+     "rec": "No answer needed",
+     "why": "your words in chat on Dec 3 at 13:30: its own small lane, never behind the access lane",
+     "kind": "For your information (nothing to answer)",
      "details": {
-      "ask": "Approve landing branch side/2026-12-02/fee-cap-dual-pricing. Choices: `3 approve, land after #218` (recommended) or `3 hold`.",
-      "who": "You decide; it affects every community that later sets a card fee.",
-      "background": "Second review PASS at the branch head. It waits for the reports that tie (PR #218) so group 3 forms in order. The integration test has never run; its first run is the group proof.",
-      "owners_next": "No.",
-      "if_yes": "It lands in group 3 after PR #218.",
-      "if_no": "It stays parked; nothing else changes."
+      "ask": "Nothing to answer; this shows what you already approved.",
+      "who": "Already decided by you.",
+      "background": "Production's passkey list becomes the Play signing key alone (staging and the emulator untouched), and production's assetlinks.json drops the upload key. The bug review's three changes are carried, a separate Fable diff review runs, and the lane is 0.3 est-h. Acceptance steps are named in its pull request: Vercel production must carry no Android certificate override (your step J-657, check that Vercel's production settings do not override the Android passkey key fix).",
+      "owners_next": "No."
      },
-     "link": "docs/launch/side-tasks/2026-12-02/reports/review-fee-cap-dual-pricing-2.md"
+     "link": "docs/launch/bug-review/verdicts/F402.md"
     },
     {
      "n": 4,
      "id": "Gate 4",
-     "item": "Build the money slice you added, one serial lane (M), each part with its own review: Outstanding per home in the management portfolio (F785), a lost bank-return webhook picked up from NMI's Query API (F786), and the staff pause kept when NMI's \"processing started\" arrives (F697)",
+     "item": "Land three finished branches in tonight's group: the launch blocker, the phone build tool cleanup, the workflow map",
      "rec": "Send: `4 approve`",
-     "why": "all three have reviews that say go with changes; the lane builds what the reviews say and nothing lands without its review PASS",
+     "why": "access and dependency changes need your approval on record for tonight; all three were built and reviewed last night and missed only the merge cap",
      "kind": "Your decision",
      "details": {
-      "ask": "Approve lane M for the three money defects. Choices: `4 approve` (recommended) or `4 hold`.",
-      "who": "You decide; it affects management companies' totals and returned bank payments.",
-      "background": "F785: one home's credit cancels another home's debt. F786: a returned payment whose webhook is lost is never picked up. F697: the staff pause is lost when NMI's event arrives. F786 is proved on the NMI sandbox as a staging step you may be asked about.",
+      "ask": "Approve landing, in tonight's one group: (a) the launch blocker (PR #257): every resident invitation and directly created resident account carries a home, with the two sign-off bugs it causes fixed (a resident invited to a home refused Parking, Requests, Payments and My Household, F789; Activate account landing on Access Denied, F790), three reviews PASS; (b) the phone build tool moved to build-only dependencies (PR #263, your item J-648); (c) the workflow map naming two browser specs (docs only). Reply `4 approve` or `4 no`.",
+      "who": "You decide; it affects every invited resident and your launch date.",
+      "background": "The access fixer lane (FA) brings #257 up to date with dev first; it has one text conflict, in the access rules reference page, both sides kept, and its way back is recorded before it is marked ready. The pipeline fixer lane (FF) does the same for #263 and runs both dependency audits. The group holds more than one access or dependency change, so a cold Fable reviewer reads it before it merges; a FIX verdict from that review is final for the night and the blocker slips to Mon Dec 7. The defect behind it is a board's resident invitation carrying no home (F765).",
       "owners_next": "No.",
-      "if_yes": "Lane M spawns and builds in order.",
-      "if_no": "Nothing money-related is built tonight."
+      "if_yes": "FA and FF start after your Send; the queue merges the group once the lanes are ready.",
+      "if_no": "Nothing in the group is built; the blocker waits for a later night."
      },
-     "link": "docs/launch/bug-review/verdicts/F786.md"
+     "link": "https://github.com/starlordhoa/hoahx/pull/257"
     },
     {
      "n": 5,
      "id": "Gate 5",
-     "item": "One access lane (AC) for three reports of one fault: an invited resident is refused Parking, Requests, Payments and My Household (F789), Activate account with AutoPay lands on Access Denied (F790), and the launch blocker behind both, a board's resident invitation carries no home (F765)",
+     "item": "Repair the pipeline batch (PR #235) and the account-lockout batch (PR #234) after tonight's merge, for first place next night",
      "rec": "Send: `5 approve`",
-     "why": "every invited resident hits it; the reviews ask for one branch because two lanes would edit the same invitation code",
+     "why": "both have waited since Nov 30; repairing them after the blocker lands means one conflict pass each, not two",
      "kind": "Your decision",
      "details": {
-      "ask": "Approve a single lane AC for the three bugs. Choices: `5 approve` (recommended) or `5 hold`.",
-      "who": "You decide; it changes who reaches a home, so every invited resident is affected.",
-      "background": "F765 is the cause; F789 and F790 are what two sign-off reports saw. The refill queue adds more AC rows after the slices.",
+      "ask": "Approve the second jobs of the two fixer lanes: FF repairs #235 (one conflict, in the screen preview file, dev's side kept) and FA repairs #234 (one conflict, in the callables reference page, keep both fragments, after the blocker is on dev because access work runs one at a time). Reply `5 approve` or `5 no`.",
+      "who": "You decide; it affects when pipeline speed-ups and account lockout (session-revoke gaps: F761 a suspended account's phone token, F762 a password reset, F763 the half-working sign-in after a backup code) reach dev.",
+      "background": "Neither lands tonight; both are marked ready and go first in the next night's group. A third conflict pass later is avoided.",
       "owners_next": "No.",
-      "if_yes": "Lane AC builds all three; it is ready after the groups form, so expect it on dev tomorrow.",
-      "if_no": "The launch blocker (a board's resident invitation carries no home, F765) stays open."
+      "if_yes": "Both are repaired and ready to be first next night.",
+      "if_no": "They keep aging against dev and each needs a bigger conflict pass later."
      },
-     "link": "docs/launch/bug-review/verdicts/F789.md"
+     "link": "https://github.com/starlordhoa/hoahx/pull/235"
     },
     {
      "n": 6,
      "id": "Gate 6",
-     "item": "The twelve database triggers that trust an actor the browser wrote (W27-8, added for tonight): its bug review reads HOLD, and you declined its ticket on Dec 1 (J-638)",
-     "rec": "Send: `6 drop`",
-     "why": "the seed row says no review yet, which is out of date; building against a HOLD spends 1.5 est-h on triggers no browser reaches",
+     "item": "Build one serial money lane (M): four small report and history fixes, each with its own review",
+     "rec": "Send: `6 approve`",
+     "why": "each waited only for the reports pull request #218, on dev since Dec 3; money changes need your approval on record; nothing lands without its review PASS",
      "kind": "Your decision",
      "details": {
-      "ask": "Choices: `6 drop` (recommended) or `6 build anyway` (goes in lane AC after its slices, 1.5 est-h).",
-      "who": "You decide; nobody outside the build is affected.",
-      "background": "Ten of the twelve fire on collections no browser can write; the other two are pinned by the rules to the signed-in account. The review is bug-review/verdicts/pt-080.md.",
+      "ask": "Approve lane M, four slices in order, each 2 est-h or less: (1) the opening-balances report takes its returned-payment types from the server's one list (your approved item J-652); (2) the unbilled-homes history row built from the closed alert; (3) the Delinquency report no longer skips a charge on a home with no account holder (F782); (4) the Property Ledger row named by the home's owner of record. Reply `6 approve` or `6 no`.",
+      "who": "You decide; it affects homeowners' and the board's money reports.",
+      "background": "1.3 est-h in all, built by an Opus agent with a separate Fable diff review per slice and a failing-first test each. The lane holds the NMI gateway and webhook files tonight though it edits neither. Expect it to wait a night to land because one group is the cap.",
       "owners_next": "No.",
-      "if_yes": "The row leaves the plan and the seed.",
-      "if_no": "1.5 est-h goes into lane AC."
+      "if_yes": "Lane M starts after your Send and parks ready for the next night's group.",
+      "if_no": "The four fixes wait for a later run."
      },
-     "link": "docs/launch/bug-review/verdicts/pt-080.md"
+     "link": "docs/launch/bug-review/verdicts/F782.md"
     },
     {
      "n": 7,
      "id": "Gate 7",
-     "item": "The company's exact legal name for the footer and sign-in pages (D-380): Rustin wrote in Slack on Dec 2 that the state approved \"HOA HX Inc.\"",
-     "rec": "Send: `7 accept HOA HX Inc.`",
-     "why": "the owners' own word from the formation record; the footer already reads it",
+     "item": "Build one bug lane (X): a flaky-test check, a home-sale test fix, two small test and wording items",
+     "rec": "Send: `7 approve`",
+     "why": "all are small, reviewed or test-only, and none touches money or access rules",
      "kind": "Your decision",
      "details": {
-      "ask": "Accept the name. Choices: `7 accept HOA HX Inc.` (recommended) or give other words.",
-      "who": "You decide; it is the owners' word, shown on every page footer.",
-      "background": "The guard pins that text; accepting drops \"legal name still to be sent\" from the status.",
+      "ask": "Approve lane X, in order: rerun the subscription charge plan-claim integration test 10 times on dev and find the shared state if it fails; reproduce and fix the home-sale tenant confirmation test's generic server error under load (F713); add one browser case for a custom role you hold and the role-deactivated assertion; change the privacy guard's header to say \"hidden, not unrecoverable\". Reply `7 approve` or `7 no`.",
+      "who": "You decide; it affects test reliability only.",
+      "background": "1.15 est-h, one commit per item, each with a failing-first test; no Fable review unless a commit touches a review area.",
       "owners_next": "No.",
-      "if_yes": "The decision file records it and the status drops the open line.",
-      "if_no": "The footer keeps its text and the status keeps the open line."
+      "if_yes": "Lane X starts after your Send.",
+      "if_no": "Those tests stay flaky and may cost the group a retry."
      },
-     "link": "docs/launch/runs/2026-12-03/intake.md"
+     "link": "docs/launch/bug-review/verdicts/F713.md"
     },
     {
      "n": 8,
      "id": "Gate 8",
-     "item": "Rustin's idea: Teller in place of Plaid as the bank-link provider for launch",
-     "rec": "Send: `8 size it, candidate after launch`",
-     "why": "a new bank-link provider is new money scope after the freeze; it sits beside the Plaid candidate (D-345); nothing is built tonight",
+     "item": "Run tooling lane (RD): five staged fixes to the run's own scripts, applied by the orchestrator after the run ends",
+     "rec": "Send: `8 approve`",
+     "why": "two of the five (J-654 and J-655) you already approved; the lane only stages patches, so nothing can break tonight's run",
      "kind": "Your decision",
      "details": {
-      "ask": "Choices: `8 size it, candidate after launch` (recommended), `8 decline`.",
-      "who": "You decide; the owners asked for it.",
-      "background": "Linking a bank account through Plaid (D-345) is answered. The Q lane sizes Teller; anything it would ask the owners comes back to your page first.",
+      "ask": "Approve lane RD (1.5 est-h, earns nothing on the pace, reported under process): stage patches for the fixer protocol's way-back step, the queue state saved right after a self-merge, a queue option to serve one named fix first (J-654, let the queue serve one fix first whatever its class), a guard-test-only group no longer needing a second approval (J-655), and four red-fix notes. Reply `8 approve` or `8 no`.",
+      "who": "You decide; it affects how smooth the next runs are.",
+      "background": "Patches are staged in runs/2026-12-04/rd/ with a Fable review of the staged diff, and applied by the orchestrator after the END line. Nothing in the product changes.",
       "owners_next": "No.",
-      "if_yes": "The Q lane writes a sized candidate.",
-      "if_no": "The idea is recorded as declined."
+      "if_yes": "RD stages the patches.",
+      "if_no": "The same run-tooling snags recur on later nights."
      },
-     "link": "docs/launch/runs/2026-12-03/intake.md"
+     "link": "docs/launch/runs/SEED.md"
     },
     {
      "n": 9,
      "id": "Gate 9",
-     "item": "Two PlatPay answer files nothing reads (platpay/checklist-answers-2026-11-21.md, platpay/self-answers-2026-11-20.md)",
-     "rec": "Send: `9 archive`",
-     "why": "their rates are marked superseded and the open questions moved to the Dec 2 Slack list",
+     "item": "The refill queue: 15 small rows (10.2 est-h) taken only when a lane slot is free",
+     "rec": "Send: `9 approve`",
+     "why": "every row is unblocked or names its blocker, and each defect in it has its bug review",
      "kind": "Your decision",
      "details": {
-      "ask": "Choices: `9 archive` (recommended) or `9 keep`.",
-      "who": "You decide; internal files only.",
-      "background": "The sweep found 2 orphans, 0 check fixes.",
+      "ask": "Approve the refill queue as one row. It starts with the invitation page that offers only log in after Apple hides the email (F791), fixed in the access lane once the blocker is on dev, then the architecture invariant for homes, react-router 7 (its own group, due by Fri Dec 11), alert grouping, flake root causes, QA cards and run-tooling items. Reply `9 approve` or `9 no`.",
+      "who": "You decide; it affects how much gets done after the main lanes.",
+      "background": "The work stops at 34 usage points; the whole plan is about 16. A refill row that touches the repo lands with the next night's first group, and run-tooling rows past the 2 est-h allowance are built only on a free slot.",
       "owners_next": "No.",
-      "if_yes": "The files move to the archive folder.",
-      "if_no": "They stay where they are."
+      "if_yes": "Rows run in order as slots free up.",
+      "if_no": "Free slots go unused."
      },
-     "link": "docs/launch/runs/2026-12-03/reports/I-sweep.txt"
+     "link": "docs/launch/runs/2026-12-04/plan.md"
     },
     {
      "n": 10,
      "id": "Gate 10",
-     "item": "Five proposed tickets: Property Ledger report does not foot (PT-102), Payment History UTC dates and wrong total (PT-103), react-router and phone build tool upgrade (PT-104), Google sign-up never asks for a confirmation code (PT-105), Apple Hide My Email with no password path (PT-106)",
-     "rec": "Send: `10 add PT-102, PT-103, PT-105 after review; decline PT-104 and PT-106`",
-     "why": "the two reports and the Google sign-up are real and get bug reviews tonight; your tar and react-router answers replace the upgrade ticket; Hide My Email was filed as a defect (F791)",
+     "item": "Six proposed tickets from the lanes, to add to Linear",
+     "rec": "Send: `10 add all six, the bugs after their reviews`",
+     "why": "each names a real gap found on dev and none is a duplicate; one reads like a fix already on dev",
      "kind": "Your decision",
      "details": {
-      "ask": "Say which tickets to add. Choices: the recommended line, or name your own.",
-      "who": "You decide; engineering only.",
-      "background": "F791: after Apple hides the email, the invitation page only offers log in.",
+      "ask": "Approve adding: Staff Access Requests scrolls sideways on a phone (PT-107); a lost NMI webhook never picked up from the Query API (PT-108); a staff pause lost when NMI restarts processing (PT-109); a bank return on a refunded or disputed payment reaching nobody (PT-110); the setup wizard collecting each resident's home (PT-111); the sale handoff leaving a non-owner's occupant link active (PT-112). Reply `10 add all six` or name the ones to skip.",
+      "who": "You decide; it affects the defect backlog only.",
+      "background": "PT-109 reads like the staff pause fix already on dev (the NMI processing-started defect, F697); the questions lane's review confirms it or closes it as a duplicate.",
       "owners_next": "No.",
-      "if_yes": "Three get reviews tonight, two are declined.",
-      "if_no": "All five stay Proposed."
+      "if_yes": "The questions lane reviews the bugs and files each ticket.",
+      "if_no": "No tickets are filed."
      },
-     "link": "docs/launch/runs/2026-12-03/intake.md"
+     "link": "docs/launch/runs/2026-12-04/intake.md"
     },
     {
      "n": 11,
      "id": "Gate 11",
-     "item": "Your step: a sign-off bug you marked blocks launch (invitation, then passkey sign-in) is the report already fixed on Nov 8 (F606). Re-walk the story \"Accept an invitation to a community\" once on https://hoahx-staging.web.app and mark it",
-     "rec": "Send: `11 I re-walk it Thursday`",
-     "why": "no lane can prove it is gone on your device",
-     "kind": "Your step",
+     "item": "Register 15 build files nobody registered: the two staged run-day builds you will apply after the run ends",
+     "rec": "Send: `11 register`",
+     "why": "they wait on your word, they are not drafts; one row in the sign-offs file until applied, then archived",
+     "kind": "Your decision",
      "details": {
-      "ask": "Walk the story on staging, then mark it on the sign-off book page. Send `11 I re-walk it Thursday` or `11 later`.",
-      "who": "Only you hold the device.",
-      "background": "F606 is the sign-in problem after accepting an invitation in a second window while the President was signed in.",
+      "ask": "Approve registering the 15 files as one row in the sign-offs file: the waiting piles move into issues (I-046) and your list becomes a view of the one record (I-049). Reply `11 register` or `11 no`.",
+      "who": "You decide; it affects bookkeeping only.",
+      "background": "You apply them yourself with a chat word after the END line (J-658, apply the two staged run-day builds).",
       "owners_next": "No.",
-      "if_yes": "If it passes the bug closes; if it fails your mark files a fresh bug with the build number.",
-      "if_no": "The bug stays open."
+      "if_yes": "The intake gate lane records the row.",
+      "if_no": "The sweep keeps flagging them as orphans."
      },
-     "link": "https://hoahx-requirements.netlify.app/signoff/"
+     "link": "docs/launch/runs/2026-12-04/reports/I-sweep.txt"
     },
     {
      "n": 12,
      "id": "Gate 12",
-     "item": "Two small finished branches ride with the last group: the runbook line that production alerts go to you only (D-112) and Access Denied keeping Contact Support inside the card (F787, PR #253)",
-     "rec": "Send: `12 approve`",
-     "why": "docs and layout only (class A), each proved; riding costs no extra merge",
-     "kind": "Your decision",
-     "details": {
-      "ask": "Choices: `12 approve` (recommended) or `12 hold`.",
-      "who": "You decide; layout and docs only.",
-      "background": "D-112 is the decision on who receives production alerts.",
-      "owners_next": "No.",
-      "if_yes": "Both land in group 3.",
-      "if_no": "Both wait."
-     },
-     "link": "https://github.com/starlordhoa/hoahx/pull/253"
-    },
-    {
-     "n": 13,
-     "id": "Gate 13",
-     "item": "Publishes tonight: the owners' page, the workflow map after its rebuild, the Build Log and MVP tracker, the QA page; release prep: no",
-     "rec": "Send: `13 approve all, no release prep`",
+     "item": "Publishes tonight: the owners' page, the workflow map, the Build Log, the MVP tracker, the Weekly Update, the Launch Plan page, the QA page",
+     "rec": "Send: `12 approve all, no release prep`",
      "why": "each page is a view of files already changed; nothing new is decided on them",
-     "kind": "Your decision",
+     "kind": "Publish",
      "details": {
-      "ask": "Choices: `13 approve all, no release prep` (recommended) or name the ones to skip.",
-      "who": "You decide; owners read these pages.",
-      "background": "The owners' page is out of date against the decisions file.",
+      "ask": "Approve the publishes: the owners' page (decisions changed since Nov 30); the workflow map after its two specs land; the Build Log and the MVP tracker and the Weekly Update (standing, Friday); the Launch Plan page showing January 1 and the Dec 28 go/no-go (your item J-616, choose when the Launch Plan page shows January 1); the QA page. No release prep. Reply `12 approve all, no release prep`.",
+      "who": "You decide; the owners read four of these pages.",
+      "background": "Standing lines written unless declined: publish build-log, publish mvp-tracker, publish weekly. Your proposal page and costs page stay held for your word.",
       "owners_next": "No.",
-      "if_yes": "The D lane publishes them.",
-      "if_no": "They stay as they are."
+      "if_yes": "Pages go live on the requirements site.",
+      "if_no": "The owners' pages stay stale."
      },
      "link": "https://hoahx-requirements.netlify.app/"
     },
     {
-     "n": 14,
-     "id": "Gate 14",
-     "item": "The refill queue, 17 rows, 10.5 est-h, as one row",
-     "rec": "Send: `14 approve`",
-     "why": "every row is unblocked or names its blocker, and each defect has its review",
+     "n": 13,
+     "id": "Gate 13",
+     "item": "Close a leftover queue pull request: #262",
+     "rec": "Send: `13 close it`",
+     "why": "it can never merge and clutters the queue's reads; its one lane, the Access Denied buttons, landed in #264",
      "kind": "Your decision",
      "details": {
-      "ask": "Choices: `14 approve` (recommended) or `14 hold`.",
-      "who": "You decide; process and small fixes.",
-      "background": "Rows include the Android upload key passkey defect (F402), the cold-start invitation screen fix (F58) and the Apple Hide My Email fix (F791).",
+      "ask": "Approve closing PR #262 (group B of last night's sixth try) with a note. Reply `13 close it` or `13 no`.",
+      "who": "You decide; no code changes.",
+      "background": "The wrap lane closes it with a note.",
       "owners_next": "No.",
-      "if_yes": "The lanes take rows after their slices.",
-      "if_no": "Lanes stop after their main rows."
+      "if_yes": "The wrap lane closes it.",
+      "if_no": "It stays open and clutters the queue."
      },
-     "link": "docs/launch/runs/2026-12-03/plan.md"
-    },
-    {
-     "n": 15,
-     "id": "Gate 15",
-     "item": "Two accounting calls for Friday's 10:00 MT sync with the outside CFO (J-646): the month-end bookkeeper export, and holding the Reconcile page and Budget vs Actual for launch",
-     "rec": "Send: `15 approve`",
-     "why": "due Fri Dec 4; a yes on the export moves about 17 to 26 est-h into the launch, so ask Weston for his sample ZIP first and hold the two screens",
-     "kind": "Your decision",
-     "details": {
-      "ask": "Choices: `15 approve` (ask for the sample first, hold the two screens) or your own words.",
-      "who": "You decide; it affects launch scope.",
-      "background": "The item is on your page as Proposed.",
-      "owners_next": "No.",
-      "if_yes": "The item is accepted as written.",
-      "if_no": "It stays Proposed."
-     },
-     "link": "https://hoahx-requirements.netlify.app/launch-list/"
-    }
-   ]
-  },
-  {
-   "name": "Lanes (stop checkpoints)",
-   "rows": [
-    {
-     "n": 16,
-     "id": "STOP AC",
-     "item": "Checkpoint lane AC at its next landing? Access lane AC (F765, F789, F790 and the access refill rows)",
-     "rec": "Send: `keep running`",
-     "why": "stopping is for a lane you do not want to finish tonight; press STOP to checkpoint this lane at its next landing",
-     "kind": "Your decision",
-     "details": {
-      "ask": "Choices: `keep running` (recommended) or `stop AC`.",
-      "who": "You decide; only this lane is affected.",
-      "background": "Access lane AC (F765, F789, F790 and the access refill rows). Pressing STOP checkpoints it at its next landing point.",
-      "owners_next": "No.",
-      "if_yes": "The lane keeps running.",
-      "if_no": "The lane writes a checkpoint and ends; work resumes in a later run."
-     },
-     "link": "docs/launch/runs/2026-12-03/plan.md"
-    },
-    {
-     "n": 17,
-     "id": "STOP M",
-     "item": "Checkpoint lane M at its next landing? Money lane M (F785, F786, F697)",
-     "rec": "Send: `keep running`",
-     "why": "stopping is for a lane you do not want to finish tonight; press STOP to checkpoint this lane at its next landing",
-     "kind": "Your decision",
-     "details": {
-      "ask": "Choices: `keep running` (recommended) or `stop M`.",
-      "who": "You decide; only this lane is affected.",
-      "background": "Money lane M (F785, F786, F697). Pressing STOP checkpoints it at its next landing point.",
-      "owners_next": "No.",
-      "if_yes": "The lane keeps running.",
-      "if_no": "The lane writes a checkpoint and ends; work resumes in a later run."
-     },
-     "link": "docs/launch/runs/2026-12-03/plan.md"
-    },
-    {
-     "n": 18,
-     "id": "STOP X",
-     "item": "Checkpoint lane X at its next landing? Bug lane X (F783, F784, F769 and the screen and CI fixes)",
-     "rec": "Send: `keep running`",
-     "why": "stopping is for a lane you do not want to finish tonight; press STOP to checkpoint this lane at its next landing",
-     "kind": "Your decision",
-     "details": {
-      "ask": "Choices: `keep running` (recommended) or `stop X`.",
-      "who": "You decide; only this lane is affected.",
-      "background": "Bug lane X (F783, F784, F769 and the screen and CI fixes). Pressing STOP checkpoints it at its next landing point.",
-      "owners_next": "No.",
-      "if_yes": "The lane keeps running.",
-      "if_no": "The lane writes a checkpoint and ends; work resumes in a later run."
-     },
-     "link": "docs/launch/runs/2026-12-03/plan.md"
-    },
-    {
-     "n": 19,
-     "id": "STOP FX",
-     "item": "Checkpoint lane FX at its next landing? Fix lane FX (the audit fix and the J-648 part A work)",
-     "rec": "Send: `keep running`",
-     "why": "stopping is for a lane you do not want to finish tonight; press STOP to checkpoint this lane at its next landing",
-     "kind": "Your decision",
-     "details": {
-      "ask": "Choices: `keep running` (recommended) or `stop FX`.",
-      "who": "You decide; only this lane is affected.",
-      "background": "Fix lane FX (the audit fix and the J-648 part A work). Pressing STOP checkpoints it at its next landing point.",
-      "owners_next": "No.",
-      "if_yes": "The lane keeps running.",
-      "if_no": "The lane writes a checkpoint and ends; work resumes in a later run."
-     },
-     "link": "docs/launch/runs/2026-12-03/plan.md"
-    },
-    {
-     "n": 20,
-     "id": "STOP RD",
-     "item": "Checkpoint lane RD at its next landing? Run tooling lane RD (staged patches, applied after END)",
-     "rec": "Send: `keep running`",
-     "why": "stopping is for a lane you do not want to finish tonight; press STOP to checkpoint this lane at its next landing",
-     "kind": "Your decision",
-     "details": {
-      "ask": "Choices: `keep running` (recommended) or `stop RD`.",
-      "who": "You decide; only this lane is affected.",
-      "background": "Run tooling lane RD (staged patches, applied after END). Pressing STOP checkpoints it at its next landing point.",
-      "owners_next": "No.",
-      "if_yes": "The lane keeps running.",
-      "if_no": "The lane writes a checkpoint and ends; work resumes in a later run."
-     },
-     "link": "docs/launch/runs/2026-12-03/plan.md"
+     "link": "https://github.com/starlordhoa/hoahx/pull/262"
     }
    ]
   }
  ],
  "legend": {
-  "F783": {
-   "k": "a defect",
-   "t": "Seeded history rows sort above every real change on Cedar Hollow",
-   "s": ""
-  },
-  "F784": {
-   "k": "a defect",
-   "t": "Board activity log shows a calendar series change once per call and again once per date",
-   "s": ""
-  },
-  "F785": {
-   "k": "a defect",
-   "t": "The management company portfolio's Outstanding lets one home's credit cancel another home's debt",
-   "s": ""
-  },
-  "F786": {
-   "k": "a defect",
-   "t": "A bank return whose webhook is lost is never picked up from NMI's Query API",
-   "s": ""
-  },
-  "F697": {
-   "k": "a defect",
-   "t": "functions/financeStateMachines.js merchant boarding section · I-010 is on dev since f0a8125 · Cause",
-   "s": ""
-  },
-  "F789": {
-   "k": "a defect",
-   "t": "A resident invited to a home is refused Parking, Requests, Payments and My Household",
-   "s": ""
-  },
-  "F790": {
-   "k": "a defect",
-   "t": "Activate account with AutoPay chosen lands on Access Denied, not Payments",
-   "s": ""
-  },
-  "F765": {
-   "k": "a defect",
-   "t": "A board's resident invitation carries no home",
-   "s": ""
-  },
-  "J-638": {
-   "k": "an item on Jacob's list",
-   "t": "Decline the twelve-trigger ticket and drop its refill row, since its bug review said HOLD",
-   "s": "proposed"
-  },
-  "D-380": {
-   "k": "a decision for the owners",
-   "t": "The company's exact legal name, for the footer and the sign-in pages",
-   "s": "answered"
-  },
-  "D-345": {
-   "k": "a decision for the owners",
-   "t": "Linking a bank account through Plaid, for dues and for the community's HOA HX plan",
-   "s": "answered"
-  },
-  "PT-102": {
-   "k": "a proposed Linear ticket",
-   "t": "Property Ledger report: rows don't foot (credits, waivers and reversals missing) and homes with no activity are left out",
-   "s": "proposed"
-  },
-  "PT-103": {
-   "k": "a proposed Linear ticket",
-   "t": "Payment History report shows UTC dates and its total counts returned, pending and refunded payments",
-   "s": "proposed"
-  },
-  "PT-104": {
-   "k": "a proposed Linear ticket",
-   "t": "Upgrade react-router to v7 and the Capacitor CLI past tar 7, then drop their 17 audit allowlist entries (after launch)",
-   "s": "proposed"
-  },
-  "PT-105": {
-   "k": "a proposed Linear ticket",
-   "t": "A board member who starts a community with Google is never asked for a confirmation code, and the two-factor page hides that the community was created",
-   "s": "proposed"
-  },
-  "PT-106": {
-   "k": "a proposed Linear ticket",
-   "t": "An invitee who chose Apple's Hide My Email gets no way to create a password on the invitation page",
-   "s": "proposed"
-  },
-  "F791": {
-   "k": "a defect",
-   "t": "After Apple hides the email, the invitation page says \"create a password\" but only offers log in",
-   "s": ""
-  },
-  "F606": {
-   "k": "a defect",
-   "t": "After accepting an invitation in a second window of a browser where the President was signed in on HOA setup…",
-   "s": ""
-  },
-  "D-112": {
-   "k": "a decision for the owners",
-   "t": "Who receives production alerts, and what do they do when one fires",
-   "s": "answered"
-  },
-  "F787": {
-   "k": "a defect",
-   "t": "Access Denied: Contact Support runs past the card's edge at desktop width",
-   "s": ""
-  },
   "F402": {
    "k": "a defect",
    "t": "Passkeys trust the Android upload key as well as the Play signing key",
    "s": ""
   },
-  "F58": {
+  "J-657": {
+   "k": "an item on Jacob's list",
+   "t": "Check that Vercel's production settings do not override the Android passkey key fix",
+   "s": "open"
+  },
+  "F789": {
    "k": "a defect",
-   "t": "A function's first request after a deploy can be refused or take about ten seconds",
+   "t": "A resident invited to a home is refused Parking, Requests, Payments and My Household · Cause",
    "s": ""
   },
-  "J-646": {
-   "k": "an item on Jacob's list",
-   "t": "Two accounting calls to bring to Friday's sync with the outside CFO",
-   "s": "proposed"
-  },
-  "F769": {
+  "F790": {
    "k": "a defect",
-   "t": "screen-preview-router unit test failed on group PR #217 though the group changed only functions/",
+   "t": "Activate account with AutoPay chosen lands on Access Denied, not Payments · Cause",
    "s": ""
   },
   "J-648": {
    "k": "an item on Jacob's list",
    "t": "Clear the 16 tar audit entries: list the phone build tool as build-only now, force tar 8 at the next phone build",
+   "s": "open"
+  },
+  "F765": {
+   "k": "a defect",
+   "t": "A board's resident invitation carries no home · Cause",
+   "s": ""
+  },
+  "F761": {
+   "k": "a defect",
+   "t": "Suspending, deleting or retiring an account leaves the phone's token working for up to an hour",
+   "s": ""
+  },
+  "F762": {
+   "k": "a defect",
+   "t": "A password reset by emailed link leaves a lost phone's token working for up to an hour",
+   "s": ""
+  },
+  "F763": {
+   "k": "a defect",
+   "t": "The confirm-who-you-are sheet leaves a half-working sign-in after a backup code",
+   "s": ""
+  },
+  "J-652": {
+   "k": "an item on Jacob's list",
+   "t": "Pin the opening-balances report's copy of the returned-payment types to the server's list",
+   "s": "open"
+  },
+  "F782": {
+   "k": "a defect",
+   "t": "The Delinquency report skips a charge on a home with no account holder · Cause",
+   "s": ""
+  },
+  "F713": {
+   "k": "a defect",
+   "t": "Home-sale tenant confirmation test sometimes gets a generic server error instead of the not-yet refusal",
+   "s": ""
+  },
+  "J-654": {
+   "k": "an item on Jacob's list",
+   "t": "Let the landing queue serve one named fix first, whatever its class",
+   "s": "open"
+  },
+  "J-655": {
+   "k": "an item on Jacob's list",
+   "t": "Let a guard-test-only landing need no second approval from you",
+   "s": "open"
+  },
+  "F791": {
+   "k": "a defect",
+   "t": "After Apple hides the email, the invitation page says \"create a password\" but only offers log in · Cause",
+   "s": ""
+  },
+  "PT-107": {
+   "k": "a proposed Linear ticket",
+   "t": "Staff Access Requests scrolls sideways on a phone-sized screen",
+   "s": "proposed"
+  },
+  "PT-108": {
+   "k": "a proposed Linear ticket",
+   "t": "A lost NMI settle or chargeback webhook is never picked up from the Query API",
+   "s": "proposed"
+  },
+  "PT-109": {
+   "k": "a proposed Linear ticket",
+   "t": "A staff pause on a community's payment account is lost when NMI closes it and later restarts processing",
+   "s": "proposed"
+  },
+  "PT-110": {
+   "k": "a proposed Linear ticket",
+   "t": "A bank return on a refunded or disputed payment found by the daily pass reaches nobody",
+   "s": "proposed"
+  },
+  "PT-111": {
+   "k": "a proposed Linear ticket",
+   "t": "The setup wizard collects each resident's home beside the email",
+   "s": "proposed"
+  },
+  "PT-112": {
+   "k": "a proposed Linear ticket",
+   "t": "The sale handoff leaves a non-owner's occupant link on the sold home active",
+   "s": "proposed"
+  },
+  "F697": {
+   "k": "a defect",
+   "t": "NMI's own \"processing started\" event lifts a staff pause",
+   "s": ""
+  },
+  "I-046": {
+   "k": "an issue Jacob filed",
+   "t": "The waiting piles move into issues, each row pointing at its issue, none lost",
+   "s": "building"
+  },
+  "I-049": {
+   "k": "an issue Jacob filed",
+   "t": "Jacob's list becomes a view of the one record",
+   "s": "building"
+  },
+  "J-658": {
+   "k": "an item on Jacob's list",
+   "t": "Apply the two staged run-day builds after tonight's run ends",
+   "s": "open"
+  },
+  "J-616": {
+   "k": "an item on Jacob's list",
+   "t": "Choose when the Launch Plan page shows January 1",
    "s": "open"
   }
  }
