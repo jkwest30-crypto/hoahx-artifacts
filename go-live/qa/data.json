@@ -198,7 +198,7 @@
    "name": "Ben Okafor",
    "roleLabel": "Homeowner",
    "where": "Cedar Hollow, 9 Birch Court",
-   "opening": "Owes $250.00; AutoPay off, no saved method",
+   "opening": "Owes $250.00; AutoPay off, no saved method. A staging seed with the confirm word adds an AutoPay test enrollment (placeholder vault) for the re-query proof: turn AutoPay off as Ben before an AutoPay check",
    "twoStep": false
   },
   {
@@ -214,7 +214,7 @@
    "name": "Sam Ellison",
    "roleLabel": "Homeowner",
    "where": "Cedar Hollow, 5 Aspen Way, and Juniper Ridge, 118 Ridge Road",
-   "opening": "Owes $250.00 in each; sees the account selector",
+   "opening": "Owes $150.00 in Cedar Hollow (a Townhomes home) and $250.00 in Juniper Ridge; sees the account selector",
    "twoStep": false
   },
   {
@@ -5880,6 +5880,6 @@
    "reviewed": "2026-12-01"
   }
  ],
- "build": "28dc78e7e",
- "generated": "2026-12-03T19:15:46.977Z"
+ "build": "8be8d18d8",
+ "generated": "2026-12-04T16:56:25.707Z"
 }
