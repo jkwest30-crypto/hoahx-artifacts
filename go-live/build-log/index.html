@@ -108,7 +108,7 @@ footer{padding:26px 0 56px;color:var(--text-2);font-size:13px;border-top:1px sol
     <h1>HOA HX Build Log</h1>
     <p class="lede">A plain record of what I built each working day: what homeowners, boards, managers and vendors can now do. The Launch Plan holds the dates and the Friday summaries. HOA HX has not launched; nothing is public before Friday, January 1, 2027.</p>
     <div class="meta">
-      <span>Last updated <b>Friday, December 4, 2026</b></span>
+      <span>Last updated <b>Saturday, December 5, 2026</b></span>
       <span>Updated <b>at the end of each working day</b></span>
       <span>Maintained by <b>Jacob West</b></span>
     </div>
@@ -118,8 +118,8 @@ footer{padding:26px 0 56px;color:var(--text-2);font-size:13px;border-top:1px sol
 <nav class="toc" aria-label="Sections">
   <div class="wrap">
     <a href="#status">Where things stand</a>
-    <a href="#today">Wed Dec 2</a>
-    <a href="#tomorrow">Thu Dec 3</a>
+    <a href="#today">Sat Dec 5</a>
+    <a href="#tomorrow">Mon Dec 7</a>
     <a href="#needs">Waiting on you</a>
     <a href="#earlier">Earlier days</a>
   </div>
@@ -134,7 +134,7 @@ footer{padding:26px 0 56px;color:var(--text-2);font-size:13px;border-top:1px sol
   <p class="days-cap">65 of 81 working days complete, day 66 is Monday &middot; Monday, December 28 is the go or no-go &middot; Friday, January 1, 2027 is the launch date</p>
   <div class="tiles">
     <div class="tile"><p class="k">Days done</p><p class="v">65 of 81 working days, day 66 is Monday</p><p class="s">You approved the move of the launch to Friday, January 1, 2027, for the payment processor and for testing. The go or no-go is Monday, December 28. HOA HX has not launched, and no community is using the app yet.</p></div>
-    <div class="tile"><p class="k">On the test site</p><p class="v">Two updates reached the test site on Friday</p><p class="s">Every invited resident is linked to their home, passkeys on the live app trust only the store&rsquo;s Android app, and the money reports keep every home. The test site is updated and green.</p></div>
+    <div class="tile"><p class="k">On the test site</p><p class="v">Two more updates reached the test site on Saturday</p><p class="s">A home sale ends the right people&rsquo;s access, Google and Apple sign-ups finish cleanly, and staff holds on a payment account stay in place. The test site is updated and green.</p></div>
     <div class="tile"><p class="k">On the live site</p><p class="v">Everything built through Monday, October 19 that was released</p><p class="s">The rest follows with the next release.</p></div>
     <div class="tile"><p class="k">Next</p><p class="v">Steadier checks, and a lost phone signed out at once</p><p class="s">Live payments wait on the payment processor&rsquo;s account-setup answers and pricing. The iPhone app is with Apple for review, and the Android release is ready and held.</p></div>
     <div class="tile"><p class="k">Waiting on you</p><p class="v">The payment processor&rsquo;s answers</p><p class="s">Thank you for the company&rsquo;s legal name, HOA HX Inc. The communities&rsquo; merchant agreement and the remaining account-setup answers are still outstanding from the payment processor.</p></div>
@@ -143,16 +143,17 @@ footer{padding:26px 0 56px;color:var(--text-2);font-size:13px;border-top:1px sol
 
 <section id="today">
   <p class="sec-label">Latest work</p>
-  <h2>Friday, December 4 &middot; day 65</h2>
+  <h2>Saturday, December 5 &middot; extra build day</h2>
   <article class="log">
-    <header><span class="wk">Invited residents linked to their homes, and the money reports keep every home</span><span class="date">Friday, December 4, 2026 &middot; day 65</span><span class="pill ok">On the test site</span></header>
+    <header><span class="wk">A home sale ends the right people&rsquo;s access, cleaner sign-ups, and staff holds on payments that stick</span><span class="date">Saturday, December 5, 2026 &middot; an extra build day between day 65 and day 66</span><span class="pill ok">On the test site</span></header>
     <div class="log-grid">
       <div class="wide"><h4>What&rsquo;s new</h4><ul>
-        <li><strong>Residents linked to their homes:</strong> a board&rsquo;s invitation, an added resident and a spreadsheet import now carry the home, so an invited resident opens their balance, requests, parking and household right away. Choosing AutoPay at setup now lands on Payments, and a resident with no home yet sees a clear note instead of a locked screen.</li>
-        <li><strong>Passkeys on the live app:</strong> only the Android app delivered by the store can use a passkey on the live site; test copies work on the test site alone.</li>
-        <li><strong>Money reports:</strong> the Delinquency report keeps a charge on a home with no owner on file and says so; the Property Ledger names each home by its owner of record; the opening balances report counts returned payments by the same list as the rest of the app.</li>
-        <li><strong>Invitation links on a quiet day:</strong> measured on the test site after ten hours with no visits, the first click answers in under five seconds, so no extra server cost is needed.</li>
-        <li><strong>Smaller fixes:</strong> the outside security notices on the app&rsquo;s build tools are cleared, and the automated checks that run the daily AutoPay job are steadier.</li>
+        <li><strong>When a home is sold:</strong> people linked to the home who are not the buyer lose access at the handoff, except a tenant still awaiting confirmation and anyone in a household with the buyer. Staff see the list before they confirm, and those people are told.</li>
+        <li><strong>Signing up with Google:</strong> an existing board member who presses Continue with Google on Get started goes straight on, with no code email they never get to type.</li>
+        <li><strong>Invitations and Apple&rsquo;s hidden email:</strong> when Apple hides a person&rsquo;s email, the invitation page now offers to create the account, and no stray account is left behind.</li>
+        <li><strong>Payment account holds:</strong> when staff pause or close a community&rsquo;s payment account, the hold stays in place even if the payment processor closes and later restarts the account.</li>
+        <li><strong>Setup wizard:</strong> a community that is already live cannot be launched a second time from the last step.</li>
+        <li><strong>Smaller fixes:</strong> the staff access requests page fits a phone screen, and two money follow-ups on the homes-not-billed alert and the payment plan setup list.</li>
       </ul></div>
       <div><h4>The day in numbers</h4>
         <div class="tbl" style="margin:0"><table>
@@ -167,8 +168,8 @@ footer{padding:26px 0 56px;color:var(--text-2);font-size:13px;border-top:1px sol
         <li><strong>The payment processor&rsquo;s merchant agreement for the communities and the account-setup answers</strong> are still outstanding.</li>
       </ul></div>
       <div><h4>Watching</h4><ul>
-        <li><strong>Residents invited before Friday</strong> are linked to their homes on the test site next, checked by hand.</li>
-        <li><strong>Faster, steadier automated checks</strong> were ready but missed Friday&rsquo;s last slot; they go in first on Monday.</li>
+        <li><strong>Saturday&rsquo;s fixes</strong> are checked by hand on the test site next, including homes sold before today.</li>
+        <li><strong>Account lockout fixes and steadier automated checks</strong> were ready but missed Saturday&rsquo;s last slot; they go in first on Monday.</li>
         <li><strong>Apple&rsquo;s review</strong> of the iPhone app is still waiting.</li>
       </ul></div>
     </div>
@@ -182,9 +183,9 @@ footer{padding:26px 0 56px;color:var(--text-2);font-size:13px;border-top:1px sol
     <header><span class="wk">Steadier checks, and a lost phone signed out at once</span><span class="date">Monday, December 7, 2026</span><span class="pill info">Planned</span></header>
     <div class="log-grid">
       <div class="wide"><h4>The build</h4><ul>
-        <li><strong>First:</strong> the faster, steadier automated checks held from Friday.</li>
+        <li><strong>First:</strong> the account lockout fixes and the faster, steadier automated checks held from Saturday.</li>
         <li><strong>Then:</strong> a removed account, a password reset or a backup-code sign-in ends a lost phone&rsquo;s session at once, not within the hour.</li>
-        <li><strong>On the test site:</strong> residents invited before Friday linked to their homes, and the day&rsquo;s fixes checked by hand where only a person can.</li>
+        <li><strong>On the test site:</strong> residents invited before Friday linked to their homes, homes sold before Saturday tidied, and the fixes checked by hand where only a person can.</li>
       </ul></div>
       <div><h4>Ahead</h4><ul>
         <li>Monday, December 28: go or no-go.</li>
@@ -224,6 +225,37 @@ footer{padding:26px 0 56px;color:var(--text-2);font-size:13px;border-top:1px sol
 <section id="earlier">
   <p class="sec-label">Earlier days</p>
   <h2>Newest first</h2>
+
+  <article class="log">
+    <header><span class="wk">Invited residents linked to their homes, and the money reports keep every home</span><span class="date">Friday, December 4, 2026 &middot; day 65</span><span class="pill ok">On the test site</span></header>
+    <div class="log-grid">
+      <div class="wide"><h4>What&rsquo;s new</h4><ul>
+        <li><strong>Residents linked to their homes:</strong> a board&rsquo;s invitation, an added resident and a spreadsheet import now carry the home, so an invited resident opens their balance, requests, parking and household right away. Choosing AutoPay at setup now lands on Payments, and a resident with no home yet sees a clear note instead of a locked screen.</li>
+        <li><strong>Passkeys on the live app:</strong> only the Android app delivered by the store can use a passkey on the live site; test copies work on the test site alone.</li>
+        <li><strong>Money reports:</strong> the Delinquency report keeps a charge on a home with no owner on file and says so; the Property Ledger names each home by its owner of record; the opening balances report counts returned payments by the same list as the rest of the app.</li>
+        <li><strong>Invitation links on a quiet day:</strong> measured on the test site after ten hours with no visits, the first click answers in under five seconds, so no extra server cost is needed.</li>
+        <li><strong>Smaller fixes:</strong> the outside security notices on the app&rsquo;s build tools are cleared, and the automated checks that run the daily AutoPay job are steadier.</li>
+      </ul></div>
+      <div><h4>The day in numbers</h4>
+        <div class="tbl" style="margin:0"><table>
+          <tbody>
+            <tr><td>Updates released to the test branch</td><td class="n">2</td></tr>
+            <tr><td>Problems fixed and closed</td><td class="n">6</td></tr>
+            <tr><td>Working days complete</td><td class="n">65 of 81</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+      <div><h4>Needs you</h4><ul>
+        <li><strong>The payment processor&rsquo;s merchant agreement for the communities and the account-setup answers</strong> are still outstanding.</li>
+      </ul></div>
+      <div><h4>Watching</h4><ul>
+        <li><strong>Residents invited before Friday</strong> are linked to their homes on the test site next, checked by hand.</li>
+        <li><strong>Faster, steadier automated checks</strong> were ready but missed Friday&rsquo;s last slot; they go in first on Monday.</li>
+        <li><strong>Apple&rsquo;s review</strong> of the iPhone app is still waiting.</li>
+      </ul></div>
+    </div>
+  </article>
+
 
   <article class="log">
     <header><span class="wk">Report totals per home, a safety net for returned bank payments, and limits on your own access</span><span class="date">Thursday, December 3, 2026 &middot; day 64</span><span class="pill ok">On the test site Thursday</span></header>
