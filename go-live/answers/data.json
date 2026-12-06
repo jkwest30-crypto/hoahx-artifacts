@@ -1,7 +1,29 @@
 {
- "updated": "2026-11-30",
- "groups": [],
- "cards": [],
+ "updated": "2026-12-06",
+ "groups": [
+  {
+   "id": "pricing",
+   "title": "Pricing"
+  }
+ ],
+ "cards": [
+  {
+   "id": "A133",
+   "group": "pricing",
+   "title": "The founding-community date, now that the launch is January 15",
+   "why": "On October 5 you agreed that the first ten communities that subscribe by January 31, 2027 keep their starting monthly price for 24 months. That date was set when the launch was in November. The launch is now Friday, January 15, 2027, so January 31 would leave communities about two weeks after opening to subscribe and still count as founding communities. Your answer sets the date the subscription screen shows and the date the price protection is given on.",
+   "rows": [
+    {
+     "id": "A133-1",
+     "qs": [
+      "Now that the launch is Friday, January 15, 2027, should the founding-community price protection go to the first ten communities that subscribe within 60 days after launch, or stay with those that subscribe by January 31, 2027?"
+     ],
+     "rec": "Move it with the launch: the first ten communities that subscribe within 60 days after launch, by Tuesday, March 16, 2027, keep their starting monthly price for 24 months. Everything else you agreed for the founding communities stays the same.",
+     "videos": []
+    }
+   ]
+  }
+ ],
  "answered": [
   {
    "id": "A127-1",
