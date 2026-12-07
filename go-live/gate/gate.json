@@ -1,27 +1,62 @@
 {
- "run": "2026-12-06",
- "title": "Run 2026-12-06 · the gate",
- "previous_run": "2026-12-05",
+ "run": "2026-12-07",
+ "title": "Run 2026-12-07 · the gate",
+ "previous_run": "2026-12-06",
  "sections": [
+  {
+   "name": "Start here",
+   "rows": [
+    {
+     "n": 1,
+     "id": "Gate 1",
+     "item": "Run stopped at the gate: nothing spawns until you press Send",
+     "rec": "Nothing to answer on this row. Answer the rows below, then press Send.",
+     "why": "you asked for this run to wait at the gate; intake is done and the plan is written, no build agent has started",
+     "kind": "For your information (nothing to answer)",
+     "details": {
+      "ask": "Nothing to answer here. Where to act: this page. Type an answer beside each row below (or leave the recommended one), then press Send at the bottom.",
+      "who": "You. Nobody else can start the run.",
+      "background": "Tonight's run (named Mon Dec 7) finished intake at 21:37 and wrote its plan. Because the run is stopped at the gate, no lane, no fixer and no landing has started. The landing cutoff is 05:45, so every hour before Send is an hour less for the five groups. After Send: the fixer starts on the CI branch at once, five other lanes start with it, and the landing queue serves the CI branch first and alone.",
+      "owners_next": "No."
+     },
+     "link": "docs/launch/runs/2026-12-07/plan.md"
+    },
+    {
+     "n": 18,
+     "id": "Gate 18",
+     "item": "Last night's morning scorecard is missing",
+     "rec": "Nothing to answer on this row.",
+     "why": "the scorecard tool refused: last night's wrap (the run named Sun Dec 6) wrote no scorecard file, so there is no scorecard row tonight",
+     "kind": "For your information (nothing to answer)",
+     "details": {
+      "ask": "Nothing to answer here.",
+      "who": "Tonight's wrap lane writes tonight's scorecard as usual.",
+      "background": "scorecard.py gate 2026-12-06 answered: no scorecard for 2026-12-06. The scorecard is normally the gate's first information row.",
+      "owners_next": "No."
+     },
+     "link": "docs/launch/runs/2026-12-06/reports/W-1.md"
+    }
+   ]
+  },
   {
    "name": "Your order",
    "rows": [
     {
      "n": 0,
      "id": "ORDER",
-     "item": "Your order for tonight: load the architecture update's first night, 40 to 44 estimated hours (20 tickets), money about 8, four groups, $450 Actions limit",
-     "rec": "GO WITH CHANGES: the whole order is loaded and built tonight, but four groups cannot land all of it before 05:45: land the first wave and the landing-first rows tonight, and let the second wave wait ready as tomorrow's first rows.",
-     "why": "Lanes held until you answer: R, M, CW. Every other scheduled lane starts as planned.",
+     "item": "Your order for tonight: follow the agreed list (CI lane first and alone, access lane second, memory fix when CI merges, shared settings last, 5 groups, no spend guard) and load the architecture update, 40 to 44 estimated hours",
+     "rec": "GO WITH CHANGES: run both orders as written with 5 groups tonight (the standing order's 4 stays for later nights), hold the next night's rules and access tickets for their own gate rows, and land the lanes that edit the big server file before the rest. Send: 0 approve",
+     "why": "Lanes held until you answer: FX (the fixer on the CI and access branches), MF (the memory fix), CW (the CI workflow ticket), R (rules and access). One number for groups tonight: 5.",
      "kind": "Your decision on the order",
      "details": {
-      "ask": "Approve = take the recommendation above. No = run your order exactly as written. Or type \"alt 1\", \"alt 2\" or \"alt 3\" to take that alternative, or your own words.",
-      "who": "You decide; the held lanes (R, M, CW) are the ones affected.",
-      "background": "Your order, word for word:\n## Added by --order\nSource: --order\n\nLoad the architecture update tonight, 40 to 44 est-h: the build spec's first night (reports/Architecture update - Option 2 - build spec.md, section 3), tickets OP2-01 to OP2-20 in backlog.md, money about 8 est-h. The pace need of 0 does not limit this load. Groups 4. Actions limit 450 for December.\n\nRisks:\nR1 · about half of what is bound for `dev` does not land before 05:45 and waits a night, so Sunday night's spec rows start behind a full landing-first list · likelihood high · cost 15 to 20 est-h landed a night late, 0 h lost · Link docs/launch/runs/2026-12-06/plan.md\nR2 · four groups a night push December's Actions spend past the projection ($376.43 before tonight; four groups a night to Dec 31 would be near $600) · likelihood medium · cost $40 to $60 tonight · Link https://github.com/starlordhoa/hoahx/actions?query=branch%3Adev\nR3 · SV, M and DR all change `functions/index.js`, and SV moves code the others sit beside; a conflict or a changed released-function list at a group proof hands a lane back · likelihood medium · cost 1 to 2 h and one group · Link docs/launch/backlog.md\nR4 · class C slices (file rules, the sign-out record, the retired webhook, the CI second mode) cannot land without their approvals and written ways back; a missing paper is what handed back four lanes last night · likelihood medium · cost 1 group · Link docs/launch/runs/SEED.md\nR5 · the money sandbox checks (the void check, the bank-return pass) need the NMI sandbox key, which the run may not hold · likelihood medium · cost 1.5 h carried · Link docs/launch/runs/staging-steps.md\n\nAlternative 1: Alt 1 · keeps the first wave, the run tooling and money (about 28 est-h) · drops the second wave (OP2-15 to OP2-18) to the run named Mon Dec 7 · removes R1 and most of R3\nAlternative 2: Alt 2 · keeps only what the measured night lands (the landing-first rows and about 11 est-h: run tooling, the lists, the build number, the test loader) · drops the class C lanes and money to tomorrow · removes R1, R3 and R4\nAlternative 3: Alt 3 · keeps the whole order with two groups in place of four · drops half of tonight's landings · removes R2",
-      "if_yes": "The held lanes start under the recommendation.",
+      "ask": "Where: this row. Approve = take the recommendation above. No = run your order exactly as written (the same tonight, except the next night's rules and access tickets would start without their own rows). Or type \"alt 1\" or \"alt 2\" to take that alternative, or your own words. Recommended, to send as is: 0 approve.",
+      "who": "You decide; the held lanes (FX, MF, CW, R) are the ones affected.",
+      "background": "Your order, word for word:\n## Added by --order\nSource: --order\n\nFollow docs/launch/handoffs/coordination-2026-12-07-agreed.md: correct the seed; land the CI lane first and alone with the cancel line and Board Member at 3; the access lane second, tonight; start the memory fix as its own lane when the CI lane merges; shared settings last. Groups 5. No spend guard change.\n\n## From J-682\nSource: J-682\n\nLoad the architecture update every night until it is finished, 40 to 44 est-h: first the architecture carry-over rows on the seed, then the next unstarted night of the build spec (reports/Architecture update - Option 2 - build spec.md, section 3 onward). The pace need of 0 does not limit this load. Groups 4.\n\nYour two orders name two group caps, 5 and 4. The plan takes 5 for tonight only, as tonight's order says, and leaves the standing order (J-682, load the architecture update every night) at 4 for later nights.\n\nWhat is loaded: 41.9 estimated hours (35.6 of building in 13 lanes, at most six at once; the rest is staging, pages and the wrap). The pace need is 0; the standing order says that does not limit the load.\n\nRisks:\nR1 · the CI branch is handed back a third time for a lost test machine, before the memory fix can help it · likelihood medium · cost 0.5 h and one group\nR2 · five groups and the 05:45 cutoff land about half of the 41.9 hours; the rest is ready and unlanded, and anything of it that edits the big server file waits until after the file is moved (Tue Dec 8) · likelihood high · cost 2 h of re-merging\nR3 · the access branch does not land tonight and is frozen out until after the move · likelihood low · cost 0.5 h\nR4 · with no guard, a night of many group runs pushes December's Actions spend toward the $450 limit sooner · likelihood low · cost $20 to $40\n\nAlternative 1: keeps the CI branch, the access branch, the four side branches and the memory fix; drops the new architecture tickets and loads only the carry-over rows, about 22 hours; removes R2.\nAlternative 2: keeps everything as written; drops the fifth group (holds to 4) and moves the shared settings branch to tomorrow; removes R4.\n\nBy when: Tonight, before you sleep: nothing at all starts until you press Send on this page.",
+      "if_yes": "The held lanes start under the recommendation; the landing queue is started with a cap of 5 groups and the CI branch first.",
       "if_no": "The held lanes start with the order as you wrote it.",
       "owners_next": "No."
      },
-     "link": "docs/launch/runs/2026-12-06/plan.md"
+     "link": "docs/launch/runs/2026-12-07/plan.md"
     }
    ]
   },
@@ -29,256 +64,369 @@
    "name": "Gate",
    "rows": [
     {
-     "n": 1,
-     "id": "Gate 1",
-     "item": "Land six finished branches first tonight: the pipeline batch (PR #235), the account-lockout batch (PR #234), the rebuilt workflow map (PR #285), the platform map, the launch-date wording in two documents, and the crawlers",
-     "rec": "Send: 1 approve",
-     "why": "the pipeline and access batches land only with your approval on record for tonight's run; all six are built and missed only earlier cutoffs or a missing paper",
+     "n": 2,
+     "id": "Gate 2",
+     "item": "The CI branch's change to the workflow file (PR #235): a red check cancels the browser tests on queue pull requests too, and the Board Member browser tests are cut into parts of 3 files",
+     "rec": "Send: 2 approve",
+     "why": "you reversed the queue exception on Dec 6 and the queue already expects it; the Board Member cap of 3 is what stops the test machine running out of memory on that part",
      "kind": "Your decision",
      "details": {
-      "ask": "Approve these six branches for tonight's first two groups. Answer \"approve\", or name any you want held.",
-      "who": "You decide. The account-lockout batch changes who is signed out when an account is locked; the pipeline batch changes CI; the other four change no product code.",
-      "background": "The pipeline batch (the browser tests' memory fix, review notes, flaky tests) was handed back last night only because its review file was missing; a fixer lane and a separate reviewer write it first tonight. The account-lockout batch holds the custom-role home check and three session-revoke fixes (defects F761, F762 and F763: a locked account's sessions and custom roles); it has one text conflict in the callables reference page, resolved keeping both sides, with a separate review and its way back recorded again. The workflow map and the platform map are maps only; the platform map's pre-land check passed today at 14:20. The launch-date branch changes two lines of documents to Fri Jan 15, 2027. The crawlers visit every screen as every role and send junk input to every server call, on the practice servers only, and only report. The earlier held map branch stays out.",
-      "if_yes": "The approval is recorded for run 2026-12-06. Group 1 carries the pipeline and account-lockout batches; group 2 carries the other four.",
-      "if_no": "A branch you hold waits in the seed as the next night's first row.",
+      "ask": "What it is: the CI pipeline branch that was handed back last night gets exactly three additions, then lands first and alone. (a) today's dev merged in; (b) in the workflow file, the step \"Cancel the run (verify failed)\" loses its exception for queue pull requests, so a failed check cancels the browser tests there as everywhere, with its comment rewritten to say you reversed it on Dec 6; (c) the Board Member folder's browser tests run at most 3 files a part, with a test that pins the number. This is a change to the workflow file: it changes what every later pull request runs, and it cannot be undone except by another change through the same gate. Where to act: this row. Choices: \"approve\" (the three additions, a cold review by a second agent, then it lands first), \"approve without the cancel line\" (only the merge and the Board Member cap), or \"hold\" (the branch waits another night and the access branch lands first). Recommended, to send as is: 2 approve.",
+      "who": "You approve. The fixer makes the change; a separate reviewer reads it cold before it may land.",
+      "background": "Last night this branch was handed back after a test machine was lost twice. The cancel line matches the queue change that is already live (a first red check that is not the machine's fault is no longer re-run). If the queue changes of Dec 6 were undone with their undo script, the fixer leaves the cancel line out and says so. By when: Tonight, before you sleep: nothing at all starts until you press Send on this page. The memory fix (row 4), the CI workflow ticket and the side lane (row 7) all wait for this branch to merge.",
+      "if_yes": "The fixer adds the three things, the cold review runs, your approval is recorded against the branch, and the landing queue serves it first and alone. If the test machine is lost twice again it is made ready once more; a third time it is left for the memory fix, with no question to you.",
+      "if_no": "The branch stays as it is. The access branch lands first; the memory fix, the CI workflow ticket and the side lane do not start tonight.",
       "owners_next": "No."
      },
      "link": "https://github.com/starlordhoa/hoahx/pull/235"
     },
     {
-     "n": 2,
-     "id": "Gate 2",
-     "item": "Rules changes tonight, from your order: three file rules that wrongly refuse people, the sign-out record read once per check, and the storage rules cut into pieces",
-     "rec": "Send: 2 approve",
-     "why": "each is a rules change, which lands only with your approval on record; you already approved the one new permission in chat on Dec 4",
-     "kind": "Your decision",
-     "details": {
-      "ask": "Approve the rules lane's three slices for tonight. Answer \"approve\", or name a slice to hold.",
-      "who": "You decide. Homeowners, tenants, vendors and Property Managers are affected by the first slice; nobody should see a difference from the third.",
-      "background": "Slice 1 (2.0 estimated hours): a homeowner or tenant can open a vehicle photo or a pet record; a vendor can upload a completion photo; a Property Manager with Financials can upload a budget statement. Your words of Fri Dec 4: \"rule e approved: a Property Manager with Financials may store a statement while read-only; the server refuses to record it\". Each rule ships with a test that fails before the change. Slice 2 (2.3): the cost of the sign-out record in the rules is measured, then the record is read once per check, so a person who signed out once is no longer refused what they may do. Slice 3 (3.0): the storage rules file is cut into pieces that build into one file, character for character the same as today's. Each slice has its own separate review and a written way back. Nothing beyond the three named rules is widened.",
-      "if_yes": "The rules lane starts (it also waits for your answer on the order, row 0); its first two slices go to group 3 if ready in time, else they wait ready for tomorrow night.",
-      "if_no": "A held slice is not built tonight and returns at tomorrow's gate.",
-      "owners_next": "No."
-     },
-     "link": "docs/launch/runs/2026-12-06/plan.md"
-    },
-    {
      "n": 3,
      "id": "Gate 3",
-     "item": "Money changes tonight, from your order: recordings of today's money answers, the retired card processor's webhook removed, a booking's payment events capped at 20, and the money standard page",
+     "item": "The access branch (PR #234): a suspended, deleted or retired account loses its phone sign-in at once, not up to an hour later; it edits the big server file and lands second tonight",
      "rec": "Send: 3 approve",
-     "why": "money changes land only with your approval on record; the recordings go first so every later money change is checked against today's answers",
+     "why": "it is built and reviewed twice; from the end of this run the big server file is frozen until it is moved on Tue Dec 8, so tonight is the last clean night for it",
      "kind": "Your decision",
      "details": {
-      "ask": "Approve the money lane's four slices for tonight. Answer \"approve\", or name a slice to hold.",
-      "who": "You decide. No homeowner sees a change; no live payment account is touched and no real charge is made.",
-      "background": "The money lane is the homeowner payments track; it alone may change the two payment gateway files tonight, and the subscription track is not loaded (it waits on boarding). Slice 1 (2.0 estimated hours): every money writer's answers are recorded and replayed green. Slice 2 (1.5): the web address that the retired card processor used to call is removed, so it answers 404 and no path from it can write to a ledger; today it only logs that billing through that processor is retired. Slice 3 (0.7): a booking accepts at most 20 applied payment events, and the 21st is refused, with its test. Slice 4 (2.5, in two parts): the money standard page (forms of money, ids, the history row, release counts). Each slice has a separate review and a written way back. With 1.5 hours of staging and sandbox checks before the first real charge, money is about 8.2 hours tonight, as you ordered.",
-      "if_yes": "The money lane starts (it also waits for your answer on the order, row 0); slices 1 to 3 go to group 3 if ready in time, else they wait ready for tomorrow night.",
-      "if_no": "A held slice is not built tonight and returns at tomorrow's gate.",
+      "ask": "What it is: the account lockout branch, handed back last night. It closes four items: the lockout itself, and three defects where suspending, deleting or retiring an account left the phone's token working for up to an hour (F761 and its two companions). It changes access rules on the server (about 100 lines added to the big server file), so it needs your approval on record. Where to act: this row. Choices: \"approve\" (the fixer merges today's dev into it, proves it, and it lands second, after the CI branch) or \"hold\" (it waits until after the server file is moved, then is merged again by hand, about half an hour more). Recommended, to send as is: 3 approve.",
+      "who": "You approve. The fixer carries it; the landing queue lands it.",
+      "background": "Reviewed twice on Dec 6 (both reviews and the way-back note are in last night's reports folder). If the CI branch is not ready when this one is, the queue serves this one first. By when: Tonight, before you sleep: nothing at all starts until you press Send on this page. The server structure lanes merge dev only after this branch is in.",
+      "if_yes": "Your approval is recorded against the branch; it is merged with dev, proven, and lands in the second group tonight.",
+      "if_no": "It waits past the move of the server file (Tue Dec 8) and comes back as a landing row after it.",
       "owners_next": "No."
      },
-     "link": "docs/launch/runs/2026-12-06/plan.md"
+     "link": "https://github.com/starlordhoa/hoahx/pull/234"
     },
     {
      "n": 4,
      "id": "Gate 4",
-     "item": "A CI change tonight, from your order: \"Build & test\" gains a second mode that reads the cloud proof, switched off",
+     "item": "The memory fix for the browser test machines: check free memory every 10 seconds and recycle idle workers when it runs low; its own lane, starting when the CI branch merges",
      "rec": "Send: 4 approve",
-     "why": "it changes what judges a pull request, so it needs your approval and a written way back; switched off, tonight's behaviour is identical",
+     "why": "lost test machines handed back four branches last night; this is the fix aimed at the cause, and it touches only the CI helper scripts",
      "kind": "Your decision",
      "details": {
-      "ask": "Approve this one CI change (2.0 estimated hours) for tonight. Answer \"approve\" or \"hold\".",
-      "who": "You decide. Only the pipeline is affected; nothing changes until a later gate row asks you to switch the mode on.",
-      "background": "It is built only after the pipeline batch of row 1 is on dev, because both edit the same workflow file. Done means: switched off, the workflow's jobs and conditions are the same as today; switched on, in a rehearsal only, it is green only on the four conditions of the build plan. Switching it on for real is a separate decision on a later night, after five groups where CI and the cloud proof agree.",
-      "if_yes": "The lane starts once the pipeline batch has merged; it lands in group 3 or 4, or waits ready for tomorrow.",
-      "if_no": "It is not built tonight and returns at tomorrow's gate.",
+      "ask": "What it is: a small change to the CI helper script that watches memory during the browser tests. Today it looks once a minute; with the fix it looks every 10 seconds (the logged line stays once a minute) and, when free memory falls under 1,536 MB, it restarts the idle server workers, at most once every 30 seconds, and logs \"recycled during <part>: before …, after …\". A failed restart never fails the tests. It changes what CI runs on every pull request, so it needs your approval. Not in it: lowering the browser test parts from 40 to 35 minutes. Where to act: this row. Choices: \"approve\" (the lane starts when the CI branch merges, gets a cold review, and lands in a later group tonight if there is room) or \"hold\" (not built tonight). Recommended, to send as is: 4 approve.",
+      "who": "You approve. A build lane writes it; a separate reviewer reads it cold.",
+      "background": "Proof asked of it: four unit tests with a faked memory reading; then, over its own CI run and the next two groups, no lost machine on the browser tests and at least 1 GB free on the four parts that ran lowest (President files 93 to 162 part 8, President files 41 to 92 parts 13 and 14, Board Member part 1). Estimated 1.2 hours. By when: Tonight, before you sleep: nothing at all starts until you press Send on this page. It also waits for row 2.",
+      "if_yes": "The lane starts as soon as the CI branch has merged; your approval is recorded; it lands through the queue or is tomorrow's first landing row.",
+      "if_no": "Nothing is built; the lost-machine risk stays as it was last night, and the item stays on the seed for tomorrow.",
       "owners_next": "No."
      },
-     "link": "docs/launch/runs/2026-12-06/plan.md"
+     "link": "docs/launch/runs/2026-12-07/plan.md"
     },
     {
      "n": 5,
      "id": "Gate 5",
-     "item": "The refill queue: 15 smaller rows (13.3 estimated hours) a lane takes only when its own work is done",
+     "item": "Your standing order to load the architecture update every night (J-682), tonight with 5 groups: 35.6 estimated hours of building, the carry-over rows first, including two server changes that need your word",
      "rec": "Send: 5 approve",
-     "why": "keeps a finished lane useful without a second gate; every bug in it has its review on file, and none earns on the pace",
+     "why": "it is your standing order applied as written, and the two changes named here were already approved in kind last night (row 4 of that gate and the door work); only the rules and access tickets that are new tonight are held back",
      "kind": "Your decision",
      "details": {
-      "ask": "Approve the refill queue as one row. Answer \"approve\", or name rows to drop.",
-      "who": "You decide. The rows are small fixes and paperwork.",
-      "background": "In order: three small rows from Sunday's part of the build plan (the payments hold lifted in the second laptop's rule file; the search-checking tool fixed; lookups counted for each file rule, the guard only); the routing library update due by the run named Fri Dec 11; four reviewed money-report and payment defects (Payment History dates and totals; the Property Ledger report listing homes with no activity; a lost settle notice picked up from the processor's query service; a bank return on a refunded or disputed payment reaching someone); two report follow-ups; the browser-test step limit that cost a group two retries; four small process rows; and hands-on check card drafts. Rules changes from Sunday's list are named there but not drawn tonight: they need their own approval.",
-      "if_yes": "A lane that finishes early takes the next row it is allowed to touch, while usage stays under the night's line.",
-      "if_no": "A finished lane closes and nothing extra is built.",
+      "ask": "What it is: tonight's architecture load under your standing order. Carry-over first: the money standard page and the four money paths not yet recorded (one money lane), the two server structure tickets (two lanes, after the access branch), and the read of sign-in pass sizes (row 6's neighbour, already approved as \"pass read yes\"). Then the next unstarted night's smaller tickets: record lookups counted per rule, the search-checking tool, the test loader, the alert on rules refusals, and a failed violation notice re-sent by the next scheduled run. Two parts change what CI runs or who the server lets in, and so need your word here: (a) the CI workflow ticket (a second step in \"Build & test\", approved last night as that gate's row 4 and not built because the CI branch did not land); (b) the server's entry wrapper reading the door's table of who may call what. Where to act: this row. Choices: \"approve\" (all of it, with (a) and (b)), \"approve, hold a\" or \"approve, hold b\", or \"carry-over only\" (about 22 hours). Recommended, to send as is: 5 approve.",
+      "who": "You approve. The build lanes carry it; money and access work is reviewed by a separate agent before it may land.",
+      "background": "Five tickets of the next night change rules or access and are not started under this row: two direct reads of a document's version closed, a direct save nothing reads switched off, saving a message limited to listed fields, the sign-in pass with one writer and a size guard, and the database rules cut into pieces. They sit in the refill queue and come to tomorrow's gate as their own rows. The four biggest tickets (6.5, 6, 13 and 4 hours) are cut into lanes tomorrow. With 5 groups and the 05:45 cutoff, about half of tonight's load lands; the rest is ready and lands first tomorrow. By when: Tonight, before you sleep: nothing at all starts until you press Send on this page.",
+      "if_yes": "The lanes start in two waves of six; (a) starts when the CI branch merges; (b) runs in the rules and access lane.",
+      "if_no": "Only the landing rows and the memory fix run tonight; the standing order is not met for this night.",
       "owners_next": "No."
      },
-     "link": "docs/launch/runs/2026-12-06/plan.md"
+     "link": "docs/launch/runs/2026-12-07/plan.md"
     },
     {
      "n": 6,
      "id": "Gate 6",
-     "item": "Confirm done: \"Start the full check of the new setup step 9 after tonight's run ends\" (J-659 on your list)",
-     "rec": "Send: 6 redate to after run 2026-12-06 ends",
-     "why": "its due passed with nothing recorded since, it waits on your own chat word, and tonight is full with the architecture update",
+     "item": "The sign-out read: a person with a sign-out record is still refused the older versions of a home's documents kept under folders",
+     "rec": "Send: 6 approve",
+     "why": "it finishes a rule you approved last night for the top-level files; without it the same person is refused a file in one place and allowed its history in another, the wrong way round",
      "kind": "Your decision",
      "details": {
-      "ask": "Say whether this item is done, or give it a new date. Answer \"redate to after run 2026-12-06 ends\", \"done\", or your own date.",
-      "who": "You decide; it is your own item.",
-      "background": "The item was due after the run of Dec 4 ended. The ledger shows it waiting on your chat word; no result is recorded.",
-      "if_yes": "The item's due date moves to after this run's end and it stays open on your list.",
-      "if_no": "It stays as it is and is asked again next run.",
+      "ask": "What it is: the last piece of last night's file rules work. Last night's change let a person who has signed a home's documents out read those documents. One case was left: the older versions of such a document, when they sit under a folder, are still refused to that same person. The fix is a few lines in the file rules with a test that proves who is let in and who is refused. It changes who may read a file, so it waits for your word. Estimated 0.3 hours. Where to act: this row. Choices: \"approve\" (built tonight in the rules and access lane, reviewed, landed) or \"hold\" (stays refused; back on tomorrow's gate). Recommended, to send as is: 6 approve.",
+      "who": "You approve. The rules and access lane builds it; a separate reviewer reads it.",
+      "background": "The exact case is item 2 of slice 2 in last night's rules report (the link). Nobody else gains access: the rule compares the person and the sign-out record, never a role. By when: Tonight, before you sleep: nothing at all starts until you press Send on this page.",
+      "if_yes": "The rules and access lane starts with it; your approval is recorded; it lands through the queue.",
+      "if_no": "Nothing changes; the older versions stay refused and the row returns tomorrow.",
+      "owners_next": "No."
+     },
+     "link": "docs/launch/runs/2026-12-06/reports/R-1.md"
+    },
+    {
+     "n": 7,
+     "id": "Gate 7",
+     "item": "The side lane after the CI branch: clean up the platform map folder (J-679) and trim the two launch-schedule phrases from the approval record (J-681)",
+     "rec": "Nothing to answer: you sent both from your page; they run tonight after the CI branch merges.",
+     "why": "both are yours already; they wait for the CI branch only because they touch the same guard tests",
+     "kind": "For your information (nothing to answer)",
+     "details": {
+      "ask": "Nothing to answer. If you want one held, type \"7 hold the platform map cleanup\" or \"7 hold the phrase trim\" here.",
+      "who": "One small lane builds both; the landing queue lands it.",
+      "background": "J-679 drops the committed cache file and the unused home-folder paths from the platform map folder. J-681 trims two phrases about the launch schedule from the approval record in the shared repository and from the test that pins them. Proof: the two guard tests for the platform map and the architecture update map pass. Estimated 0.6 hours. The third item of the set, keeping the built platform map page out of git (J-680), waits a night because it builds on J-679. If row 2 is held, this lane does not start tonight.",
       "owners_next": "No."
      },
      "link": "https://hoahx-requirements.netlify.app/launch-list/"
     },
     {
-     "n": 7,
-     "id": "Gate 7",
-     "item": "Three proposed tickets: a lost chargeback notice leaves a disputed payment shown as paid; six more staff tables scroll sideways on a phone; a launched community reads one clear sentence in the setup wizard",
-     "rec": "Send: 7 add all three",
-     "why": "each is a real gap with no ticket yet; the first has waited two runs",
-     "kind": "Your decision",
-     "details": {
-      "ask": "Say which become tickets. Answer \"add all three\", or name the ones to add or decline.",
-      "who": "You decide. The first affects boards reading payments; the second staff on phones; the third a board that reopens setup after launch.",
-      "background": "The lost chargeback notice (proposed ticket PT-113) is a bug, so it is filed only after its architectural review. The six staff tables (proposed ticket PT-123) follow last night's fix of the access requests table. The setup wizard sentence (proposed ticket PT-124) follows last night's fix that stops a community being launched twice.",
-      "if_yes": "The wrap files the three tickets in Linear, the bug after its review.",
-      "if_no": "A declined proposal is closed with your reason; one left unanswered is asked again.",
-      "owners_next": "No."
-     },
-     "link": "docs/launch/runs/2026-12-06/intake.md"
-    },
-    {
      "n": 8,
      "id": "Gate 8",
-     "item": "Four new launch files nobody registered: the laptop two-way plan, a copy of an owners' answers pull, and two impact reports of a build already applied",
-     "rec": "Send: 8 register the laptop plan, archive the other three",
-     "why": "the laptop plan waits on your go-ahead, so it belongs on your sign-off list; the other three are dated copies of finished work",
-     "kind": "Your decision",
+     "item": "Tomorrow's gate (the run for Tue Dec 8) will probably ask you for a spend guard: December's Actions spend is heading for $375 to $428 against your $450 limit",
+     "rec": "Nothing to answer tonight. Tomorrow's likely ask: \"Spend guard 450 for tonight only\".",
+     "why": "tonight runs with no guard as you ordered; the script's projection ($329.72) is low because it averages in the quiet first days",
+     "kind": "For your information (nothing to answer)",
      "details": {
-      "ask": "Say what happens to each file. Answer \"register the laptop plan, archive the other three\", or your own words.",
-      "who": "You decide. Nothing in the app changes.",
-      "background": "The laptop two-way plan (docs/launch/laptop/two-way-plan-2026-12-04.md) is a plan waiting on your go-ahead. The owners' answers copy (register-store/answers-2026-12-05-D.md) is a dated pull with nothing new. The two impact reports belong to the ready-list build you had applied today at 13:31.",
-      "if_yes": "The intake gate lane adds the laptop plan to your sign-off list and moves the other three to the archive.",
-      "if_no": "The four stay listed as unregistered at every intake.",
+      "ask": "Nothing to answer. This is notice of a row you will see tomorrow.",
+      "who": "You, tomorrow. The wrap corrects the spend numbers on the status page tonight.",
+      "background": "Used so far in December: $58.07. The script projects $329.72 by month end; at the pace of the last nights it is about $375 to $428. Your limit is $450 (never minutes). The bigger test machines stay held, as you answered on your list (J-676). If tomorrow's projection is between $405 and $450, the gate will recommend a guard of $450 for that night only, which stops new groups one group before the limit. A small fix to the spend script's pace and wording goes on tomorrow's seed (0.4 hours).",
       "owners_next": "No."
      },
-     "link": "docs/launch/runs/2026-12-06/reports/I-sweep.txt"
-    },
+     "link": "https://github.com/starlordhoa/hoahx/actions"
+    }
+   ]
+  },
+  {
+   "name": "Publishes today",
+   "rows": [
     {
      "n": 9,
      "id": "Gate 9",
-     "item": "Publishes tonight: the owners' page, the workflow map, the Build Log, the MVP tracker, and the proposal with the new launch date",
-     "rec": "Send: 9 approve all, proposal included, no release prep",
-     "why": "each page is a view of files that already changed; the proposal still shows the launch date from before the move to Fri Jan 15, 2027, and the owners read it",
+     "item": "Four pages out of date, to publish tonight: the architecture update page, the workflow map, the hands-on checks page, and your Launch List",
+     "rec": "Send: 9 approve all",
+     "why": "each is a view of files that already changed; none is an owners' page with new wording",
      "kind": "Publish",
      "details": {
-      "ask": "Approve tonight's publishes. Answer \"approve all, proposal included, no release prep\", or name any page to hold.",
-      "who": "You approve; the owners read the owners' page, the Build Log and the proposal.",
-      "background": "The owners' page is out of date since Nov 30. The workflow map is published after the rebuilt map lands (row 1), then the sign-off book is rebuilt. The Build Log and the MVP tracker are standing publishes. The proposal was last published Nov 27; the docs lane rebuilds it after it has taken the hours number out of what the owners read (your chat approval today of the item on what replaces the 173-hour budget, J-672), so the date and the hours line change in one publish; \"The fixed fee does not change.\" stays. That item says pages republish only on your word: this row is where you give it for the proposal. The launch plan page is not republished tonight. No Weekly Update (not a Friday). Release prep: no. Your list's Bugs tab is refreshed by the wrap.",
-      "if_yes": "The docs lane publishes each page once its source is ready.",
-      "if_no": "A held page stays as it is and is listed as out of date in the summary.",
-      "owners_next": "The owners see the refreshed pages; nothing is asked of them."
+      "ask": "What it is: intake found four pages older than their sources. The docs lane rebuilds and publishes three: the architecture update page (last night's six finished tickets are not on it), the workflow map, and the hands-on checks page. The wrap refreshes the fourth, your Launch List. Where to act: this row. Choices: \"approve all\", or name a page to hold (\"approve all, hold workflow map\"). Recommended, to send as is: 9 approve all.",
+      "who": "You approve. The docs lane publishes three, the wrap one; the testers (Nitin and team) read the hands-on checks page.",
+      "background": "All four are on the requirements site. The docs lane pushes from the pages worktree only, because the plain checkout of the pages repository is 205 commits behind. Not published tonight: the owners' open questions page (no accepted answer changed), the weekly update (not a Friday), the proposal and the launch plan. By when: any time before the wrap, about 09:30 Mon.",
+      "if_yes": "Each page is published once its source has landed, in the publish phase after the close.",
+      "if_no": "The held page stays as it is and shows as stale at tomorrow's intake.",
+      "owners_next": "No."
      },
      "link": "https://hoahx-requirements.netlify.app/"
     },
     {
      "n": 10,
      "id": "Gate 10",
-     "item": "Your order's limits are in force tonight: four groups into dev, and $450 as December's GitHub Actions limit",
-     "rec": "Nothing to answer",
-     "why": "both are your words (the order, and your Slack note to the owners today at 14:05); the scripts still read the $150 credit until tonight's tooling is applied after the run ends",
-     "kind": "For your information (nothing to answer)",
+     "item": "Standing publishes: the Build Log and the MVP tracker",
+     "rec": "Send: 10 approve",
+     "why": "they are published every run from what landed; the owners read the Build Log",
+     "kind": "Publish",
      "details": {
-      "ask": "Nothing to answer. If you have not yet set the $450 limit on GitHub, the queue still runs: the limit there only matters past the included credit.",
-      "who": "You, and the owners who pay for Actions.",
-      "background": "December's spend is $65.68, projected $376.43 before tonight. Four groups tonight add about $40 to $60. Four groups every night to Dec 31 would end near $600, over $450: the new spending guard built tonight drops to one group a night once the month passes $405. The wrap records $450 as December's limit.",
-      "owners_next": "No; you already told them in Slack."
+      "ask": "What it is: the two pages published at the end of every run. The Build Log gains tonight's landings in the owners' plain words; the MVP tracker moves the finish lines that tonight's work reaches. Where to act: this row. Choices: \"approve\" or \"hold\" (name the page). Recommended, to send as is: 10 approve.",
+      "who": "You approve; the docs lane publishes. The owners read the Build Log.",
+      "background": "Both were last published Dec 6. The Build Log is rebuilt from its live version on the site, never from a local copy. By when: before the wrap, about 09:30 Mon.",
+      "if_yes": "Both are published in the publish phase.",
+      "if_no": "Neither is published tonight.",
+      "owners_next": "No."
      },
-     "link": "https://github.com/starlordhoa/hoahx/actions?query=branch%3Adev"
-    },
+     "link": "https://hoahx-requirements.netlify.app/build-log/"
+    }
+   ]
+  },
+  {
+   "name": "From intake",
+   "rows": [
     {
      "n": 11,
      "id": "Gate 11",
-     "item": "Already decided by you in chat today, routed, not asked again; and what waits on you elsewhere",
-     "rec": "Nothing to answer",
-     "why": "so you can see where each of your chat answers went",
-     "kind": "For your information (nothing to answer)",
+     "item": "No design walk of the screens since Nov 27",
+     "rec": "Send: 11 leave",
+     "why": "the landing queue runs no walk, and nothing that lands tonight changes a screen; the walk runs again in a final proof",
+     "kind": "Your decision",
      "details": {
-      "ask": "Nothing to answer.",
-      "who": "You.",
-      "background": "Sent in chat at 14:28: the Apple hidden-email relay accounts (J-671) are listed read-only by the staging lane, on the test site and then on the real site, and nothing is deleted without your word per account. The hours number comes out of what the owners read (J-672), by the docs lane. The QuickBooks export moves into the launch (J-670): the wrap writes the register entry, the change entry and the backlog row; nothing is built before Weston's updated template arrives. Sent in chat earlier: a lane's branch ends in its brief letter (J-664), staged and applied after the run ends. Waiting on you elsewhere: the sign-off book (121 stories waiting: iPhone 88, Android 33 in tier 1); the NMI agreement (past due, pricing); three run day redesign drafts; the follow-up to the owners on the $1,900 open on stage two (J-673); 7 drafts on your list not sent. Also landing first tonight with your approval already on record (your chat words today: \"park I-052; approve class C landing\"): the shared paths and delivery guide branch, which opens six approved tool folders to the repository and adds the delivery guide and the pull request template; it rides in group 1 and has no row of its own.",
+      "ask": "What it is: the automatic walk through the screens that looks for layout and wording problems last ran on Nov 27 (0 new findings, 0 regressed, 0 open). Since the landing queue took over, no night has run it. Where to act: this row. Choices: \"leave\" (as on Dec 3 to Dec 6: wait until a final proof runs it) or \"run it\" (a lane runs the walk tonight after the last group, about 1 hour of this laptop with the emulators). Recommended, to send as is: 11 leave.",
+      "who": "You decide. If run, one lane after the last group.",
+      "background": "Tonight's work is server, rules, CI and tooling. By when: Tonight, before you sleep: nothing at all starts until you press Send on this page.",
+      "if_yes": "Nothing runs; the row returns each night until a walk has run.",
+      "if_no": "The walk runs after the last group and its findings go to tomorrow's plan.",
+      "owners_next": "No."
+     },
+     "link": "docs/launch/runs/2026-12-07/intake.md"
+    },
+    {
+     "n": 12,
+     "id": "Gate 12",
+     "item": "Four things of yours left in the repo folder: two backup copies of your private instructions file, a file named data.json, and a folder of ledger mock-ups",
+     "rec": "Send: 12 move the three files out, commit the mock",
+     "why": "git reports them every night and a cleanup must never guess at your files; the mock-ups look like work worth keeping",
+     "kind": "Your step",
+     "details": {
+      "ask": "What it is: intake found four untracked items that are yours, not a lane's: CLAUDE.local.md.bak-2026-11-27-cl and CLAUDE.local.md.bak-2026-12-05-nitin (backups made when the instructions file was edited), data.json at the top of the repo, and the folder docs/design/mocks/ledger-waiting/tonight/. No agent touched them. Where to act: this row, or do it yourself in a terminal in the repo folder. Choices: (a) \"move the three files out, commit the mock\": the wrap moves the two backups and data.json to ~/Documents/hoahx-kept/ and puts the mock folder on a side branch for the next run to land; (b) \"delete the three files, commit the mock\"; (c) \"leave all\". To do it yourself, paste: mkdir -p ~/Documents/hoahx-kept && mv CLAUDE.local.md.bak-2026-11-27-cl CLAUDE.local.md.bak-2026-12-05-nitin data.json ~/Documents/hoahx-kept/ . Recommended, to send as is: 12 move the three files out, commit the mock.",
+      "who": "You, or the wrap on your word. Nobody else may move them.",
+      "background": "Nothing waits on this; it keeps the nightly checkout check clean. By when: any time this week.",
+      "if_yes": "The wrap moves the three files and parks the mock folder on a side branch as a landing row.",
+      "if_no": "They stay and are reported again at the next intake.",
+      "owners_next": "No."
+     },
+     "link": "docs/launch/runs/2026-12-07/intake.md"
+    },
+    {
+     "n": 13,
+     "id": "Gate 13",
+     "item": "Proposed on your list: keep the change that runs the rules and integration tests once at night's end (J-677)",
+     "rec": "Send: 13 keep the trial change",
+     "why": "the six-night trial finished 6 of 6; its 11 red runs were all the dependency audit, not the change",
+     "kind": "Your decision",
+     "details": {
+      "ask": "What it is: for six nights the rules and integration tests ran once at the end of the night and not in every group, as a trial: the trial item \"Run rules and integration tests once at the final, not at every landing\" (J-627). The trial is over and judged keep. Where to act: this row, or the item \"Keep the change that runs the rules and integration tests once at night's end\" on your Launch List. Choices: \"keep the trial change\" (it becomes the rule) or \"revert the trial change\" (every group runs those tests again, about 12 more CI minutes a group). Recommended, to send as is: 13 keep the trial change.",
+      "who": "You decide; the run tooling lane records it.",
+      "background": "Detail in last night's efficiency report. By when: this week; tonight runs as in the trial either way.",
+      "if_yes": "The change stays and the trial item closes on your list.",
+      "if_no": "The run tooling lane stages the revert for after the run.",
       "owners_next": "No."
      },
      "link": "https://hoahx-requirements.netlify.app/launch-list/"
+    },
+    {
+     "n": 14,
+     "id": "Gate 14",
+     "item": "Proposed on your list: build the lost-chargeback fix after launch, once the card file arrives (J-669)",
+     "rec": "Send: 14 after launch, blocked on the card file",
+     "why": "the fix reads a report file PlatPay has not sent in its final form, and no community can have a chargeback before the first live charge",
+     "kind": "Your decision",
+     "details": {
+      "ask": "What it is: a proposed ticket says a lost chargeback notice from the payment gateway leaves a disputed payment shown as paid (PT-113). The fix needs PlatPay's card report file. Where to act: this row, or the item \"Build the lost-chargeback fix after launch, once the card file arrives\" on your Launch List. Choices: \"after launch, blocked on the card file\" (a ticket is made, marked after launch and blocked) or \"before launch\" (it joins the money track, about 2 hours once the file is here). Recommended, to send as is: 14 after launch, blocked on the card file.",
+      "who": "You decide; the wrap files the ticket.",
+      "background": "PlatPay sent two sample report files on Dec 2 in place of the API. By when: this week; nothing tonight waits on it.",
+      "if_yes": "The wrap creates the ticket as after launch and blocked; the item closes.",
+      "if_no": "The fix is added to the money track's rows on the seed.",
+      "owners_next": "No."
+     },
+     "link": "https://hoahx-requirements.netlify.app/launch-list/"
+    },
+    {
+     "n": 15,
+     "id": "Gate 15",
+     "item": "Ten launch files nobody registered: nine review drafts of the Dec 6 queue changes, and a late file of owners' answers",
+     "rec": "Send: 15 archive the nine, leave the answers file",
+     "why": "the nine are superseded drafts; the owner answers lane found 0 answers to accept tonight, so the late file holds nothing new",
+     "kind": "Your decision",
+     "details": {
+      "ask": "What it is: the nightly sweep lists files under the launch folder that no index names. Nine are review drafts written on Dec 6 while the four queue changes were checked (under the reviews folder); one is a file of owners' answers saved late on Dec 6. Where to act: this row. Choices: \"archive the nine, leave the answers file\" (the wrap moves the nine to the archive folder; the answers file stays where the answers store keeps it), \"register all ten\", or \"leave\". Recommended, to send as is: 15 archive the nine, leave the answers file.",
+      "who": "You decide; the wrap moves the files.",
+      "background": "The undo script of the queue changes is not one of the nine and stays in place. By when: this week.",
+      "if_yes": "The wrap archives the nine; the sweep is clean tomorrow.",
+      "if_no": "They are listed again tomorrow.",
+      "owners_next": "No."
+     },
+     "link": "docs/launch/runs/2026-12-07/reports/I-sweep.txt"
+    },
+    {
+     "n": 16,
+     "id": "Gate 16",
+     "item": "Thirteen proposed tickets waiting, one of them for two runs: build lanes read 225k tokens of context before any code (PT-125)",
+     "rec": "Send: 16 add all",
+     "why": "intake recommends add for all thirteen and found no duplicate; four of them (the queue changes, PT-134 to PT-137) are already built and only need their tickets",
+     "kind": "Your decision",
+     "details": {
+      "ask": "What it is: thirteen tickets proposed by runs and not yet in Linear. One has waited two runs: the rules and money build lanes each read over 225k tokens in their first nine minutes, forcing an early hand-off (PT-125). Eight are run-process notes from Dec 5 and 6 (PT-126 to PT-133, listed one by one at the link). Four are the queue changes built on Dec 6: the dependency audit in the queue's local proof (PT-134), a red check cancelling the browser tests on queue pull requests (PT-135), and their two companions (PT-136, PT-137). Where to act: this row. Choices: \"add all\", \"add all but <numbers>\", or \"decline <numbers>\". Recommended, to send as is: 16 add all.",
+      "who": "You decide; the wrap creates the tickets through the ticket tool.",
+      "background": "By when: this week; PT-125 is flagged as aging.",
+      "if_yes": "The wrap creates thirteen tickets; the four built ones are created as done with their evidence.",
+      "if_no": "The declined ones are closed with your words; the rest wait.",
+      "owners_next": "No."
+     },
+     "link": "docs/launch/runs/2026-12-07/linear/triage.md"
+    },
+    {
+     "n": 17,
+     "id": "Gate 17",
+     "item": "Waiting on you elsewhere: 121 stories in the sign-off book, three draft plans of the run day redesign, and the NMI agreement",
+     "rec": "Nothing to answer here.",
+     "why": "shown so the count is in one place; each has its own page",
+     "kind": "For your information (nothing to answer)",
+     "details": {
+      "ask": "Nothing to answer on this page.",
+      "who": "You, on each page.",
+      "background": "Sign-off book: 121 stories waiting on phones (iPhone 88, Android 33). Three drafts wait on your word on your Launch List: the queue manual gate, the switches, and the switch night plan. The NMI agreement for the communities is past due on PlatPay's side (pricing). Owners' answers to accept tonight: 0. Mail and Slack: nothing new. The video notes were not pulled tonight because the review key is not set on this laptop.",
+      "owners_next": "No."
+     },
+     "link": "https://hoahx-requirements.netlify.app/signoff/"
     }
    ]
   }
  ],
  "legend": {
+  "J-682": {
+   "k": "an item on Jacob's list",
+   "t": "Load the architecture update every night until it is finished (standing order)",
+   "s": "open"
+  },
   "F761": {
    "k": "a defect",
    "t": "Suspending, deleting or retiring an account leaves the phone's token working for up to an hour",
    "s": ""
   },
-  "F762": {
-   "k": "a defect",
-   "t": "A password reset by emailed link leaves a lost phone's token working for up to an hour",
-   "s": ""
-  },
-  "F763": {
-   "k": "a defect",
-   "t": "The confirm-who-you-are sheet leaves a half-working sign-in after a backup code",
-   "s": ""
-  },
-  "J-659": {
+  "J-679": {
    "k": "an item on Jacob's list",
-   "t": "Start the full check of the new setup step 9 after tonight's run ends",
+   "t": "Clean up the platform map folder: drop the committed cache file and the unused home-folder paths",
    "s": "open"
+  },
+  "J-681": {
+   "k": "an item on Jacob's list",
+   "t": "Trim the two launch-schedule phrases from the approval record in the shared repository",
+   "s": "open"
+  },
+  "J-680": {
+   "k": "an item on Jacob's list",
+   "t": "Keep the built platform map page out of git and check a small stamp instead",
+   "s": "open"
+  },
+  "J-676": {
+   "k": "an item on Jacob's list",
+   "t": "Keep December's Actions spend under your $450 limit: hold the bigger test machines",
+   "s": "open"
+  },
+  "J-677": {
+   "k": "an item on Jacob's list",
+   "t": "Keep the change that runs the rules and integration tests once at night's end (the six-night trial is done)",
+   "s": "proposed"
+  },
+  "J-627": {
+   "k": "an item on Jacob's list",
+   "t": "Run rules and integration tests once at the final, not at every landing",
+   "s": "open"
+  },
+  "J-669": {
+   "k": "an item on Jacob's list",
+   "t": "Build the lost-chargeback fix after launch, once the card file arrives",
+   "s": "proposed"
   },
   "PT-113": {
    "k": "a proposed Linear ticket",
    "t": "A lost NMI chargeback webhook leaves a disputed payment shown as paid",
-   "s": "proposed"
+   "s": "approved"
   },
-  "PT-123": {
+  "PT-125": {
    "k": "a proposed Linear ticket",
-   "t": "Six more staff tables scroll sideways on a phone, as the access requests table did",
+   "t": "Rules and money build lanes each read over 225k tokens of context in their first 9 minutes, before any code, forcing an early hand-off",
    "s": "proposed"
   },
-  "PT-124": {
+  "PT-134": {
    "k": "a proposed Linear ticket",
-   "t": "A launched community reads one clear sentence in the setup wizard, with a browser case",
+   "t": "The landing queue runs the dependency audit in its local proof and holds a group on a new advisory, before it opens a group pull request",
    "s": "proposed"
   },
-  "J-672": {
-   "k": "an item on Jacob's list",
-   "t": "Say what replaces the 173-hour budget now that it is not tracked",
-   "s": "open"
+  "PT-137": {
+   "k": "a proposed Linear ticket",
+   "t": "The Actions minutes script counts each job once: a job carried over into a re-run attempt is not counted again",
+   "s": "proposed"
   },
-  "J-671": {
-   "k": "an item on Jacob's list",
-   "t": "Remove the Apple hidden-email accounts the invitation bug left",
-   "s": "open"
+  "PT-126": {
+   "k": "a proposed Linear ticket",
+   "t": "Removing a Vendor's community access may leave their live maintenance assignments open",
+   "s": "proposed"
   },
-  "J-670": {
-   "k": "an item on Jacob's list",
-   "t": "Put the QuickBooks export in the launch (was: first after-launch candidate)",
-   "s": "open"
+  "PT-133": {
+   "k": "a proposed Linear ticket",
+   "t": "A board member or Property Manager with a sign-out record was refused a violation's history row (fixed by OP2-10)",
+   "s": "proposed"
   },
-  "J-664": {
-   "k": "an item on Jacob's list",
-   "t": "Make a lane's branch end in its brief letter, checked at spawn",
-   "s": "open"
+  "PT-135": {
+   "k": "a proposed Linear ticket",
+   "t": "On queue pull requests a red verify job cancels the browser shards, and the queue no longer re-runs a first red that is not the runner's fault",
+   "s": "proposed"
   },
-  "J-673": {
-   "k": "an item on Jacob's list",
-   "t": "Chase the owners again for the $1,900 still open on stage two",
-   "s": "open"
-  },
-  "I-052": {
-   "k": "an issue Jacob filed",
-   "t": "The shared paths open in the repo, with a one-page guide to how we build",
-   "s": "parked"
+  "PT-136": {
+   "k": "a proposed Linear ticket",
+   "t": "The landing queue hands a group back when the same browser shard times out twice, and does not serve it again unchanged as a runner fault",
+   "s": "proposed"
   }
  }
 }
