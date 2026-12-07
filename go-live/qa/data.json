@@ -5140,6 +5140,65 @@
    "reviewed": "2026-11-14"
   },
   {
+   "id": "QA-083",
+   "title": "A new homeowner creates an account, and the verification email comes from HOA HX and its button verifies the address",
+   "feature": "sign-in",
+   "task": "F647",
+   "decisions": [],
+   "whyManual": "third-party",
+   "whyManualNote": "A real email has to arrive in a real inbox from the email service: the sender name, the subject, the button and the page the button opens cannot be seen by the browser tests, which read the code from the emulator and open the page themselves. If no email arrives and the email service itself is down, record Blocked, not Fail.",
+   "env": "staging",
+   "start": "/auth/register",
+   "accounts": [],
+   "device": "any",
+   "minutes": 8,
+   "precondition": "You have an email address you can open right now, one that has never been used on the test site, and a password of your own for it that the sign-up accepts. This card does not use the test accounts: their addresses receive nothing. Open that inbox in a second browser tab.",
+   "steps": [
+    {
+     "do": "Open the test site's sign-up page, logged out. Type your own name in \"Full name\" and your own email address in \"Email address\", then press \"Continue\".",
+     "see": "The page headed \"Create a password\" opens."
+    },
+    {
+     "do": "Type a password of your own in \"Password\" and press \"Create account\".",
+     "see": "The app opens signed in, with no red message, and a box headed \"Check your email to verify your account\" is shown."
+    },
+    {
+     "do": "In the second tab, open your inbox. If nothing is there after two minutes, look in the spam folder.",
+     "see": "One new email has arrived. The sender is shown as \"HOA HX\" and the subject reads \"Verify your email for HOA HX\"."
+    },
+    {
+     "do": "Open the email.",
+     "see": "It starts \"Welcome to HOA HX. Please confirm that this is your email address.\" and has a dark button \"Verify my email\". Below it, the email says the link works once and gives an expiry date and time of three days from now, ending in MST or MDT, then \"If you did not create an HOA HX account, you can ignore this email.\""
+    },
+    {
+     "do": "Press \"Verify my email\".",
+     "see": "A page opens on the test site (its address ends \"/auth/verify-email\", followed by a question mark and a long code) and, after a moment, reads \"Your email is verified\" with \"Thank you. You can finish setting up your account.\""
+    },
+    {
+     "do": "On that page, press \"Continue\" (or \"Log in\" if it shows that instead, and then sign in with the email address and password you made).",
+     "see": "The app opens signed in as the person you made, and the box headed \"Check your email to verify your account\" is not shown."
+    },
+    {
+     "do": "Go back to the email and press \"Verify my email\" a second time. Then reload the tab with the app in it.",
+     "see": "The new page reads \"This link has already been used or is not valid\", and in the app tab the box headed \"Check your email to verify your account\" is still not shown."
+    }
+   ],
+   "lookFor": [
+    "Does the sender name read \"HOA HX\", and not a string of letters and digits that looks like a project name?",
+    "Does the subject read like a message from HOA HX, with no mention of another company or product?",
+    "Is it plain from the email what the button does and how long the link lasts?",
+    "Does the page the button opens look like the rest of HOA HX, and tell you what to do next?"
+   ],
+   "reset": "The account you made stays on the test site, verified; the reset of the test accounts does not remove it. Use another address to run this card again, or ask HOAhx staff to delete it.",
+   "complements": [
+    "tests/ui/public/verify-email-link.spec.ts",
+    "tests/integration/email-verification-link.test.ts",
+    "tests/unit/verify-email-page-f647.test.tsx"
+   ],
+   "added": "2026-11-17",
+   "reviewed": "2026-12-06"
+  },
+  {
    "id": "QA-084",
    "title": "A homeowner signs in again on the iPhone app, and the \"Set a quick code\" box shows once, at the right moment, and \"Not now\" holds",
    "feature": "phone",
@@ -5412,6 +5471,63 @@
    "reviewed": "2026-11-19"
   },
   {
+   "id": "QA-089",
+   "title": "A homeowner pays with Google Pay on a real Android phone",
+   "feature": "payments",
+   "milestone": "M8",
+   "task": "CB24",
+   "decisions": [
+    "D-117"
+   ],
+   "whyManual": "real-device",
+   "whyManualNote": "Google Pay needs a real phone and a card in Google Wallet; the automated tests use a stand-in for NMI's button and sheet.",
+   "env": "staging",
+   "start": "/my-payments",
+   "accounts": [
+    "homeowner-owes"
+   ],
+   "device": "android",
+   "minutes": 10,
+   "precondition": "Before the run, Jacob has told you that Google Pay is on the test site and switched on for Cedar Hollow in test mode. The phone has a card in Google Wallet, and Jordan Pryce's balance is $250.00. Use Chrome, not the app. If any of these is not true, record Blocked and don't pay. If Google or the payment sandbox is down, record Blocked, not Fail.",
+   "steps": [
+    {
+     "do": "In Chrome, sign in as Jordan Pryce and tap \"Payments\" in the bar at the bottom of the screen.",
+     "see": "Under \"Outstanding Balance\" it reads $250.00."
+    },
+    {
+     "do": "Press \"Make a payment\", then \"Continue · $250.00\".",
+     "see": "A Google Pay button shows and no Apple Pay button does. The window shows a line \"Total\". Write that amount down."
+    },
+    {
+     "do": "Tap the Google Pay button.",
+     "see": "Google's sheet opens with the same total."
+    },
+    {
+     "do": "Switch the phone between its light and dark look while the sheet is open.",
+     "see": "The sheet stays open with the same total."
+    },
+    {
+     "do": "Approve the sheet once. Do not press the page's \"Pay\" button.",
+     "see": "The window reads \"Payment received\" with the amount, and the line \"Paid with\" names Google Pay with the card's brand and last four digits."
+    },
+    {
+     "do": "Press \"Done\" and open the tab \"Account history\".",
+     "see": "\"Payment History\" has exactly one new row, for the amount paid, naming Google Pay with the same brand and last four."
+    }
+   ],
+   "lookFor": [
+    "Was the amount clear before you approved the sheet?",
+    "Was it clear that approving the sheet was the payment?"
+   ],
+   "expectNotProvable": "The partner sandbox may not offer Google Pay. If no button appears though staff confirmed the switch, record Not provable and say so.",
+   "reset": "The payment stays until the next reset of the test accounts.",
+   "complements": [
+    "tests/ui/homeowner/homeowner-payments.spec.ts"
+   ],
+   "added": "2026-11-21",
+   "reviewed": "2026-12-06"
+  },
+  {
    "id": "QA-090",
    "title": "The president sends the invitations again to everyone not joined, and each person gets one new e-mail whose link works",
    "feature": "import",
@@ -5481,6 +5597,68 @@
    ],
    "added": "2026-11-26",
    "reviewed": "2026-12-02"
+  },
+  {
+   "id": "QA-091",
+   "title": "A homeowner pays for a clubhouse booking with the real card form, and is offered no bank account",
+   "feature": "payments",
+   "task": "J-620",
+   "decisions": [],
+   "whyManual": "third-party",
+   "whyManualNote": "The card fields on the booking payment window are NMI's own secure fields. The automated tests use a stand-in for them, so only a person on the test site can see that the real fields load, accept the sandbox test card and settle the booking as paid.",
+   "env": "staging",
+   "start": "/my-clubhouse",
+   "accounts": [
+    "homeowner-owes"
+   ],
+   "device": "any",
+   "minutes": 10,
+   "precondition": "Before the run, Jacob has switched booking payments on for Cedar Hollow's test site and has given one amenity a booking fee and a deposit; ask him which amenity. If the window in step 4 says \"Online payments are not yet available for this community\" or the booking is confirmed with no payment window at all, record Blocked. If the card fields never appear in the window, the payment sandbox is down: record Blocked, not Fail. The booking needs a date and a free hour; if the calendar shows none free, record Blocked.",
+   "steps": [
+    {
+     "do": "Sign in as Jordan Pryce and choose \"My Amenities\" in the menu (on a phone, \"More\" first).",
+     "see": "A booking page opens with \"Select Date\" and a calendar."
+    },
+    {
+     "do": "In the row of amenity buttons at the top of \"Explore spaces\", press the one Jacob named. If there is no row, that amenity is the only one: go on.",
+     "see": "A box headed \"<the amenity> booking rules\" shows and ends \"Bookings are confirmed right away.\" If it says the staff approve each booking instead, record Blocked."
+    },
+    {
+     "do": "Under \"Select Date\" choose a day at least a week ahead, then under \"Select Time\" choose a start and an end one hour apart at a time the calendar shows as free.",
+     "see": "\"Booking Summary\" shows the day and the hours you chose."
+    },
+    {
+     "do": "Type \"Hands-on check: card\" in \"Event Name\", 2 in \"Number of Attendees\", and press \"Confirm reservation\".",
+     "see": "A window titled \"Pay for your booking\" opens. It lists \"Booking fee\", \"Deposit\" and \"Total\" with amounts, and reads \"This time is held for you for\" a number of minutes."
+    },
+    {
+     "do": "Look at the payment part of the window under the amounts.",
+     "see": "Card fields have loaded. There is no choice of a bank account anywhere in the window. The buttons are \"Pay later\" and a button reading \"Pay\" followed by the same amount as the line \"Total\"."
+    },
+    {
+     "do": "Type the sandbox test card number, its expiry date, security code and ZIP code from the account panel into the card fields.",
+     "see": "The pay button can be pressed and no red error text shows under the card fields."
+    },
+    {
+     "do": "Press the pay button.",
+     "see": "The window closes and a short message \"Payment received. Your booking is paid.\" appears for a few seconds. If you miss it, step 8 settles it."
+    },
+    {
+     "do": "Press the tab \"My reservations\" at the top of the page. Under the heading \"My Bookings\", find \"Hands-on check: card\" under \"Upcoming\".",
+     "see": "The booking shows the status \"Paid\" and the line reads \"<the Total from step 4> paid for this booking.\""
+    }
+   ],
+   "lookFor": [
+    "Is the total the first thing you read in the payment window, before the card fields?",
+    "Does the window say plainly that the time is held and for how long?"
+   ],
+   "reset": "The booking stays paid in the sandbox on Jordan Pryce's account until Jacob resets the test accounts. Cancel it from \"My Bookings\" if you want to book the same time again.",
+   "complements": [
+    "tests/ui/homeowner/homeowner-amenity-booking.spec.ts",
+    "tests/integration/amenity-booking-charge.test.ts"
+   ],
+   "added": "2026-11-26",
+   "reviewed": "2026-12-06"
   },
   {
    "id": "QA-092",
@@ -5880,6 +6058,6 @@
    "reviewed": "2026-12-01"
   }
  ],
- "build": "8be8d18d8",
- "generated": "2026-12-04T16:56:25.707Z"
+ "build": "846b604f9",
+ "generated": "2026-12-07T15:19:44.295Z"
 }
