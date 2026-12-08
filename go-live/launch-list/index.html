@@ -257,7 +257,7 @@ label.label{display:block}
 // milestone"; its title follows the calendar so it never reads as a date already passed.
 const GROUPS = [
   {key:"week",   title:"This week",               note:"Overdue, or blocks a date within five working days"},
-  {key:"oct9",   title:"Next up",                 note:"Before launch (by Nov 30)"},
+  {key:"oct9",   title:"Next up",                 note:"Before launch (by Jan 15, 2027)"},
   {key:"anytime",title:"When you have ten minutes",note:"Nothing waits on them"}
 ];
 // Who has the ball. `waitingOn` on an item ("jacob" | "agents") is written by a run or by
@@ -283,7 +283,7 @@ function saveFilt(){}
 let items = [];
 let gloss = {}; // glossary/current: {ids: {id: {k, t, s}}}, written by /for-jacob from ids.py glossary
 // The same id families as .claude/skills/plain-ids/families.json (keep the two in step).
-const ID_RE = /(?<![A-Za-z0-9_-])(?:J-\d{3}|D-\d{3}|A\d{2,3}(?:-\d+)?|QA-\d{3}|F\d{2,3}|I-\d{3}|E-\d{3}|HOA-\d+|PT-\d{3}|M\d{1,2}[a-d]?|O\d{1,2}|R-\d+\.\d+|CB\d{1,2}[a-z]?|SB\d{1,2}[a-z]?|ST\d{1,2}[a-z]?|AT\d{1,2}[a-z]?|LV\d{1,2}|GC\d{1,2}|SEC\d{1,2}[a-z]?|CI\d{1,2}[a-z]?|DS\d{1,2}[a-z]?|WP\d{1,2}[a-z]?|SC\d{1,2}[a-z]?|UX-\d{1,2}[a-z]?|FO-[A-Z]\d{2,3}|X\d{1,2}|U\d{1,2}|P\d{1,2}[a-z]?|N\d{1,2}|T\d{1,2}|S\d{1,2}|A\d[a-z]?|B\d[a-z]?|C\d[a-z]?)(?![A-Za-z0-9_-])/g;
+const ID_RE = /(?<![A-Za-z0-9_-])(?:J-\d{3}|D-\d{3}|A\d{2,3}(?:-\d+)?|QA-\d{3}|F\d{2,3}|I-\d{3}|E-\d{3}|HOA-\d+|PT-\d{3}|OP\d-\d{2}[a-z]?|M\d{1,2}[a-d]?|O\d{1,2}|R-\d+\.\d+|CB\d{1,2}[a-z]?|SB\d{1,2}[a-z]?|ST\d{1,2}[a-z]?|AT\d{1,2}[a-z]?|LV\d{1,2}|GC\d{1,2}|SEC\d{1,2}[a-z]?|CI\d{1,2}[a-z]?|DS\d{1,2}[a-z]?|WP\d{1,2}[a-z]?|SC\d{1,2}[a-z]?|UX-\d{1,2}[a-z]?|FO-[A-Z]\d{2,3}|X\d{1,2}|U\d{1,2}|P\d{1,2}[a-z]?|N\d{1,2}|T\d{1,2}|S\d{1,2}|A\d[a-z]?|B\d[a-z]?|C\d[a-z]?)(?![A-Za-z0-9_-])/g;
 function idsIn(texts){ const out = []; for (const t of texts){ if (!t) continue; for (const m of String(t).matchAll(ID_RE)){ if (!out.includes(m[0])) out.push(m[0]); } } return out; }
 function codesBlock(texts){
   const ids = idsIn(texts).filter(id => gloss[id] && gloss[id].t);
@@ -298,8 +298,8 @@ let view = "todo";   // always opens on Mine, never the last tab used (Jacob, 20
 const BUG_GROUPS = [
   {key:"now",title:"Fix now",note:"Quick, or blocking a release"},
   {key:"oct29",title:"By Oct 29",note:"The next build run"},
-  {key:"nov13",title:"By the go / no-go",note:"Nov 25"},
-  {key:"nov2",title:"Before launch",note:"Nov 30"},
+  {key:"nov13",title:"By the go / no-go",note:"Jan 11, 2027"},
+  {key:"nov2",title:"Before launch",note:"Jan 15, 2027"},
   {key:"later",title:"After launch is fine",note:"Low risk"}
 ];
 const SEV = {high:"Serious",normal:"Normal",low:"Minor"};
@@ -307,6 +307,30 @@ const openIds = new Set();
 const drafts = {};
 const saveTimers = {};
 let db = null;
+// One record (build 9, I-049): when view.json beside this page says one_record, Mine and Bugs are a view of Linear (the
+// issues labelled "Needs a person" assigned to him, the open Bug issues), published by the run; the store keeps only his answers.
+// Without it (today) nothing below changes: every list comes from the store as before.
+let oneRecord = null;            // view.json when one_record is true
+// J-699: until the items collection answers, the counts and the "all caught up" line would read an empty list; render a
+// loading line instead, and on a failed load an error line that a later render never replaces with "all caught up".
+let itemsLoad = "loading";       // "loading" | "ok" | an error code
+let bugsLoad = "loading";
+let storeItems = [];             // the items collection as stored
+const storeIds = new Set();      // which docs exist, so a first answer on a Linear-only item creates its doc
+const RECORD_FIELDS = ["title","kind","why","recommendation","details","issue","key","ref","project","state","group","order"];
+function mergeItems(){
+  if (!oneRecord){ items = storeItems; return; }
+  const byId = Object.fromEntries(storeItems.map(d => [d.id, d]));
+  const fromView = (oneRecord.todo || []).map(t => {
+    const mine = byId[t.id] || {};
+    const rec = Object.fromEntries(RECORD_FIELDS.filter(k => t[k] !== undefined).map(k => [k, t[k]]));
+    return {...t, ...mine, ...rec, status: mine.status && mine.status !== "open" ? mine.status : "open"};
+  });
+  const shown = new Set(fromView.map(i => i.id));
+  // An answer he sent that the run has not carried yet stays in sight, even when its issue has left the view.
+  const inFlight = storeItems.filter(d => !shown.has(d.id) && d.sentAt && !d.pickedUpAt);
+  items = fromView.concat(inFlight);
+}
 
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const chev = '<svg class="chev" width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3.5l4.5 4.5L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
@@ -474,16 +498,27 @@ function sortOpen(a, b){
     || (a.order || 0) - (b.order || 0) || String(a.added || "").localeCompare(String(b.added || ""));
 }
 
+function loadLine(state, what){
+  return state === "loading" ? `<div class="list"><div class="empty" role="status">Loading ${what}…</div></div>`
+    : `<div class="list"><div class="empty" role="alert">Couldn't load ${what} (${esc(state)}). Reload the page.</div></div>`;
+}
 function render(){
-  document.getElementById("n-todo").textContent = (items.filter(isLeft).length + pendingOwners().length) || "";
+  document.getElementById("n-todo").textContent = itemsLoad !== "ok" ? "" : (items.filter(isLeft).length + pendingOwners().length) || "";
   document.getElementById("filterbox").hidden = view !== "todo";
-  document.getElementById("n-bugs").textContent = bugs.length || "";
+  document.getElementById("n-bugs").textContent = bugsLoad !== "ok" ? "" : bugs.length || "";
   document.getElementById("n-pages").textContent = pages.length || "";
   document.getElementById("pagebox").hidden = view !== "pages";
   for (const b of document.querySelectorAll(".tab")) b.setAttribute("aria-selected", String(b.dataset.view === view));
   renderSendBar();
   if (view === "bugs") return renderBugs();
   if (view === "pages") return renderPages();
+  if (itemsLoad !== "ok"){   // J-699: no counts and no "all caught up" before the items arrive
+    document.getElementById("filterbox").hidden = true;
+    document.getElementById("stats").innerHTML = "";
+    document.getElementById("how").textContent = "";
+    document.getElementById("groups").innerHTML = loadLine(itemsLoad, "your list");
+    return;
+  }
   document.getElementById("how").textContent = filt.show === "left"
     ? "What you can act on today. Decisions come first: read each one, pick Approve, Deny or Change, then press Send at the bottom. My steps are the things only you can do: do them, then press Done. The owners' answers waiting for your accept come last. Steps that cannot be done yet wait under Later."
     : filt.show === "notyet" ? "Yours, but not yet: each one says what it is waiting for, and comes back to Mine when that happens. Nothing here needs you today."
@@ -579,6 +614,11 @@ function renderPages(){
 }
 
 function renderBugs(){
+  if (bugsLoad !== "ok"){
+    document.getElementById("stats").innerHTML = "";
+    document.getElementById("groups").innerHTML = loadLine(bugsLoad, "the bugs");
+    return;
+  }
   const high = bugs.filter(b => b.severity === "high" && b.state !== "pr").length;
   const pr = bugs.filter(b => b.stateLabel).length;
   const now = bugs.filter(b => b.fixWhen === "now").length;
@@ -839,6 +879,7 @@ function bugRow(b){
         <div class="row-title">${esc(b.title)}</div>
         <div class="row-meta">
           <span class="affects">${esc(b.affects)}</span>
+          ${b.ref ? `<span>${esc(b.ref)}</span>` : ""}
           <span>${esc(b.area)}</span>
           ${b.stateLabel ? `<span class="pill-pr">${esc(b.stateLabel)}</span>` : ""}
           <span>${esc(b.id)}</span>
@@ -1185,7 +1226,14 @@ async function sendAll(){
 
 async function write(id, patch){
   if (!db) return false;
-  try { await db.collection("items").doc(id).update({...patch, updatedAt:new Date().toISOString()}); return true; }
+  try {
+    const at = new Date().toISOString();
+    if (oneRecord && !storeIds.has(id)){   // a Linear-only item: its first answer creates the doc with what the run needs to carry it
+      const it = items.find(i => i.id === id) || {};
+      const rec = Object.fromEntries(RECORD_FIELDS.filter(k => it[k] !== undefined).map(k => [k, it[k]]));
+      await db.collection("items").doc(id).set({...rec, ...patch, source: "linear", updatedAt: at}); storeIds.add(id);
+    } else await db.collection("items").doc(id).update({...patch, updatedAt: at});
+    return true; }
   catch(e){ const s = document.getElementById("saved-"+id); if (s) s.textContent = VIEW_ONLY; sendNote = VIEW_ONLY; renderSendBar(); return false; }
 }
 
@@ -1386,6 +1434,18 @@ document.addEventListener("input", e => {
 
 (async () => {
   db = await (window.claude?.use?.("db") ?? null);
+  try {   // view.json is published beside the page only at the one-record cut-over; absent or off, the page is as today
+    const r = await fetch("view.json", {cache: "no-store"});
+    const v = r.ok ? await r.json() : null;
+    if (v && v.one_record === true){
+      oneRecord = v; bugs = v.bugs || []; bugsLoad = "ok";
+      const age = (Date.now() - Date.parse(v.at)) / 36e5, note = document.createElement("p");
+      note.className = "how"; note.id = "recordnote";
+      note.textContent = `Mine and Bugs are read from the record (Linear) at ${when(v.at)}: ${(v.todo || []).length} to do, ${(v.bugs || []).length} bugs.` +
+        (age > 36 ? " That read is more than a day and a half old: the run has not published a new one, so trust Linear over this page." : "");
+      document.getElementById("sub").after(note);
+    }
+  } catch(e){}
   if (!db){
     document.getElementById("groups").innerHTML = `<div class="list"><div class="empty">Open this page in claude.ai to load your list.</div></div>`;
     return;
@@ -1394,10 +1454,10 @@ document.addEventListener("input", e => {
     gloss = Object.assign({}, ...snap.docs.map(d => (d.data() || {}).ids || {}));
     render();
   }, () => {});
-  db.collection("bugs").onSnapshot(snap => {
-    bugs = snap.docs.map(d => ({id:d.id, ...d.data()}));
+  if (!oneRecord) db.collection("bugs").onSnapshot(snap => {
+    bugs = snap.docs.map(d => ({id:d.id, ...d.data()})); bugsLoad = "ok";
     render();
-  }, () => {});
+  }, err => { bugsLoad = (err && err.code) || "error"; render(); });
   db.collection("pages").onSnapshot(snap => {
     pages = snap.docs.map(d => ({id:d.id, ...d.data()}));
     render();
@@ -1412,12 +1472,12 @@ document.addEventListener("input", e => {
     render();
   }, () => {});
   db.collection("items").onSnapshot(snap => {
-    items = snap.docs.map(d => ({id:d.id, ...d.data()}));
+    storeItems = snap.docs.map(d => ({id:d.id, ...d.data()})); itemsLoad = "ok";
+    storeIds.clear(); for (const d of storeItems) storeIds.add(d.id);
+    mergeItems();
     for (const it of items) for (const f of ["answer","note"]){ if (drafts[it.id+":"+f] === (it[f] ?? "")) delete drafts[it.id+":"+f]; }
     render();
-  }, err => {
-    document.getElementById("groups").innerHTML = `<div class="list"><div class="empty">Couldn't load the list (${esc(err.code)}). Reload the page.</div></div>`;
-  });
+  }, err => { itemsLoad = (err && err.code) || "error"; render(); });
 })();
 </script>
 </body>
