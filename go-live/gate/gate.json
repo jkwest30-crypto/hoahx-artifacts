@@ -133,8 +133,8 @@
     },
     {
      "n": 6,
-     "id": "J-688",
-     "item": "Build the first two parts of the one money writer tonight: the guard that lists every place that writes money, then the save that checks its history rows",
+     "id": "Gate 6",
+     "item": "Build the first two parts of the one money writer tonight: the guard that lists every place that writes money, then the save that checks its history rows (J-688)",
      "rec": "Send: 6 approve",
      "why": "money is the longest chain of the architecture update and it has not started because it had no gate row; each night without one is a night lost",
      "kind": "Your decision",
@@ -150,8 +150,8 @@
     },
     {
      "n": 7,
-     "id": "J-688",
-     "item": "Open a third money track from tonight?",
+     "id": "Gate 7",
+     "item": "Open a third money track from tonight? (J-688)",
      "rec": "Send: 7 not tonight",
      "why": "nothing is ready for it: every other money part waits on tonight's two, the money built so far has not landed, and each money file has one owner a night",
      "kind": "Your decision",
@@ -201,8 +201,8 @@
     },
     {
      "n": 10,
-     "id": "J-676",
-     "item": "December's Actions spend: keep the bigger test machines held, and no change to the spend guard tonight",
+     "id": "Gate 10",
+     "item": "December's Actions spend: keep the bigger test machines held, and no change to the spend guard tonight (J-676)",
      "rec": "Send: 10 keep held",
      "why": "$68.31 used and $351.90 to $379.67 projected, under the queue's guard of $405 and your $450 limit; four groups and two $2 proof runs tonight do not change that",
      "kind": "Your decision",
