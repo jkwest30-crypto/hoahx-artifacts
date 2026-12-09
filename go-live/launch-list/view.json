@@ -1,12 +1,12 @@
 {
  "one_record": true,
- "at": "2026-12-09T13:26:42-07:00",
+ "at": "2026-12-09T13:28:46-07:00",
  "date": "2026-12-09",
  "source": "runs/2026-12-09/linear",
  "label": "Needs a person",
  "assignee": "jacob",
  "counts": {
-  "todo": 142,
+  "todo": 143,
   "bugs": 114,
   "labelled_not_his": 0
  },
@@ -2679,6 +2679,24 @@
    "source": "linear",
    "group": "anytime",
    "order": 142
+  },
+  {
+   "id": "HOA-1669",
+   "issue": "HOA-1669",
+   "key": null,
+   "title": "Cut-over test: answer this with the word ok (step 11, the throwaway answer)",
+   "kind": "question",
+   "status": "open",
+   "state": "Triage",
+   "why": "It proves an answer on your page becomes a comment on the issue and lifts the Needs a person label; the issue is canceled after",
+   "recommendation": "Answer: ok",
+   "details": [
+    "Cut-over test: answer this with the word ok (step 11, the throwaway answer)"
+   ],
+   "project": null,
+   "source": "linear",
+   "group": "anytime",
+   "order": 143
   }
  ],
  "bugs": [
