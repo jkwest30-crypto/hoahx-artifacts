@@ -1,13 +1,13 @@
 {
  "one_record": true,
- "at": "2026-12-09T21:59:15-07:00",
+ "at": "2026-12-10T00:36:21-07:00",
  "date": "2026-12-10",
- "source": "runs/2026-12-10/linear",
+ "source": "runs/2026-12-10/linear-wrap",
  "label": "Needs a person",
  "assignee": "jacob",
  "counts": {
-  "todo": 141,
-  "bugs": 120,
+  "todo": 148,
+  "bugs": 121,
   "labelled_not_his": 5
  },
  "labelled_not_his": [
@@ -2183,24 +2183,6 @@
    "order": 115
   },
   {
-   "id": "J-676",
-   "issue": "HOA-1563",
-   "key": "J-676",
-   "title": "Keep December's Actions spend under your $450 limit: hold the bigger test machines",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "You set $450 as December's GitHub Actions limit (gate order 2026-12-06, row 10; Slack #dev Dec 5).",
-   "recommendation": "hold the bigger machines; let the worker-restart fix land and be measured for a week, and keep the queue's $450 spend guard as the cap. Send: `hold bigger runners, keep the $450 guard`. Why: the restart fix costs nothing per minute and ends most losses; bigger machines would double the price of the minutes that already project over your limit.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 116
-  },
-  {
    "id": "J-677",
    "issue": "HOA-1561",
    "key": "J-677",
@@ -2216,7 +2198,7 @@
    "project": null,
    "source": "linear",
    "group": "anytime",
-   "order": 117
+   "order": 116
   },
   {
    "id": "J-678",
@@ -2235,7 +2217,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 118
+   "order": 117
   },
   {
    "id": "J-679",
@@ -2254,7 +2236,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 119
+   "order": 118
   },
   {
    "id": "J-680",
@@ -2273,7 +2255,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 120
+   "order": 119
   },
   {
    "id": "J-681",
@@ -2292,7 +2274,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 121
+   "order": 120
   },
   {
    "id": "J-682",
@@ -2311,7 +2293,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 122
+   "order": 121
   },
   {
    "id": "J-683",
@@ -2330,7 +2312,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 123
+   "order": 122
   },
   {
    "id": "J-684",
@@ -2349,7 +2331,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 124
+   "order": 123
   },
   {
    "id": "J-685",
@@ -2367,7 +2349,7 @@
    "project": null,
    "source": "linear",
    "group": "anytime",
-   "order": 125
+   "order": 124
   },
   {
    "id": "J-687",
@@ -2386,7 +2368,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 126
+   "order": 125
   },
   {
    "id": "J-688",
@@ -2405,7 +2387,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 127
+   "order": 126
   },
   {
    "id": "J-689",
@@ -2424,7 +2406,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 128
+   "order": 127
   },
   {
    "id": "J-690",
@@ -2443,7 +2425,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 129
+   "order": 128
   },
   {
    "id": "J-691",
@@ -2462,7 +2444,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 130
+   "order": 129
   },
   {
    "id": "J-692",
@@ -2481,7 +2463,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 131
+   "order": 130
   },
   {
    "id": "J-693",
@@ -2500,7 +2482,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 132
+   "order": 131
   },
   {
    "id": "J-694",
@@ -2519,7 +2501,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 133
+   "order": 132
   },
   {
    "id": "J-695",
@@ -2538,7 +2520,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 134
+   "order": 133
   },
   {
    "id": "J-696",
@@ -2557,7 +2539,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 135
+   "order": 134
   },
   {
    "id": "J-697",
@@ -2576,7 +2558,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 136
+   "order": 135
   },
   {
    "id": "J-698",
@@ -2595,7 +2577,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 137
+   "order": 136
   },
   {
    "id": "J-699",
@@ -2614,7 +2596,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 138
+   "order": 137
   },
   {
    "id": "J-700",
@@ -2633,7 +2615,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 139
+   "order": 138
   },
   {
    "id": "J-701",
@@ -2652,7 +2634,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 140
+   "order": 139
   },
   {
    "id": "J-703",
@@ -2670,7 +2652,165 @@
    "project": null,
    "source": "linear",
    "group": "anytime",
+   "order": 140
+  },
+  {
+   "id": "HOA-1703",
+   "issue": "HOA-1703",
+   "key": null,
+   "title": "Custom roles: keep the eight protected permissions? (custom roles without protected permis",
+   "kind": "question",
+   "status": "open",
+   "state": "Triage",
+   "why": "They are the access and money settings the decision names; the rest is the daily treasurer and board work custom roles exist for.",
+   "recommendation": "Send: keep the eight as built.",
+   "details": [
+    "Custom roles: keep the eight protected permissions? (custom roles without protected permissions, CB75; the owners' decision D-416). Built as protected: managing permissions, appointing administrators, naming a home's owner, the community's payment account, its billing details, naming the Financial Approvers, refunds, cancelling the plan. Left ordinary: approving a budget, changing or buying the plan, recording and reconciling payments, setting dues. Side effect: a President whose role is a custom role no longer manages permissions or appoints administrators, so a board member cannot give one t"
+   ],
+   "project": null,
+   "source": "linear",
+   "group": "anytime",
    "order": 141
+  },
+  {
+   "id": "HOA-1704",
+   "issue": "HOA-1704",
+   "key": null,
+   "title": "Allow small wiring edits to functions/index.js in a lane? The plan bars lane edits to that",
+   "kind": "question",
+   "status": "open",
+   "state": "Triage",
+   "why": "Moving manageCustomRole out of index.js only to remove one branch would have cost more than the change and touched more lines.",
+   "recommendation": "Send: allow a lane two or three lines of wiring in a callable of functions/index.js when no other lane touches that function and the logic lives in functions/lib or a service file.",
+   "details": [
+    "Allow small wiring edits to functions/index.js in a lane? The plan bars lane edits to that file; for custom roles without protected permissions (CB75) the lane made two small ones in manageCustomRole (call the new action check, remove the delete branch), with the orchestrator's leave, all logic in functions/lib."
+   ],
+   "project": null,
+   "source": "linear",
+   "group": "anytime",
+   "order": 142
+  },
+  {
+   "id": "HOA-1705",
+   "issue": "HOA-1705",
+   "key": null,
+   "title": "Production: clean the custom roles that still list a protected permission (Custom roles cannot carry protected permissions,…), after it",
+   "kind": "action",
+   "status": "open",
+   "state": "Triage",
+   "why": "The roles already read without the protected permissions; the clean makes the stored lists and the holders' saved overrides match and writes the history row.",
+   "recommendation": "Send: run it after the release that carries Custom roles cannot carry protected permissions, and are archived… (CB75), dry run first; if a role's holder is a community's only President, ask HOA HX support to give the built-in President role back before applying.",
+   "details": [
+    "Production: clean the custom roles that still list a protected permission (CB75), after it reaches production and the staging run is green. Production data step: dry run, then apply with a backup file; holders keep their roles. In a terminal on the Mac, in the hoahx checkout on main: node scripts/clean-custom-role-protected-permissions.cjs --project hoahx-prod, read the list (each role, what it loses, how many holders), then node scripts/clean-custom-role-protected-permissions.cjs --project hoahx-prod --apply --confirm hoahx-prod. Undo: node scripts/clean-custom-role-protected-permissions.cjs "
+   ],
+   "project": null,
+   "source": "linear",
+   "group": "anytime",
+   "waitingOn": "jacob",
+   "order": 143
+  },
+  {
+   "id": "HOA-1706",
+   "issue": "HOA-1706",
+   "key": null,
+   "title": "The site checkout on the laptop (hoahx-artifacts) has 3 local commits never pushed and 20",
+   "kind": "question",
+   "status": "open",
+   "state": "Triage",
+   "why": "Dropping it blind could lose sign-off page work; a branch keeps it at no cost.",
+   "recommendation": "Send: `keep the site checkout old work on a branch, then reset it`. An agent lists what the 3 commits and 20 files hold, pushes what is still wanted on a branch for your review, then resets the checkout to the site main.",
+   "details": [
+    "The site checkout on the laptop (hoahx-artifacts) has 3 local commits never pushed and 20 changed or new files (among them netlify/functions/signoffs.js and go-live/whats-in-the-build/), so it cannot be brought up to date. Publishes tonight go from a fresh copy of the site, so nothing waits on it."
+   ],
+   "project": null,
+   "source": "linear",
+   "group": "anytime",
+   "order": 144
+  },
+  {
+   "id": "HOA-1707",
+   "issue": "HOA-1707",
+   "key": null,
+   "title": "The landing queue held the cloud gate lane (side/2026-12-09/cloud-gate): it adds .github/w",
+   "kind": "question",
+   "status": "open",
+   "state": "Triage",
+   "why": "The queue refuses a change that cannot be undone until its approval and way back are on record.",
+   "recommendation": "Send: `cloud gate: approved, record it`, if you approved it at the gate. The orchestrator then records it (spec_record.py record 2026-12-10 cloud-gate) and the queue serves it next night.",
+   "details": [
+    "The landing queue held the cloud gate lane (side/2026-12-09/cloud-gate): it adds .github/workflows/cloud-gate-seal.yml, cannot be undone, and has no recorded dry run and restore command. It was also left out of tonight's group over the one-group cap, so it lands next night at the earliest."
+   ],
+   "project": null,
+   "source": "linear",
+   "group": "anytime",
+   "order": 145
+  },
+  {
+   "id": "HOA-1708",
+   "issue": "HOA-1708",
+   "key": null,
+   "title": "The payments hold is lifted in…: the payments hold in the second laptop's rule file (.claude/laptop/CLAUDE.local.md",
+   "kind": "question",
+   "status": "open",
+   "state": "Triage",
+   "why": "The hold's own condition is met; until the mirror is pushed the second laptop still refuses payments, refunds, subscriptions and ledger work the committed standard now covers.",
+   "recommendation": "Send: `lift the payments hold on the second laptop, push the mirror`",
+   "details": [
+    "OP2-29: the payments hold in the second laptop's rule file (.claude/laptop/CLAUDE.local.md lines 57-59 and docs/launch/laptop/README.md lines 126-127) is still there, though its condition is met (docs/standards/practices/payments.md is on dev). The patch is ready and proven on copies. The orchestrator applies it here after END; the second laptop only sees it after the mirror push, which runs only on your word."
+   ],
+   "project": null,
+   "source": "linear",
+   "group": "anytime",
+   "order": 146
+  },
+  {
+   "id": "HOA-202",
+   "issue": "HOA-202",
+   "key": null,
+   "title": "The only President can close their own account (deleteAccount skips the keep-a-President check…",
+   "kind": "action",
+   "status": "open",
+   "state": "Todo",
+   "why": "",
+   "recommendation": "",
+   "details": [
+    "The only President can close their own account (deleteAccount skips the keep-a-President check that revokeHoaRole and retireUserAccount run). Fix: transactionLeavesNoPresident per community, ONLY_PRESIDENT_MESSAGE · Owner: X lane · Cost: 1.0",
+    "* **Found by:** lane E security review, run 2026-10-14 (deferred, not launch-blocking)",
+    "* **Where:** `functions/index.js:5965`",
+    "* **Est. h:** 1.0",
+    "* **Priority:** after launch-blocking",
+    "* **Pays:** 0",
+    "* **Launch:** Core"
+   ],
+   "project": "Launch agreement",
+   "source": "linear",
+   "group": "anytime",
+   "waitingOn": "jacob",
+   "ref": "F292",
+   "order": 147
+  },
+  {
+   "id": "HOA-810",
+   "issue": "HOA-810",
+   "key": null,
+   "title": "The sign-in pass has one writer… · The sign-in pass has one writer and a size guard",
+   "kind": "action",
+   "status": "open",
+   "state": "Todo",
+   "why": "",
+   "recommendation": "",
+   "details": [
+    "Part of the architecture update (Option 2), approved by Jacob on Fri Dec 4, 2026. It builds the pass writer piece of the architecture map (AU-15).",
+    "**Done when:** A pass over 1,000 bytes is refused at its writer.",
+    "**Class:** C, money, access or rules: needs its own gate row. **Estimate:** 2.0 est-h. **First night:** Sun Dec 6.",
+    "The plan: the build spec and the ticket set of the architecture update (local reports, row 24).",
+    "Bug review: VERDICT: GO WITH CHANGES (4) · docs/launch/bug-review/verdicts/OP2-24.md"
+   ],
+   "project": "Architecture Update",
+   "source": "linear",
+   "group": "anytime",
+   "waitingOn": "jacob",
+   "order": 148
   }
  ],
  "bugs": [
@@ -4284,6 +4424,19 @@
    "state": "open",
    "stateLabel": "",
    "order": 120,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1711",
+   "issue": "HOA-1711",
+   "title": "Two Presidents of one community closing their accounts at once can leave it with no President",
+   "what": "Where: functions/sharedHelpers.js:912 and functions/index.js:6882 (deleteAccount); fix pattern at index.js:7272",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 121,
    "source": "linear"
   }
  ]
