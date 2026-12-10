@@ -1,16 +1,22 @@
 {
  "one_record": true,
- "at": "2026-12-09T13:28:46-07:00",
- "date": "2026-12-09",
- "source": "runs/2026-12-09/linear",
+ "at": "2026-12-09T21:59:15-07:00",
+ "date": "2026-12-10",
+ "source": "runs/2026-12-10/linear",
  "label": "Needs a person",
  "assignee": "jacob",
  "counts": {
-  "todo": 143,
-  "bugs": 114,
-  "labelled_not_his": 0
+  "todo": 141,
+  "bugs": 120,
+  "labelled_not_his": 5
  },
- "labelled_not_his": [],
+ "labelled_not_his": [
+  "HOA-23",
+  "HOA-27",
+  "HOA-77",
+  "HOA-78",
+  "HOA-85"
+ ],
  "todo": [
   {
    "id": "J-354",
@@ -103,7 +109,8 @@
    "recommendation": "after the next production release, open the app on that phone without clearing its data and confirm the communities load. Why: about 2 minutes, and it is the last step before The production Android app cannot load after a staging… (F412) closes.",
    "details": [
     "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
-    "Tracks: J-375 · an item on Jacob's list, open: After the release: open the production Android app on the phone that had the staging build (F412)"
+    "Tracks: J-375 · an item on Jacob's list, open: After the release: open the production Android app on the phone that had the staging build (F412)",
+    "Staging step: runs/staging-steps.md:117 (the ST lane runs it on hoahx-staging; I-050 cut-over, 2026-12-09)"
    ],
    "project": "Launch agreement",
    "source": "linear",
@@ -143,9 +150,10 @@
    "recommendation": "Send it as drafted in #platpay-hoahx on Monday morning, one message, with a reply-by date of Wed Oct 28. Why: boarding is the critical path and Nov 16 is the launch date.",
    "details": [
     "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
-    "Tracks: J-388 · an item on Jacob's list, open: Send PlatPay the combined follow-up and chase what is owed"
+    "Tracks: J-388 · an item on Jacob's list, open: Send PlatPay the combined follow-up and chase what is owed",
+    "Staging step: runs/staging-steps.md:193, runs/staging-steps.md:236, runs/staging-steps.md:247 (the ST lane runs it on hoahx-staging; I-050 cut-over, 2026-12-09)"
    ],
-   "project": "Launch agreement",
+   "project": "PlatPay NMI Integration",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -425,7 +433,8 @@
    "recommendation": "do these three in the same sitting as the phone checks after the next builds (about 25 minutes), with an agent watching to record the evidence on each row. **Why:** each needs your own phone or your own Google and Apple login, and nothing else proves them.",
    "details": [
     "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
-    "Tracks: J-468 · an item on Jacob's list, open: Phone sitting: three staging checks that need your iPhone and your own Google and Apple accounts"
+    "Tracks: J-468 · an item on Jacob's list, open: Phone sitting: three staging checks that need your iPhone and your own Google and Apple accounts",
+    "Staging step: runs/staging-steps.md:182, runs/staging-steps.md:272 (the ST lane runs it on hoahx-staging; I-050 cut-over, 2026-12-09)"
    ],
    "project": "Launch agreement",
    "source": "linear",
@@ -445,7 +454,8 @@
    "recommendation": "approve the one-time reseed, run by the staging lane of the run that lands the seed, before Fri Nov 6 or between two of your passes; until then the book's Rental Manager rows sign in with your own address. **Why:** without the account two live role rows have nobody to sign in as, and the plan made the timing your call because a reseed resets the test site's state under you.",
    "details": [
     "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
-    "Tracks: J-474 · an item on Jacob's list, open: Approve a one-time reseed of the test site for the sign-off book"
+    "Tracks: J-474 · an item on Jacob's list, open: Approve a one-time reseed of the test site for the sign-off book",
+    "Staging step: runs/staging-steps.md:183 (the ST lane runs it on hoahx-staging; I-050 cut-over, 2026-12-09)"
    ],
    "project": "Launch agreement",
    "source": "linear",
@@ -951,7 +961,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "PlatPay NMI Integration",
    "source": "linear",
    "group": "anytime",
    "order": 50
@@ -1030,7 +1040,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "PlatPay NMI Integration",
    "source": "linear",
    "group": "anytime",
    "order": 54
@@ -1145,7 +1155,7 @@
     "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
     "Tracks: J-603 · an item on Jacob's list, open: Sign in to the PlatPay partner portal and allow one test fee schedule"
    ],
-   "project": "Launch agreement",
+   "project": "PlatPay NMI Integration",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -1606,7 +1616,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "PlatPay NMI Integration",
    "source": "linear",
    "group": "anytime",
    "order": 85
@@ -1718,7 +1728,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Architecture Update",
    "source": "linear",
    "group": "anytime",
    "order": 91
@@ -1966,7 +1976,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "PlatPay NMI Integration",
    "source": "linear",
    "group": "anytime",
    "order": 104
@@ -2074,7 +2084,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Accounting for Launch",
    "source": "linear",
    "group": "anytime",
    "order": 110
@@ -2645,24 +2655,6 @@
    "order": 140
   },
   {
-   "id": "J-702",
-   "issue": "HOA-1559",
-   "key": "J-702",
-   "title": "Name the release for the 13 tickets you approved at the gate",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "At the gate of Dec 8 you approved 16 proposed tickets (rows 14 to 20).",
-   "recommendation": "Approve: all 13 go in the launch release. Why: they are defects and run tooling of the launch program, and none adds scope.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 141
-  },
-  {
    "id": "J-703",
    "issue": "HOA-1558",
    "key": "J-703",
@@ -2678,25 +2670,7 @@
    "project": null,
    "source": "linear",
    "group": "anytime",
-   "order": 142
-  },
-  {
-   "id": "HOA-1669",
-   "issue": "HOA-1669",
-   "key": null,
-   "title": "Cut-over test: answer this with the word ok (step 11, the throwaway answer)",
-   "kind": "question",
-   "status": "open",
-   "state": "Triage",
-   "why": "It proves an answer on your page becomes a comment on the issue and lifts the Needs a person label; the issue is canceled after",
-   "recommendation": "Answer: ok",
-   "details": [
-    "Cut-over test: answer this with the word ok (step 11, the throwaway answer)"
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 143
+   "order": 141
   }
  ],
  "bugs": [
@@ -3414,19 +3388,6 @@
    "ref": "F799"
   },
   {
-   "id": "HOA-808",
-   "issue": "HOA-808",
-   "title": "The two direct reads of a… · The two direct reads of a document's version are closed, with their tests",
-   "what": "Part of the architecture update (Option 2), approved by Jacob on Fri Dec 4, 2026. It builds the direct saves narrowed piece of the architecture map (AU-16).",
-   "area": "",
-   "affects": "Behind the scenes (money, security)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 52,
-   "source": "linear"
-  },
-  {
    "id": "HOA-809",
    "issue": "HOA-809",
    "title": "A permission taken from one person… · A permission taken from one person is also refused on the app's direct reads",
@@ -3436,7 +3397,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 53,
+   "order": 52,
    "source": "linear"
   },
   {
@@ -3449,7 +3410,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 54,
+   "order": 53,
    "source": "linear"
   },
   {
@@ -3462,20 +3423,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "In Progress · HOA-812",
-   "order": 55,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-813",
-   "issue": "HOA-813",
-   "title": "Saving a message allows only listed… · Saving a message allows only listed fields, under a size limit",
-   "what": "Part of the architecture update (Option 2), approved by Jacob on Fri Dec 4, 2026. It builds the direct saves narrowed piece of the architecture map (AU-16).",
-   "area": "",
-   "affects": "Behind the scenes (money, security)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 56,
+   "order": 54,
    "source": "linear"
   },
   {
@@ -3488,7 +3436,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 57,
+   "order": 55,
    "source": "linear",
    "ref": "F809"
   },
@@ -3502,7 +3450,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 58,
+   "order": 56,
    "source": "linear",
    "ref": "F810"
   },
@@ -3516,7 +3464,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 59,
+   "order": 57,
    "source": "linear"
   },
   {
@@ -3529,7 +3477,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 60,
+   "order": 58,
    "source": "linear"
   },
   {
@@ -3542,7 +3490,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 61,
+   "order": 59,
    "source": "linear"
   },
   {
@@ -3555,7 +3503,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 62,
+   "order": 60,
    "source": "linear"
   },
   {
@@ -3568,7 +3516,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 63,
+   "order": 61,
    "source": "linear"
   },
   {
@@ -3581,7 +3529,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 64,
+   "order": 62,
    "source": "linear"
   },
   {
@@ -3594,7 +3542,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 65,
+   "order": 63,
    "source": "linear"
   },
   {
@@ -3607,7 +3555,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 66,
+   "order": 64,
    "source": "linear"
   },
   {
@@ -3620,7 +3568,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 67,
+   "order": 65,
    "source": "linear"
   },
   {
@@ -3633,7 +3581,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 68,
+   "order": 66,
    "source": "linear"
   },
   {
@@ -3646,7 +3594,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 69,
+   "order": 67,
    "source": "linear"
   },
   {
@@ -3659,7 +3607,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 70,
+   "order": 68,
    "source": "linear"
   },
   {
@@ -3672,7 +3620,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 71,
+   "order": 69,
    "source": "linear"
   },
   {
@@ -3685,7 +3633,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 72,
+   "order": 70,
    "source": "linear"
   },
   {
@@ -3698,7 +3646,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 73,
+   "order": 71,
    "source": "linear"
   },
   {
@@ -3711,7 +3659,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 74,
+   "order": 72,
    "source": "linear"
   },
   {
@@ -3724,7 +3672,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 75,
+   "order": 73,
    "source": "linear"
   },
   {
@@ -3737,7 +3685,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 76,
+   "order": 74,
    "source": "linear"
   },
   {
@@ -3750,7 +3698,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 77,
+   "order": 75,
    "source": "linear"
   },
   {
@@ -3763,7 +3711,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 78,
+   "order": 76,
    "source": "linear"
   },
   {
@@ -3776,7 +3724,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 79,
+   "order": 77,
    "source": "linear"
   },
   {
@@ -3789,7 +3737,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 80,
+   "order": 78,
    "source": "linear"
   },
   {
@@ -3802,7 +3750,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 81,
+   "order": 79,
    "source": "linear"
   },
   {
@@ -3815,7 +3763,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 82,
+   "order": 80,
    "source": "linear"
   },
   {
@@ -3828,7 +3776,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 83,
+   "order": 81,
    "source": "linear"
   },
   {
@@ -3841,7 +3789,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 84,
+   "order": 82,
    "source": "linear"
   },
   {
@@ -3854,7 +3802,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 85,
+   "order": 83,
    "source": "linear"
   },
   {
@@ -3867,7 +3815,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 86,
+   "order": 84,
    "source": "linear"
   },
   {
@@ -3880,7 +3828,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 87,
+   "order": 85,
    "source": "linear"
   },
   {
@@ -3893,7 +3841,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 88,
+   "order": 86,
    "source": "linear"
   },
   {
@@ -3906,7 +3854,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 89,
+   "order": 87,
    "source": "linear"
   },
   {
@@ -3919,7 +3867,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 90,
+   "order": 88,
    "source": "linear"
   },
   {
@@ -3932,7 +3880,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 91,
+   "order": 89,
    "source": "linear"
   },
   {
@@ -3945,7 +3893,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 92,
+   "order": 90,
    "source": "linear"
   },
   {
@@ -3958,7 +3906,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 93,
+   "order": 91,
    "source": "linear"
   },
   {
@@ -3971,7 +3919,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 94,
+   "order": 92,
    "source": "linear"
   },
   {
@@ -3984,7 +3932,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 95,
+   "order": 93,
    "source": "linear"
   },
   {
@@ -3997,7 +3945,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 96,
+   "order": 94,
    "source": "linear"
   },
   {
@@ -4010,7 +3958,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 97,
+   "order": 95,
    "source": "linear"
   },
   {
@@ -4023,7 +3971,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 98,
+   "order": 96,
    "source": "linear"
   },
   {
@@ -4036,7 +3984,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 99,
+   "order": 97,
    "source": "linear"
   },
   {
@@ -4049,7 +3997,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 100,
+   "order": 98,
    "source": "linear"
   },
   {
@@ -4062,7 +4010,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 101,
+   "order": 99,
    "source": "linear"
   },
   {
@@ -4075,7 +4023,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 102,
+   "order": 100,
    "source": "linear"
   },
   {
@@ -4088,7 +4036,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 103,
+   "order": 101,
    "source": "linear"
   },
   {
@@ -4101,7 +4049,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 104,
+   "order": 102,
    "source": "linear"
   },
   {
@@ -4114,7 +4062,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 105,
+   "order": 103,
    "source": "linear"
   },
   {
@@ -4127,7 +4075,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 106,
+   "order": 104,
    "source": "linear"
   },
   {
@@ -4140,7 +4088,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 107,
+   "order": 105,
    "source": "linear"
   },
   {
@@ -4153,7 +4101,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 108,
+   "order": 106,
    "source": "linear"
   },
   {
@@ -4166,33 +4114,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 109,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1120",
-   "issue": "HOA-1120",
-   "title": "Proof: the permission codes fit the sign-in token as one string (tests only) (laptop branch l2/roles-token-string-pro...",
-   "what": "Moved from the open defects (`docs/launch/backlog.md:801`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes (security)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 110,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1553",
-   "issue": "HOA-1553",
-   "title": "The ledger and Adjustment approvals open on Financials alone: a person whose hoa:view_raw_finance was removed still sees every ledger entry",
-   "what": "Where: src/App.tsx (/ledger, /ledger/adjustments), src/components/layout/PermissionGate.tsx, tests/ui/treasurer/treasurer-ledger-raw-finance.spec.ts, tests/unit/blocked-screen-exits.test.tsx · parked on side/2026-12-09/l2-ledger-raw-finance-gate @ fb4e3f63d, not on d",
-   "area": "",
-   "affects": "Behind the scenes (money)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 111,
+   "order": 107,
    "source": "linear"
   },
   {
@@ -4205,7 +4127,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 112,
+   "order": 108,
    "source": "linear"
   },
   {
@@ -4218,7 +4140,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 113,
+   "order": 109,
    "source": "linear"
   },
   {
@@ -4231,7 +4153,137 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
+   "order": 110,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1670",
+   "issue": "HOA-1670",
+   "title": "Pressing Get started in the resident setup wizard turns a set-up homeowner back to not set up, so every screen reopens the wizard",
+   "what": "Where: /onboarding/resident, a set-up homeowner (or a President who owns a home, home context) with no saved wizard progress; functions/onboardingService.js:118 (the resident step's transition)",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 111,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1677",
+   "issue": "HOA-1677",
+   "title": "The build-lanes marker test fails when its two records are stamped one second apart",
+   "what": "Where: .claude/skills/run-day/tests/test_count12a_build_lanes_marker.py:57, test_it_yields_the_same_records_as_a_row_quoting_the_hours",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 112,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1680",
+   "issue": "HOA-1680",
+   "title": "The staff Access Diagnostics panel on a community's page always gets a server error",
+   "what": "Found by the second laptop's monkey crawl, hand-reproduced on fresh seed data (Dec 3; crawl verdict row 308f67eebf1e on the laptop's crawl branch). Filed on Jacob's list item to file the crawl's app bugs, before launch.",
+   "area": "",
+   "affects": "Behind the scenes (security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 113,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1681",
+   "issue": "HOA-1681",
+   "title": "When the browser cannot reach the database, a signed-in person gets an empty page with no message and no way to try again",
+   "what": "Found by the second laptop's monkey crawl, hand-reproduced on fresh seed data (Dec 4-5; crawl verdict rows led by 3164b9f22126 on the laptop's crawl branch). Filed on Jacob's list item to file the crawl's app bugs; Jacob moved it to before launch.",
+   "area": "",
+   "affects": "Behind the scenes (security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
    "order": 114,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1682",
+   "issue": "HOA-1682",
+   "title": "Saving a pet's internal notes in Dog Park never works: the button stays on Saving",
+   "what": "Found by the second laptop's monkey crawl, hand-reproduced on fresh seed data (Dec 4; crawl verdict row 5595beedaede on the laptop's crawl branch). Filed on Jacob's list item to file the crawl's app bugs, before launch.",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 115,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1683",
+   "issue": "HOA-1683",
+   "title": "A double-click on Create Folder makes two folders",
+   "what": "Found by the second laptop's monkey crawl, hand-reproduced on fresh seed data (Dec 4; crawl verdict row 7d4778806ec5 on the laptop's crawl branch). Filed on Jacob's list item to file the crawl's app bugs, before launch.",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 116,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1684",
+   "issue": "HOA-1684",
+   "title": "The Community Administrator is offered Invite vendor to portal, and the invite is always refused",
+   "what": "Found by the second laptop's monkey crawl, hand-reproduced on fresh seed data (Dec 4; crawl verdict rows 67b4cf23e402 and 949b10e8e1a3 on the laptop's crawl branch). Filed on Jacob's list item to file the crawl's app bugs, before launch. Jacob's decision (Dec 6): the Community Administrator may not invite vendors; hide the option.",
+   "area": "",
+   "affects": "Behind the scenes (security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 117,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1685",
+   "issue": "HOA-1685",
+   "title": "The maintenance request dialog has no name for a screen reader, and three other dialogs log the missing-title warning",
+   "what": "Found by the second laptop's monkey crawl, hand-reproduced on fresh seed data (Dec 3-4; crawl verdict rows 03f1db8e79f8 and bcba80eaae0d on the laptop's crawl branch). Filed on Jacob's list item to file the crawl's app bugs; Jacob moved it to before launch.",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 118,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1695",
+   "issue": "HOA-1695",
+   "title": "Message fields (Saving a message allows only listed…) follow-up: a profile name over 200 characters is sent uncut and the message is refused with no plain reason",
+   "what": "Where: src ChatView.tsx, NewConversationModal.tsx, AdminChatPanel.tsx (sender name on message create)",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 119,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1699",
+   "issue": "HOA-1699",
+   "title": "lane_draft.py ready --partial is ignored when the proof table is filled, so a lane that is part of an issue gets Closes and the issue is Done early",
+   "what": "Where: docs/launch/run-day-redesign/tools/lane_draft.py cmd_ready (closing=(word == 'FILLED'); the Partial line only when not filled)",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 120,
    "source": "linear"
   }
  ]
