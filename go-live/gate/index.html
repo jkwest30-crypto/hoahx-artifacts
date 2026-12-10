@@ -369,7 +369,7 @@ details.more dd { margin: 2px 0 0; white-space: pre-line; overflow-wrap: anywher
   }
   // Plain ids (Jacob, 2026-11-01): the same id families as .claude/skills/plain-ids/families.json (keep the two in
   // step); gate.legend ({id: {k, t, s}}) is written by `ids.py gate-legend gate.json` before the page is published.
-  var ID_RE = /(?<![A-Za-z0-9_-])(?:J-\d{3}|D-\d{3}|A\d{2,3}(?:-\d+)?|QA-\d{3}|F\d{2,3}|I-\d{3}|E-\d{3}|HOA-\d+|PT-\d{3}|M\d{1,2}[a-d]?|O\d{1,2}|R-\d+\.\d+|CB\d{1,2}[a-z]?|SB\d{1,2}[a-z]?|ST\d{1,2}[a-z]?|AT\d{1,2}[a-z]?|LV\d{1,2}|GC\d{1,2}|SEC\d{1,2}[a-z]?|CI\d{1,2}[a-z]?|DS\d{1,2}[a-z]?|WP\d{1,2}[a-z]?|SC\d{1,2}[a-z]?|UX-\d{1,2}[a-z]?|FO-[A-Z]\d{2,3}|X\d{1,2}|U\d{1,2}|P\d{1,2}[a-z]?|N\d{1,2}|T\d{1,2}|S\d{1,2}|A\d[a-z]?|B\d[a-z]?|C\d[a-z]?)(?![A-Za-z0-9_-])/g;
+  var ID_RE = /(?<![A-Za-z0-9_-])(?:J-\d{3}|D-\d{3}|A\d{2,3}(?:-\d+)?|QA-\d{3}|F\d{2,3}|I-\d{3}|E-\d{3}|HOA-\d+|PT-\d{3}|OP\d-\d{2}[a-z]?|M\d{1,2}[a-d]?|O\d{1,2}|R-\d+\.\d+|CB\d{1,2}[a-z]?|SB\d{1,2}[a-z]?|ST\d{1,2}[a-z]?|AT\d{1,2}[a-z]?|LV\d{1,2}|GC\d{1,2}|SEC\d{1,2}[a-z]?|CI\d{1,2}[a-z]?|DS\d{1,2}[a-z]?|WP\d{1,2}[a-z]?|SC\d{1,2}[a-z]?|UX-\d{1,2}[a-z]?|FO-[A-Z]\d{2,3}|X\d{1,2}|U\d{1,2}|P\d{1,2}[a-z]?|N\d{1,2}|T\d{1,2}|S\d{1,2}|A\d[a-z]?|B\d[a-z]?|C\d[a-z]?)(?![A-Za-z0-9_-])/g;
   function codesLine(r) {
     var legend = (gate && gate.legend) || {};
     var ids = [], m;
