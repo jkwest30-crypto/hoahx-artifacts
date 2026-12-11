@@ -28,7 +28,8 @@ const REGISTER = ['### D-046 · Q-FIN-5', '- Answer: pending', '### D-049 · Q-F
 const pendingAll = () => parseRegister(REGISTER).pending;
 
 test('guards: every excluded word is found, as a word', () => {
-  for (const w of ['Stripe', 'Claude', 'AI', 'customer', 'as today', 'already handles', 'workshop']) assert.deepEqual(findForbidden(`It says ${w} here.`), [w]);
+  for (const w of ['Stripe', 'Claude', 'customer', 'as today', 'already handles', 'workshop']) assert.deepEqual(findForbidden(`It says ${w} here.`), [w]);
+  assert.deepEqual(findForbidden('It says AI here.'), []); // "AI" is allowed (Jacob, 2026-11-09)
   assert.deepEqual(findForbidden('We maintain the chair, said the captain. HOAhx is paid by the community.'), []);
 });
 

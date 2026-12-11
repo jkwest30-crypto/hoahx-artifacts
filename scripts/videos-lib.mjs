@@ -29,7 +29,7 @@ export function driveView(id) {
 
 // Words an owner must never read on these pages, and the marks of the internal numbering.
 const FORBIDDEN = [
-  /\bStripe\b/i, /\bClaude\b/i, /\bAI\b/, /\bcustomers?\b/i, /\bworkshop\b/i, /\bregister(ed)?\b/i,
+  /\bStripe\b/i, /\bClaude\b/i, /\bcustomers?\b/i, /\bworkshop\b/i, /\bregister(ed)?\b/i,
   /\bD-\d{3}\b/, /\bQ-[A-Z]+-\d+\b/, /\bemulator\b/i, /\bplaywright\b/i,
 ];
 /** Every forbidden word or mark in a text, as found. */

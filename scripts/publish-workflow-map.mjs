@@ -39,7 +39,7 @@ try {
 }
 if (!Array.isArray(data.workflows) || !data.workflows.length) fail('embedded data has no workflows');
 
-const excluded = /\bStripe\b|\bClaude\b|\bAI\b|\bcustomer\b|\bas today\b|\balready handles\b|\bworkshop\b/;
+const excluded = /\bStripe\b|\bClaude\b|\bcustomer\b|\bas today\b|\balready handles\b|\bworkshop\b/;
 const hit = html.match(excluded);
 if (hit) fail(`excluded word "${hit[0]}" appears in the page`);
 if (/client-walkthrough|localhost/.test(html)) fail('the page links to a file that is not on this site');

@@ -102,7 +102,7 @@ for (const s of data.sections) {
 }
 
 if (/\/scope\b|beyond the proposal/i.test(JSON.stringify(data))) fail('the list links to or names Beyond the proposal, which the hub does not offer: take the row out');
-const excluded = /\bStripe\b|\bClaude\b|\bAI\b|\bcustomer\b|\bas today\b|\balready handles\b|\bworkshop\b/;
+const excluded = /\bStripe\b|\bClaude\b|\bcustomer\b|\bas today\b|\balready handles\b|\bworkshop\b/;
 const hitData = JSON.stringify(data).match(excluded);
 if (hitData) fail(`excluded word "${hitData[0]}" appears in the data`);
 for (const f of readdirSync(pagesDir).filter((n) => n.endsWith('.html') || n.endsWith('.js'))) {

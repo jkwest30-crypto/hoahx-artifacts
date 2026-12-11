@@ -283,7 +283,7 @@ export function snapshotStore(dir, site, store) {
 }
 
 export const FORBIDDEN = [
-  [/Stripe/, 'Stripe'], [/Claude/, 'Claude'], [/\bAI\b/, 'AI'], [/workshop/i, 'workshop'],
+  [/Stripe/, 'Stripe'], [/Claude/, 'Claude'], [/workshop/i, 'workshop'],
   [/customer/i, 'customer'], [/as today/i, 'as today'], [/already handles/i, 'already handles'],
 ];
 

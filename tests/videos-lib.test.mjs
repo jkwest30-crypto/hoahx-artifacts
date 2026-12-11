@@ -80,7 +80,7 @@ test('owners data: "updated" moves only when something they read changed', () =>
 });
 
 test('guards: excluded words and internal numbering, and a Drive link on every video', () => {
-  for (const w of ['Stripe', 'Claude', 'AI', 'customer', 'register', 'D-141', 'Q-FIN-8', 'emulator']) assert.ok(findForbidden(`It says ${w} here.`).length, w);
+  for (const w of ['Stripe', 'Claude', 'customer', 'register', 'D-141', 'Q-FIN-8', 'emulator']) assert.ok(findForbidden(`It says ${w} here.`).length, w);
   assert.deepEqual(findForbidden('The month, checked against NMI. Sam pays his dues by card.'), []);
   const bad = guardOwnersData({ videos: [{ id: '01', title: 'Uses Stripe', about: 'ok', role: 'board', driveUrl: '' }] });
   assert.equal(bad.length, 2);

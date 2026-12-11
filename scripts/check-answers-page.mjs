@@ -36,7 +36,7 @@ const api = async (method, body, query) => {
 };
 const live = async () => (await api('GET')).json;
 const full = async () => (await api('GET', null, '?full=1')).json;
-const FORBIDDEN = /register|\bD-\d{3}\b|\bQ-[A-Z]+-\d+\b|\bStripe\b|\bClaude\b|\bAI\b|\bcustomer\b|\bas today\b|\balready handles\b|\bworkshop\b/i;
+const FORBIDDEN = /register|\bD-\d{3}\b|\bQ-[A-Z]+-\d+\b|\bStripe\b|\bClaude\b|\bcustomer\b|\bas today\b|\balready handles\b|\bworkshop\b/i;
 const DRIVE = /^https:\/\/drive\.google\.com\/file\/d\/[\w-]+\/view$/;
 
 // a clean store: this pass owns the local one

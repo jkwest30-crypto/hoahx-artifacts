@@ -9,7 +9,7 @@ import crypto from 'node:crypto';
 
 // ── guards ──────────────────────────────────────────────────────────────────
 // Words the owner-facing documents exclude, and the three marks of the internal numbering.
-export const EXCLUDED_WORDS = /\bStripe\b|\bClaude\b|\bAI\b|\bcustomer\b|\bas today\b|\balready handles\b|\bworkshop\b/g;
+export const EXCLUDED_WORDS = /\bStripe\b|\bClaude\b|\bcustomer\b|\bas today\b|\balready handles\b|\bworkshop\b/g;
 export const INTERNAL_MARKS = /register|\bD-\d{3}\b|\bQ-[A-Z]+-\d+\b/gi;
 
 /** Every excluded word and internal mark in a text, each once, in the order met. */

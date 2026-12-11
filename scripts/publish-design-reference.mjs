@@ -10,8 +10,7 @@
  *
  * Refuses to write if a file is missing, the page links to a file that is not
  * published beside it, or a page contains a word the owner-facing documents
- * exclude. "AI" is allowed only inside the two product labels the route table
- * carries verbatim from the code ("AI Assistant", "AI Insights").
+ * exclude. "AI" is allowed wording (Jacob, 2026-11-09).
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync, copyFileSync, statSync } from 'node:fs';
 import { dirname, resolve, join } from 'node:path';
@@ -47,8 +46,6 @@ for (const [from] of FILES) {
   const text = readFileSync(join(source, from), 'utf8');
   const hit = text.match(excluded);
   if (hit) fail(`excluded word "${hit[0]}" appears in ${from}`);
-  const ai = text.replace(/AI Assistant|AI Insights|ai_assistant|ai-assistant|ai-insights/g, '').match(/\bAI\b/);
-  if (ai) fail(`"AI" appears in ${from} outside the two product labels`);
 }
 
 // Every relative file the page links to must be published beside it.
