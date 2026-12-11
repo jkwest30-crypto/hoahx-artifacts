@@ -1,12 +1,12 @@
 {
  "one_record": true,
- "at": "2026-12-10T22:36:41-07:00",
+ "at": "2026-12-11T06:31:16-07:00",
  "date": "2026-12-11",
- "source": "runs/2026-12-11/linear",
+ "source": "runs/2026-12-11/linear-wrap",
  "label": "Needs a person",
  "assignee": "jacob",
  "counts": {
-  "todo": 149,
+  "todo": 148,
   "bugs": 130,
   "labelled_not_his": 5
  },
@@ -71,7 +71,7 @@
     "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
     "Tracks: J-366 · an item on Jacob's list, open: Find an Android phone and test App Check on the Play build"
    ],
-   "project": "Launch agreement",
+   "project": "Authentication, Security and Reliability Updates",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -112,7 +112,7 @@
     "Tracks: J-375 · an item on Jacob's list, open: After the release: open the production Android app on the phone that had the staging build (F412)",
     "Staging step: runs/staging-steps.md:117 (the ST lane runs it on hoahx-staging; I-050 cut-over, 2026-12-09)"
    ],
-   "project": "Launch agreement",
+   "project": "iOS and Android App Development",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -173,7 +173,7 @@
     "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
     "Tracks: J-393 · an item on Jacob's list, open: Upload an iOS build that carries the swipe change (build 8 is uploaded; next free number 12)"
    ],
-   "project": "Launch agreement",
+   "project": "iOS and Android App Development",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -264,7 +264,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "iOS and Android App Development",
    "source": "linear",
    "group": "anytime",
    "order": 13
@@ -283,7 +283,7 @@
     "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
     "Tracks: J-421 · an item on Jacob's list, open: Put the live update key in the next production store build (F464)"
    ],
-   "project": "Launch agreement",
+   "project": "iOS and Android App Development",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -303,7 +303,7 @@
     "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
     "Tracks: J-422 · an item on Jacob's list, open: Release sitting: two production data steps that ship with run 2026-10-29's code"
    ],
-   "project": "Launch agreement",
+   "project": "Deployment Work",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -362,7 +362,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Authentication, Security and Reliability Updates",
    "source": "linear",
    "group": "anytime",
    "order": 18
@@ -436,7 +436,7 @@
     "Tracks: J-468 · an item on Jacob's list, open: Phone sitting: three staging checks that need your iPhone and your own Google and Apple accounts",
     "Staging step: runs/staging-steps.md:182, runs/staging-steps.md:272 (the ST lane runs it on hoahx-staging; I-050 cut-over, 2026-12-09)"
    ],
-   "project": "Launch agreement",
+   "project": "iOS and Android App Development",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -457,7 +457,7 @@
     "Tracks: J-474 · an item on Jacob's list, open: Approve a one-time reseed of the test site for the sign-off book",
     "Staging step: runs/staging-steps.md:183 (the ST lane runs it on hoahx-staging; I-050 cut-over, 2026-12-09)"
    ],
-   "project": "Launch agreement",
+   "project": "Testing Efforts",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -495,7 +495,7 @@
     "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
     "Tracks: J-476 · an item on Jacob's list, open: One phone sitting for 3 staging rows: the Google and Apple round trips on Get started, and the iPhone Safari profile icon (F399)"
    ],
-   "project": "Launch agreement",
+   "project": "Authentication, Security and Reliability Updates",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -551,7 +551,7 @@
     "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
     "Tracks: J-512 · an item on Jacob's list, open: Console sitting: protect production's database and check the email plan"
    ],
-   "project": "Launch agreement",
+   "project": "Protection, Monitoring, Backups and Rollback",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -571,7 +571,7 @@
     "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
     "Tracks: J-513 · an item on Jacob's list, open: Keep a second copy of the launch files that live only on this Mac"
    ],
-   "project": "Launch agreement",
+   "project": "Protection, Monitoring, Backups and Rollback",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -590,7 +590,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Deployment Work",
    "source": "linear",
    "group": "anytime",
    "order": 30
@@ -707,7 +707,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Deployment Work",
    "source": "linear",
    "group": "anytime",
    "order": 36
@@ -725,7 +725,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Community and Homeowner Onboarding",
    "source": "linear",
    "group": "anytime",
    "order": 37
@@ -869,7 +869,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Authentication, Security and Reliability Updates",
    "source": "linear",
    "group": "anytime",
    "order": 45
@@ -942,7 +942,7 @@
     "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
     "Tracks: J-575 · an item on Jacob's list, open: Set up the Assistant on production before the go/no-go"
    ],
-   "project": "Launch agreement",
+   "project": "AI Assistant Functionality",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -1022,7 +1022,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Roles and Permissions",
    "source": "linear",
    "group": "anytime",
    "order": 53
@@ -1079,7 +1079,7 @@
     "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
     "Tracks: J-591 · an item on Jacob's list, open: Look at the HOA Directory tab on a phone"
    ],
-   "project": "Launch agreement",
+   "project": "iOS and Android App Development",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -1099,7 +1099,7 @@
     "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
     "Tracks: J-599 · an item on Jacob's list, open: Prove six staging rows that need a real email"
    ],
-   "project": "Launch agreement",
+   "project": "Notifications (Email, Text and In-App, Web)",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -1136,7 +1136,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Deployment Work",
    "source": "linear",
    "group": "anytime",
    "order": 59
@@ -1321,7 +1321,7 @@
     "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
     "Tracks: J-613 · an item on Jacob's list, open: Start Apple Pay and Google Pay inside the phone apps"
    ],
-   "project": "Launch agreement",
+   "project": "iOS and Android App Development",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -1524,7 +1524,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Deployment Work",
    "source": "linear",
    "group": "anytime",
    "order": 80
@@ -1542,7 +1542,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Deployment Work",
    "source": "linear",
    "group": "anytime",
    "order": 81
@@ -1561,7 +1561,7 @@
     "The Manage HOA access defect that gave the Resident role with no home is fixed for new grants, but grants made before the fix stay broken, and only Jacob's sign-in may read production. Jacob runs a read-only check on production and sends the output to the next intake, which files each grant found as an invitation for the home or a staff revoke.",
     "Tracks: J-629 · an item on Jacob's list, open: Check production for people made Resident with no home"
    ],
-   "project": "Launch agreement",
+   "project": "Roles and Permissions",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -1635,7 +1635,7 @@
     "Jacob had the two other owners' Google Cloud alert emails turned off on 2026-11-28; only his email and text channels still deliver. The alert definitions now keep their channels off on a re-apply (on the test branch, Nov 30). Left: amend the alert-recipients decision, one weekly-update line, and a read of the live channels on staging and production.",
     "Tracks: J-634 · an item on Jacob's list, open: Record that production alerts go to Jacob only"
    ],
-   "project": "Launch agreement",
+   "project": "Protection, Monitoring, Backups and Rollback",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -1710,7 +1710,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Testing Efforts",
    "source": "linear",
    "group": "anytime",
    "order": 90
@@ -1746,7 +1746,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Testing Efforts",
    "source": "linear",
    "group": "anytime",
    "order": 92
@@ -1800,7 +1800,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Deployment Work",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -1819,7 +1819,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Deployment Work",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -1883,7 +1883,7 @@
     "Done when: the repository lives in an organization, CI and the staging deploy are green from it, and the plan choice (Enterprise or Team) is made with the 30-day numbers.",
     "Tracks: J-656 · an item on Jacob's list, open: After launch: move the code to a GitHub organization and try GitHub Enterprise free for 30 days (MVP2)"
    ],
-   "project": "MVP2",
+   "project": "Deployment Work",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -1902,7 +1902,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "iOS and Android App Development",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -1921,7 +1921,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Community and Homeowner Onboarding",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -1940,7 +1940,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Authentication, Security and Reliability Updates",
    "source": "linear",
    "group": "anytime",
    "order": 102
@@ -1958,7 +1958,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Roles and Permissions",
    "source": "linear",
    "group": "anytime",
    "order": 103
@@ -1994,7 +1994,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Deployment Work",
    "source": "linear",
    "group": "anytime",
    "order": 105
@@ -2102,7 +2102,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Community and Homeowner Onboarding",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -2158,7 +2158,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Protection, Monitoring, Backups and Rollback",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -2195,7 +2195,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Deployment Work",
    "source": "linear",
    "group": "anytime",
    "order": 116
@@ -2308,7 +2308,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Testing Efforts",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -2327,7 +2327,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Testing Efforts",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -2346,7 +2346,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Deployment Work",
    "source": "linear",
    "group": "anytime",
    "order": 124
@@ -2421,7 +2421,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Roles and Permissions",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -2440,7 +2440,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Roles and Permissions",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -2459,7 +2459,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Roles and Permissions",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -2478,7 +2478,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Testing Efforts",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -2497,7 +2497,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Testing Efforts",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -2516,7 +2516,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "iOS and Android App Development",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -2535,7 +2535,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "iOS and Android App Development",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -2611,7 +2611,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Deployment Work",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -2648,7 +2648,7 @@
    "details": [
     "Custom roles: keep the eight protected permissions? (custom roles without protected permissions, CB75; the owners' decision D-416). Built as protected: managing permissions, appointing administrators, naming a home's owner, the community's payment account, its billing details, naming the Financial Approvers, refunds, cancelling the plan. Left ordinary: approving a budget, changing or buying the plan, recording and reconciling payments, setting dues. Side effect: a President whose role is a custom role no longer manages permissions or appoints administrators, so a board member cannot give one t"
    ],
-   "project": null,
+   "project": "Roles and Permissions",
    "source": "linear",
    "group": "anytime",
    "order": 140
@@ -2684,29 +2684,11 @@
    "details": [
     "Production: clean the custom roles that still list a protected permission (CB75), after it reaches production and the staging run is green. Production data step: dry run, then apply with a backup file; holders keep their roles. In a terminal on the Mac, in the hoahx checkout on main: node scripts/clean-custom-role-protected-permissions.cjs --project hoahx-prod, read the list (each role, what it loses, how many holders), then node scripts/clean-custom-role-protected-permissions.cjs --project hoahx-prod --apply --confirm hoahx-prod. Undo: node scripts/clean-custom-role-protected-permissions.cjs "
    ],
-   "project": null,
+   "project": "Roles and Permissions",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
    "order": 142
-  },
-  {
-   "id": "HOA-1706",
-   "issue": "HOA-1706",
-   "key": null,
-   "title": "The site checkout on the laptop (hoahx-artifacts) has 3 local commits never pushed and 20",
-   "kind": "question",
-   "status": "open",
-   "state": "Triage",
-   "why": "Dropping it blind could lose sign-off page work; a branch keeps it at no cost.",
-   "recommendation": "Send: `keep the site checkout old work on a branch, then reset it`. An agent lists what the 3 commits and 20 files hold, pushes what is still wanted on a branch for your review, then resets the checkout to the site main.",
-   "details": [
-    "The site checkout on the laptop (hoahx-artifacts) has 3 local commits never pushed and 20 changed or new files (among them netlify/functions/signoffs.js and go-live/whats-in-the-build/), so it cannot be brought up to date. Publishes tonight go from a fresh copy of the site, so nothing waits on it."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 143
   },
   {
    "id": "HOA-1707",
@@ -2721,28 +2703,10 @@
    "details": [
     "The landing queue held the cloud gate lane (side/2026-12-09/cloud-gate): it adds .github/workflows/cloud-gate-seal.yml, cannot be undone, and has no recorded dry run and restore command. It was also left out of tonight's group over the one-group cap, so it lands next night at the earliest."
    ],
-   "project": null,
+   "project": "Deployment Work",
    "source": "linear",
    "group": "anytime",
-   "order": 144
-  },
-  {
-   "id": "HOA-1708",
-   "issue": "HOA-1708",
-   "key": null,
-   "title": "The payments hold is lifted in…: the payments hold in the second laptop's rule file (.claude/laptop/CLAUDE.local.md",
-   "kind": "question",
-   "status": "open",
-   "state": "Triage",
-   "why": "The hold's own condition is met; until the mirror is pushed the second laptop still refuses payments, refunds, subscriptions and ledger work the committed standard now covers.",
-   "recommendation": "Send: `lift the payments hold on the second laptop, push the mirror`",
-   "details": [
-    "OP2-29: the payments hold in the second laptop's rule file (.claude/laptop/CLAUDE.local.md lines 57-59 and docs/launch/laptop/README.md lines 126-127) is still there, though its condition is met (docs/standards/practices/payments.md is on dev). The patch is ready and proven on copies. The orchestrator applies it here after END; the second laptop only sees it after the mirror push, which runs only on your word."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 145
+   "order": 143
   },
   {
    "id": "HOA-1723",
@@ -2767,7 +2731,7 @@
    "group": "anytime",
    "waitingOn": "jacob",
    "ref": "CB81",
-   "order": 146
+   "order": 144
   },
   {
    "id": "HOA-1729",
@@ -2792,7 +2756,25 @@
    "group": "anytime",
    "waitingOn": "jacob",
    "ref": "CB87",
-   "order": 147
+   "order": 145
+  },
+  {
+   "id": "HOA-1758",
+   "issue": "HOA-1758",
+   "key": null,
+   "title": "Clubhouse booking lines: keep them on the ledger, or give them a record of their own? A bo",
+   "kind": "question",
+   "status": "open",
+   "state": "Triage",
+   "why": "Keeping them as ledger lines means adding a history row to each, which changes what homeowners see in their money history and the clubhouse recording, for lines that move no money.",
+   "recommendation": "Send: \"booking lines: a record of their own\". They move no money (amount 0), so they leave the ledger for a booking record of their own, and the writer's rule (every ledger line has its history row) holds with no exception.",
+   "details": [
+    "Clubhouse booking lines: keep them on the ledger, or give them a record of their own? A booking's fee and deposit lines (postBookingLedgerLines and bookingReturnDependencies) are saved on the home's ledger at zero dollars, with no line in the homeowner's money history, and later marked returned. They are now the last ledger lines written outside the one money writer."
+   ],
+   "project": null,
+   "source": "linear",
+   "group": "anytime",
+   "order": 146
   },
   {
    "id": "HOA-202",
@@ -2813,12 +2795,12 @@
     "* **Pays:** 0",
     "* **Launch:** Core"
    ],
-   "project": "Launch agreement",
+   "project": "Roles and Permissions",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
    "ref": "F292",
-   "order": 148
+   "order": 147
   },
   {
    "id": "HOA-810",
@@ -2841,7 +2823,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 149
+   "order": 148
   }
  ],
  "bugs": [
