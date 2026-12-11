@@ -1,13 +1,13 @@
 {
  "one_record": true,
- "at": "2026-12-10T00:36:21-07:00",
- "date": "2026-12-10",
- "source": "runs/2026-12-10/linear-wrap",
+ "at": "2026-12-10T22:36:41-07:00",
+ "date": "2026-12-11",
+ "source": "runs/2026-12-11/linear",
  "label": "Needs a person",
  "assignee": "jacob",
  "counts": {
-  "todo": 148,
-  "bugs": 121,
+  "todo": 149,
+  "bugs": 130,
   "labelled_not_his": 5
  },
  "labelled_not_his": [
@@ -2084,7 +2084,7 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": "Accounting for Launch",
+   "project": "Accounting Export for Launch",
    "source": "linear",
    "group": "anytime",
    "order": 110
@@ -2352,25 +2352,6 @@
    "order": 124
   },
   {
-   "id": "J-687",
-   "issue": "HOA-1645",
-   "key": "J-687",
-   "title": "Hold the move of the server's main file until the three things it waits on are on dev",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "The seed for the run named Tue Dec 8 lists the move of every operation out of the server's main file (OP2-37).",
-   "recommendation": "tonight lands the test loader and runs the mover's two full rehearsals; the move goes on the run named Wed Dec 9 or Thu Dec 10, the first night everything it waits on is on `dev`. Why: a move on unrehearsed tooling touches every server operation at once, and the build spec's own rule forbids it.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 125
-  },
-  {
    "id": "J-688",
    "issue": "HOA-1646",
    "key": "J-688",
@@ -2387,7 +2368,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 126
+   "order": 125
   },
   {
    "id": "J-689",
@@ -2406,7 +2387,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 127
+   "order": 126
   },
   {
    "id": "J-690",
@@ -2425,7 +2406,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 128
+   "order": 127
   },
   {
    "id": "J-691",
@@ -2444,7 +2425,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 129
+   "order": 128
   },
   {
    "id": "J-692",
@@ -2463,7 +2444,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 130
+   "order": 129
   },
   {
    "id": "J-693",
@@ -2482,7 +2463,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 131
+   "order": 130
   },
   {
    "id": "J-694",
@@ -2501,7 +2482,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 132
+   "order": 131
   },
   {
    "id": "J-695",
@@ -2520,7 +2501,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 133
+   "order": 132
   },
   {
    "id": "J-696",
@@ -2539,7 +2520,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 134
+   "order": 133
   },
   {
    "id": "J-697",
@@ -2558,7 +2539,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 135
+   "order": 134
   },
   {
    "id": "J-698",
@@ -2577,7 +2558,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 136
+   "order": 135
   },
   {
    "id": "J-699",
@@ -2596,7 +2577,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 137
+   "order": 136
   },
   {
    "id": "J-700",
@@ -2615,7 +2596,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 138
+   "order": 137
   },
   {
    "id": "J-701",
@@ -2634,7 +2615,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 139
+   "order": 138
   },
   {
    "id": "J-703",
@@ -2652,7 +2633,7 @@
    "project": null,
    "source": "linear",
    "group": "anytime",
-   "order": 140
+   "order": 139
   },
   {
    "id": "HOA-1703",
@@ -2670,7 +2651,7 @@
    "project": null,
    "source": "linear",
    "group": "anytime",
-   "order": 141
+   "order": 140
   },
   {
    "id": "HOA-1704",
@@ -2688,7 +2669,7 @@
    "project": null,
    "source": "linear",
    "group": "anytime",
-   "order": 142
+   "order": 141
   },
   {
    "id": "HOA-1705",
@@ -2707,7 +2688,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 143
+   "order": 142
   },
   {
    "id": "HOA-1706",
@@ -2725,7 +2706,7 @@
    "project": null,
    "source": "linear",
    "group": "anytime",
-   "order": 144
+   "order": 143
   },
   {
    "id": "HOA-1707",
@@ -2743,7 +2724,7 @@
    "project": null,
    "source": "linear",
    "group": "anytime",
-   "order": 145
+   "order": 144
   },
   {
    "id": "HOA-1708",
@@ -2761,7 +2742,57 @@
    "project": null,
    "source": "linear",
    "group": "anytime",
+   "order": 145
+  },
+  {
+   "id": "HOA-1723",
+   "issue": "HOA-1723",
+   "key": null,
+   "title": "Accounting export: Weston approves the sample export",
+   "kind": "action",
+   "status": "open",
+   "state": "Todo",
+   "why": "",
+   "recommendation": "",
+   "details": [
+    "What: Jacob takes the v2 sample zip and the QuickBooks test findings to the Dec 11 accounting meeting with Weston. Weston approves the files and their columns, or lists the changes he wants, and answers how corrections should go (adjustment journals or a full replacement file).",
+    "Done when: Weston's approval, or his list of changes, is recorded on this ticket.",
+    "Blocks: storing the missing data (Jacob's word: the data work waits on this approval).",
+    "Size: no build time; Jacob's meeting.",
+    "Tracks: CB81 · a Core build package: QuickBooks export: Weston approves the sample export",
+    "Naming (Jacob, 2026-12-10): this is the accounting export, for any accounting software, not a QuickBooks feature. QuickBooks Online is the first target, so the QuickBooks-ready files inside the packet and the QuickBooks test stay; the feature, the button and every screen label say \"accounting\", never QuickBooks. Where this description says \"QuickBooks export\", read \"accounting export\"."
+   ],
+   "project": "Accounting Export for Launch",
+   "source": "linear",
+   "group": "anytime",
+   "waitingOn": "jacob",
+   "ref": "CB81",
    "order": 146
+  },
+  {
+   "id": "HOA-1729",
+   "issue": "HOA-1729",
+   "key": null,
+   "title": "Accounting export: PlatPay signs off its three report files",
+   "kind": "action",
+   "status": "open",
+   "state": "Todo",
+   "why": "",
+   "recommendation": "",
+   "details": [
+    "What: Jacob sends Preston at PlatPay the sign-off questions on the card, bank payment and fee files (deposit amount, bank statement description, fee amounts, delivery, and the others on the final list), and records the answers.",
+    "Done when: PlatPay's answers are recorded on this ticket and the columns are fixed.",
+    "Blocks: reading PlatPay's report files.",
+    "Size: no build time; Jacob's message to PlatPay.",
+    "Tracks: CB87 · a Core build package: QuickBooks export: PlatPay signs off its three report files",
+    "Naming (Jacob, 2026-12-10): this is the accounting export, for any accounting software, not a QuickBooks feature. QuickBooks Online is the first target, so the QuickBooks-ready files inside the packet and the QuickBooks test stay; the feature, the button and every screen label say \"accounting\", never QuickBooks. Where this description says \"QuickBooks export\", read \"accounting export\"."
+   ],
+   "project": "Accounting Export for Launch",
+   "source": "linear",
+   "group": "anytime",
+   "waitingOn": "jacob",
+   "ref": "CB87",
+   "order": 147
   },
   {
    "id": "HOA-202",
@@ -2787,7 +2818,7 @@
    "group": "anytime",
    "waitingOn": "jacob",
    "ref": "F292",
-   "order": 147
+   "order": 148
   },
   {
    "id": "HOA-810",
@@ -2810,7 +2841,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 148
+   "order": 149
   }
  ],
  "bugs": [
@@ -3382,7 +3413,7 @@
    "affects": "Behind the scenes",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "In Progress · HOA-715",
+   "stateLabel": "",
    "order": 41,
    "source": "linear",
    "ref": "F765"
@@ -4437,6 +4468,123 @@
    "state": "open",
    "stateLabel": "",
    "order": 121,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1716",
+   "issue": "HOA-1716",
+   "title": "The landing queue closes a whole ticket on any commit that starts with its id",
+   "what": "What happens: when a group of lanes lands on dev, the landing queue writes a closing line for every ticket whose id starts a commit subject, unless the subject says slice, phase, part or step. A review round, a fix, a follow-up or a plain first commit of a multi-part ticket therefore closes the whole ticket early. Since today the same rule also keeps those tickets out of the next night's plan (the ready list's Already on dev line): 67 Todo tickets were held back on dev, the area move and the moving script among them.",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 122,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1742",
+   "issue": "HOA-1742",
+   "title": "The daily bank-return pass logs two older holds at error level every day",
+   "what": "Since the refunded-return fix landed on dev (pull request #371), the daily bank-return pass hands every record not already returned to the appliers. It now reaches two older holds that log at ERROR level: a bank return that names the refund's own transaction, and a merchant mismatch. A held row is re-applied every day while NMI's 75-day window lists it, so one such case can fire the \"a Cloud Function logged an error\" alert every morning. No money moves.",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 123,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1743",
+   "issue": "HOA-1743",
+   "title": "A staff replay of an NMI event that loses a race writes no audit row, so the staff reason is lost",
+   "what": "When a Platform Owner replays an NMI payment event and another run marks the same event applied first, the replay answers \"not replayed\", so no replay audit row is written. The staff member's reason is lost entirely: the event row keeps only who replayed it and when. Not new with pull request #371 (the replay threw before, also with no audit row).",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 124,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1744",
+   "issue": "HOA-1744",
+   "title": "A failed guarded write hides the original NMI apply error",
+   "what": "When applying a queried NMI event fails, the error is written onto its event row through a guarded write. If that write itself fails, its own error is thrown in place of the original, which is lost from the logs. True before pull request #371 too. Callers: the daily bank-return pass, the AutoPay re-query and the subscription invoice re-query.",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 125,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1745",
+   "issue": "HOA-1745",
+   "title": "File edits are refused in side worktrees: the retired-files guard hook points at the worktree, which has no skills folder",
+   "what": "The retired-files guard runs before every Write and Edit. Its hook command names the guard under the agent's project folder, and a side worktree has no .claude folder (it is not in git), so the hook fails and the edit tools refuse. On 2026-12-10 the payment fix builders and a reviewer wrote files through the shell instead, which skips the guard.",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 126,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1746",
+   "issue": "HOA-1746",
+   "title": "Check whether a staff replay of an NMI event that runs and then fails loses the staff reason",
+   "what": "Where: the Platform Owner replay callable's error path in the server's main file; the NMI webhook service's replay",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 127,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1748",
+   "issue": "HOA-1748",
+   "title": "A violation's history row is refused to many real staff sign-ins by the rules' 1,000-expression limit",
+   "what": "What is wrong: the database rule for a violation's history row (an audit record) looks the person's community role up three to four times, and each lookup re-runs the second-factor, community-stage and sign-out checks. For many real staff sessions (a passkey session, a community in Preview or Setup, an old sign-out record, a home they once held) the read goes over Firestore's 1,000-expression limit and is refused, although the rule admits the person.",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 128,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1749",
+   "issue": "HOA-1749",
+   "title": "The Residents page shows zero open violations when the violations can't be read, and misses most open statuses",
+   "what": "What is wrong: the Residents page (Member Management) asks for the community's violations whenever a community is open and keeps an empty list when the read is refused. The page then says 'With open violations: 0', shows a dash on every row and 'No active violations' in the drawer: a wrong zero where it should say the figure is not available.",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 129,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1750",
+   "issue": "HOA-1750",
+   "title": "A read-only stand-in opens a violation's evidence files although the database refuses it the violation",
+   "what": "What is wrong: the file rule for a violation's evidence (a notice's files, and the photos a homeowner attaches to a violation report) admits a person by their community role alone. A read-only stand-in (support's, or the Owner's with role simulation off) standing in for a board member opens those files, while the database refuses that stand-in the violation record and the server's violation workspace refuses every stand-in.",
+   "area": "",
+   "affects": "Behind the scenes (security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 130,
    "source": "linear"
   }
  ]
