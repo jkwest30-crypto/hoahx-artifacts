@@ -1,62 +1,21 @@
 {
  "one_record": true,
- "at": "2026-12-11T06:31:16-07:00",
- "date": "2026-12-11",
- "source": "runs/2026-12-11/linear-wrap",
+ "at": "2026-12-15T12:07:12-07:00",
+ "date": "2026-12-15",
+ "source": "linear/export",
  "label": "Needs a person",
  "assignee": "jacob",
  "counts": {
-  "todo": 148,
-  "bugs": 130,
-  "labelled_not_his": 5
+  "todo": 28,
+  "bugs": 70,
+  "labelled_not_his": 3
  },
  "labelled_not_his": [
-  "HOA-23",
   "HOA-27",
   "HOA-77",
-  "HOA-78",
-  "HOA-85"
+  "HOA-78"
  ],
  "todo": [
-  {
-   "id": "J-354",
-   "issue": "HOA-1667",
-   "key": "J-354",
-   "title": "Cut the first download to about 350 KB before FX2's headroom runs out",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "the first download is guarded at 400 KB gzipped (`scripts/check-bundle-budget.cjs`, set 2026-09-11 at 342 KB, never changed; one constant, no test pins it).",
-   "recommendation": "a side task on Sun Oct 25 or Mon Oct 26 (`/side-task`, `side/<date>/entry-headroom`), after CB29-rest is merged and while the shell is quiet: a CSS transition in place of framer-motion on the shell path, the permission catalog behind a dynamic import on the admin screens only; done means entry at or below 350 KB gz with the budget unchanged, lint, typecheck and unit green, and one hands-on card that the page transition and splash look the same on a phone. Not this week: it is the same files Tenyson's Get-started sign-up flow, thin slice (CB29) slice 7 and FX2 touch, and it earns nothing against the 38 short. If the pace stays short, this is the item to slip, never the warning band. About 2 est-h.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 1
-  },
-  {
-   "id": "J-362",
-   "issue": "HOA-607",
-   "key": "J-362",
-   "title": "Scaling review of the whole repo: ran Nov 10 on your word, the report is in (HOLD stays: no second run without your word)",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "the repo is about 345k lines of source (120k `functions/`, 180k `src/`, `functions/index.js` 34.5k alone), roughly 3–4M tokens, more than one context holds, so a one-line \"find the scaling risks\" gives structural risks right and query-level ones unreliably.",
-   "recommendation": "keep this as a personal to-do and start it yourself in the first week after launch, when no run is live; it is a multi-agent workflow costing a meaningful token spend (guideline under 10 agents), and it reports findings only, never fixes. Why: the launch is about 46 est-h short today and this earns nothing against it.",
-   "details": [
-    "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
-    "Tracks: J-362 · an item on Jacob's list, open: Scaling review of the whole repo: ran Nov 10 on your word, the report is in (HOLD stays: no second run without your word)"
-   ],
-   "project": "Launch agreement",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 2
-  },
   {
    "id": "J-366",
    "issue": "HOA-620",
@@ -66,7 +25,7 @@
    "status": "open",
    "state": "Todo",
    "why": "the Play-installed prod build ([com.hoahx.app](<http://com.hoahx.app>), versionCode 3) on the `hoahx_play35` emulator gets `403 App attestation failed`.",
-   "recommendation": "by Sat Oct 24, install HOA HX from the Play internal track on a real Android phone (yours or a borrowed one signed in to a tester Google account on the internal track), sign in as the store-review homeowner, and tell me when it is done; an agent then reads the prod logs for `verifications.app: VALID` and records the result on Native attestation for App Check (AT1) and reports/ST-2.md (F407). About 15 minutes. Why: it is the only decisive test left, and no emulator can pass it.",
+   "recommendation": "by Sat Oct 24, install HOA HX from the Play internal track on a real Android phone (yours or a borrowed one signed in to a tester Google account on the internal track), sign in as the store-review homeowner, and tell me when it is done; an agent then reads the prod logs for `verifications.app: VALID` and records the result on Native attestation for App Check (AT1) and Fixed 2026-10-29 (F407). About 15 minutes. Why: it is the only decisive test left, and no emulator can pass it.",
    "details": [
     "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
     "Tracks: J-366 · an item on Jacob's list, open: Find an Android phone and test App Check on the Play build"
@@ -75,27 +34,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 3
-  },
-  {
-   "id": "J-368",
-   "issue": "HOA-615",
-   "key": "J-368",
-   "title": "Show Dan his seven Oct 16 fixes before launch (asked at the run-day gate, Jacob 2026-10-31)",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "Dan's feedback, Slack #C0BCU7DQA7Q, **Oct 16 22:18 MDT**, filed by Jacob on Oct 17 as On the homeowner home screen, \"What matters right now\"… (F367)–On the budget donut, the hover box covers the… (F374).",
-   "recommendation": "Approve: in Saturday's run (2026-10-31) an agent records one short screen video of the seven fixes on staging (the videos lane's recorder, filed under the owners' videos on your sign-off) and drafts a plain list for Dan (what he reported, what changed, where to see it, the video link, and the two still open: Quick access F370 / J-367 and the treasurer role history J-365). You send Dan the list yourself on Slack. Why: Dan reported them on Slack and should hear back from you, and a video is how the owners have seen every change so far.",
-   "details": [
-    "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
-    "Tracks: J-368 · an item on Jacob's list, open: Show Dan his seven Oct 16 fixes before launch (asked at the run-day gate, Jacob 2026-10-31)"
-   ],
-   "project": "Launch agreement",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 4
+   "order": 1
   },
   {
    "id": "J-375",
@@ -116,7 +55,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 5
+   "order": 2
   },
   {
    "id": "J-379",
@@ -132,11 +71,11 @@
     "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
     "Tracks: J-379 · an item on Jacob's list, open: Explore connecting a bank through Plaid"
    ],
-   "project": "Launch agreement",
+   "project": "MVP2",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 6
+   "order": 3
   },
   {
    "id": "J-388",
@@ -157,7 +96,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 7
+   "order": 4
   },
   {
    "id": "J-393",
@@ -177,117 +116,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 8
-  },
-  {
-   "id": "J-397",
-   "issue": "HOA-1664",
-   "key": "J-397",
-   "title": "Approve republishing the proposal page after a cold read",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "it is the contract page the owners read and should match what was accepted, but a contract page is not rewritten unreviewed. Fix: cold read of proposal.md vs changes.md, WK republishes · Owner: WK lane after Jacob approves · Cost: about 1 h",
-   "recommendation": "approve: a cold reader checks `proposal.md` against `changes.md`, then the WK lane republishes the proposal page from its live version. **Why:** it is the contract page the owners read and should match what was accepted, but a contract page is not rewritten unreviewed. Fix: cold read of proposal.md vs changes.md, WK republishes · Owner: WK lane after Jacob approves · Cost: about 1 h",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 9
-  },
-  {
-   "id": "J-398",
-   "issue": "HOA-1665",
-   "key": "J-398",
-   "title": "Name the figures the owners see on the costs page",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "the new sections are internal working notes; only the figures the owners pay belong on their page. Fix: Jacob names the figures, WK republishes · Owner: Jacob, then WK · Cost: about 0.5 h",
-   "recommendation": "show the owners only the monthly running-cost totals (warm instances about $32 a month in production); keep CAP1 and the staging figures internal; WK republishes on your word. **Why:** the new sections are internal working notes; only the figures the owners pay belong on their page. Fix: Jacob names the figures, WK republishes · Owner: Jacob, then WK · Cost: about 0.5 h",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 10
-  },
-  {
-   "id": "J-408",
-   "issue": "HOA-1630",
-   "key": "J-408",
-   "title": "Let an agent refresh the Linear work map after each run until launch",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "Phase 3, which puts the map pass into the run, is built from Nov 3, because the run's skills are frozen until launch (D8, J-405).",
-   "recommendation": "approve. After each of the Oct 28, 29, 30 and Nov 2 runs (once its W lane has finished its Linear sync), a chat agent re-exports Linear, runs `python3 docs/launch/work-map/linear-map.py plan --date <today>`, and applies only the planned creates and updates with `save_issue`. It changes no status, title or text and touches no run-day skill. It records the result here. Why: it keeps your five views right for four runs at about 10 writes a run, with no risk to the go / no-go run. Plan: `docs/launch/work-tracking-plan-phase3-run.md` (step 1). Review: an independent Fable second opinion converged on this (`docs/launch/reviews/phase3-timing-fable-2026-10-28-reply.md`). It rejected putting the pass in `/wrap`, because the W lane's Linear contract allows no label changes (`linear.md:25`).",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 11
-  },
-  {
-   "id": "J-411",
-   "issue": "HOA-1666",
-   "key": "J-411",
-   "title": "Say whether to run the Bulk-action audit: which one-at-a-time actions need… bulk-action audit",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "Bulk-action audit: which one-at-a-time actions need a bulk version (I-001)'s analysis is done and parked for your word: an audit of which one-at-a-time actions need a bulk version (CB17 / D-168), about 2.5 est-h, earns 0 unless the owners count the results under Board administration: board and committee rosters, minutes, decision records,… (CB17); analysis `issues/I-001.md`.",
-   "recommendation": "run it after launch (from Nov 3). Why: under the scope freeze every bulk action it finds is a candidate, not launch work, so running it now spends 2.5 h with no launch effect.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 12
-  },
-  {
-   "id": "J-418",
-   "issue": "HOA-1631",
-   "key": "J-418",
-   "title": "Give the word for the next phone builds",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "it is the smallest reviewed change, already proved on both platforms against staging, and waiting for the full release (HOA-85) would send build 8 to App Review without texts.",
-   "recommendation": "approve a hotfix PR into `main` carrying `e04b909a` alone (precedent J-329, PR #100), merged before iOS build 8 is archived (J-393) and before the next Android production build, so both store builds carry texts; nothing else from `dev` rides along. **Why:** it is the smallest reviewed change, already proved on both platforms against staging, and waiting for the full release (HOA-85) would send build 8 to App Review without texts.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "iOS and Android App Development",
-   "source": "linear",
-   "group": "anytime",
-   "order": 13
-  },
-  {
-   "id": "J-421",
-   "issue": "HOA-599",
-   "key": "J-421",
-   "title": "Put the live update key in the next production store build",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "it is a small config change, and a build without it needs one more store review before live updates can start.",
-   "recommendation": "approve carrying `ee13340c` into the hotfix before the next production iOS and Android builds. **Why:** it is a small config change, and a build without it needs one more store review before live updates can start.",
-   "details": [
-    "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
-    "Tracks: J-421 · an item on Jacob's list, open: Put the live update key in the next production store build (F464)"
-   ],
-   "project": "iOS and Android App Development",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 14
+   "order": 5
   },
   {
    "id": "J-422",
@@ -307,7 +136,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 15
+   "order": 6
   },
   {
    "id": "J-423",
@@ -323,11 +152,11 @@
     "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
     "Tracks: J-423 · an item on Jacob's list, open: Hand the on-call over to Dan thirty days after launch (J-392)"
    ],
-   "project": "Launch agreement",
+   "project": "Launch Readiness",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 16
+   "order": 7
   },
   {
    "id": "J-441",
@@ -343,11 +172,11 @@
     "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
     "Tracks: J-441 · an item on Jacob's list, open: Turn on production's dues posting switch at the release sitting"
    ],
-   "project": "Launch agreement",
+   "project": "Launch Readiness",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 17
+   "order": 8
   },
   {
    "id": "J-448",
@@ -365,121 +194,7 @@
    "project": "Authentication, Security and Reliability Updates",
    "source": "linear",
    "group": "anytime",
-   "order": 18
-  },
-  {
-   "id": "J-458",
-   "issue": "HOA-1628",
-   "key": "J-458",
-   "title": "Say how the proposal page shows the Core list stage dates",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "a contract page that shows past dates as targets reads as missed work, and the move was accepted.",
-   "recommendation": "say they land by the launch (Jan 15, 2027 since 2026-12-04), with one line that the earlier stage dates were replaced when the launch moved. **Why:** a contract page that shows past dates as targets reads as missed work, and the move was accepted.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 19
-  },
-  {
-   "id": "J-459",
-   "issue": "HOA-1627",
-   "key": "J-459",
-   "title": "Say whether the contract page keeps the old name \"HOAhx\"",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "the page is the agreement as signed; renaming it in place would change the document the owners accepted.",
-   "recommendation": "keep \"HOAhx\" on the contract page, with one line saying the brand is now written \"HOA HX\". **Why:** the page is the agreement as signed; renaming it in place would change the document the owners accepted.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 20
-  },
-  {
-   "id": "J-460",
-   "issue": "HOA-1626",
-   "key": "J-460",
-   "title": "Confirm the costs page headline: about $130 a month with the warm servers",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "it is the figure the owners will pay, and the warm servers are the one line that changed since the page was made.",
-   "recommendation": "yes, headline \"about $130 a month\", with the warm servers named in its breakdown. **Why:** it is the figure the owners will pay, and the warm servers are the one line that changed since the page was made.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 21
-  },
-  {
-   "id": "J-468",
-   "issue": "HOA-616",
-   "key": "J-468",
-   "title": "Phone sitting: three staging checks that need your iPhone and your own Google and Apple accounts",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "each needs your own phone or your own Google and Apple login, and nothing else proves them.",
-   "recommendation": "do these three in the same sitting as the phone checks after the next builds (about 25 minutes), with an agent watching to record the evidence on each row. **Why:** each needs your own phone or your own Google and Apple login, and nothing else proves them.",
-   "details": [
-    "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
-    "Tracks: J-468 · an item on Jacob's list, open: Phone sitting: three staging checks that need your iPhone and your own Google and Apple accounts",
-    "Staging step: runs/staging-steps.md:182, runs/staging-steps.md:272 (the ST lane runs it on hoahx-staging; I-050 cut-over, 2026-12-09)"
-   ],
-   "project": "iOS and Android App Development",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 22
-  },
-  {
-   "id": "J-474",
-   "issue": "HOA-611",
-   "key": "J-474",
-   "title": "Approve a one-time reseed of the test site for the sign-off book",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "without the account two live role rows have nobody to sign in as, and the plan made the timing your call because a reseed resets the test site's state under you.",
-   "recommendation": "approve the one-time reseed, run by the staging lane of the run that lands the seed, before Fri Nov 6 or between two of your passes; until then the book's Rental Manager rows sign in with your own address. **Why:** without the account two live role rows have nobody to sign in as, and the plan made the timing your call because a reseed resets the test site's state under you.",
-   "details": [
-    "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
-    "Tracks: J-474 · an item on Jacob's list, open: Approve a one-time reseed of the test site for the sign-off book",
-    "Staging step: runs/staging-steps.md:183 (the ST lane runs it on hoahx-staging; I-050 cut-over, 2026-12-09)"
-   ],
-   "project": "Testing Efforts",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 23
-  },
-  {
-   "id": "J-475",
-   "issue": "HOA-1625",
-   "key": "J-475",
-   "title": "Let hours be logged past the 173 h budget without breaking anything",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "You said at the gate you should be able to log more hours than budgeted, but it needs care so nothing else breaks; today a figure past the 55.1 h left is held back (the 60 h in J-437, hours for Oct 26 to 31).",
-   "recommendation": "Approve a small change: the hours ledger accepts an entry above the budget and marks the overage as its own line (over budget, with the reason); a check confirms the budget total, the pace rows and the invoice stages still read the same. Size it first (about 1 h) before anything is built.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 24
+   "order": 9
   },
   {
    "id": "J-476",
@@ -499,7 +214,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 25
+   "order": 10
   },
   {
    "id": "J-505",
@@ -514,28 +229,10 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Launch Readiness",
    "source": "linear",
    "group": "anytime",
-   "order": 26
-  },
-  {
-   "id": "J-511",
-   "issue": "HOA-1623",
-   "key": "J-511",
-   "title": "Approve the scaling fixes to build before launch (16 needed, 13 small ones recommended)",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "The review ran on Nov 10: nine area reviews and two verifications, read-only on the commit `dev` held after PR #119 (b8650db14).",
-   "recommendation": "Approve all three lists, the 13 small ones with the guards in the report's section 4.1: about 20.0 est-h. The ten launch-day fixes in the next three runs, the six money fixes before the go/no-go on Fri Nov 20 on Fable-reviewed money lanes, and the 13 small ones wherever a lane already touches the file. With them, put the proper fix behind the homes-behind guard (3 est-h, the report's section 6.5) in the first 30 days after launch, by Wed Dec 30. Why: each of the 16 either fails with no load at all (one person with a script, one bad write to production) or can misplace money; each fix is the smallest safe one the verification could name; the guards keep the small ones from showing anyone a wrong screen; together they are about one run of lanes.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 27
+   "order": 11
   },
   {
    "id": "J-512",
@@ -555,70 +252,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 28
-  },
-  {
-   "id": "J-513",
-   "issue": "HOA-606",
-   "key": "J-513",
-   "title": "Keep a second copy of the launch files that live only on this Mac",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "it gets a copy off this Mac at once with no drive to buy, no billing to open and nothing new to sign in to, in an account only you can read.",
-   "recommendation": "approve as rewritten: an agent makes one dated zip of the two folders (without worktrees and `node_modules`) now and at each run's prep, keeps the last seven on this Mac in a folder outside the checkout, and uploads each to a private folder of its own in your Google Drive, never shared, keeping the last seven there too. This replaces the external drive and Time Machine. **Why:** it gets a copy off this Mac at once with no drive to buy, no billing to open and nothing new to sign in to, in an account only you can read.",
-   "details": [
-    "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
-    "Tracks: J-513 · an item on Jacob's list, open: Keep a second copy of the launch files that live only on this Mac"
-   ],
-   "project": "Protection, Monitoring, Backups and Rollback",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 29
-  },
-  {
-   "id": "J-514",
-   "issue": "HOA-1622",
-   "key": "J-514",
-   "title": "Defer running the screen walk beside the day pull request's checks while Actions is over its allowance",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "Run 2026-11-10's efficiency review proposed running the screen walk beside the day pull request's checks (E-094).",
-   "recommendation": "Defer a change to the run-day process (E-094) until Actions is back under its allowance; the scoped rerun after a screen fix (E-095) already applies and keeps most of the saving at no Actions cost.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Deployment Work",
-   "source": "linear",
-   "group": "anytime",
-   "order": 30
-  },
-  {
-   "id": "J-517",
-   "issue": "HOA-506",
-   "key": "J-517",
-   "title": "Hold a defect fix to its cause: defect fields, fix protocol, review lines and guards",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "a written rule alone did not hold, a test behind the rule did, and defects are about to arrive in volume.",
-   "recommendation": "approve both parts as written. **Now (about 10.1 est-h):** a cause and a mechanism on every defect (3.0); a fix protocol file named in every fix lane's brief, with a short committed invariants file (2.5); every defect-fix lane reviewed against four blocking yes-or-no lines (1.0); the third defect of one mechanism in one area within 14 days becomes a structure task (0.5); one declaration per server function, as a list that only shrinks (3.0). **Before the go/no-go on Fri Nov 20 (about 7.8 est-h):** a guard that keeps a home's balance and held credit behind one reader (2.0); a raw-read table that generates the security-rules test (3.0); history rows proved from the declaration (2.0); a list of the 14 private phone overlays that only shrinks, no screen changed (0.8). To trim, press Change and name the parts to keep; the smallest useful set is the defect fields, the fix protocol and the review lines (6.5 est-h). **Why:** a written rule alone did not hold, a test behind the rule did, and defects are about to arrive in volume.",
-   "details": [
-    "Approved by Jacob in chat on 2026-11-11. Process work: it changes how defects are recorded, fixed and reviewed, and adds guards. It changes no screen.",
-    "## Goal",
-    "A defect fix removes its cause, and a test refuses the breach, so the same mechanism does not come back.",
-    "## Why",
-    "* Four mechanisms hold half of a 102-defect sample: a rule kept in one place and not its twin (17), a state nobody listed (14), real-phone presentation (12), a duty every server function owes, left out of one (8).",
-    "* 44 of 102 sampled defects state no cause.",
-    "* Eight \"no history row\" defects are dated after that rule was written down on Oct 1. Rules with a test behind them were caught in the same run.",
-    "## Now (about 10.1 est-h)"
-   ],
-   "project": "Launch agreement",
-   "source": "linear",
-   "group": "anytime",
-   "order": 31
+   "order": 12
   },
   {
    "id": "J-525",
@@ -634,299 +268,11 @@
     "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
     "Tracks: J-525 · an item on Jacob's list, open: After each design landing, tell Tenyson to start fresh from dev"
    ],
-   "project": "Launch agreement",
+   "project": "Design",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 32
-  },
-  {
-   "id": "J-528",
-   "issue": "HOA-1619",
-   "key": "J-528",
-   "title": "Draw flow charts of every process we run",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "the process has grown across dozens of files, and a picture is the fastest way for you (and a new contributor) to see where time goes and where a step stalls.",
-   "recommendation": "Approve one private [claude.ai](<http://claude.ai>) page, \"HOA HX Process Maps\", with one flow chart per process: the run day as a whole first, then CI, landing, tests, development and code review, design branches, staging, production, plus side tasks, issues and the intake gate. Each chart is drawn from the files above (never from memory), names the file behind each box and who acts (agent, CI, you), and marks every step that waits on you. Built by one agent between runs, documents only, no app code; added to the Pages tab, and redrawn by the wrap when a skill or `ci.yml` changes. **Why:** the process has grown across dozens of files, and a picture is the fastest way for you (and a new contributor) to see where time goes and where a step stalls.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 33
-  },
-  {
-   "id": "J-529",
-   "issue": "HOA-1620",
-   "key": "J-529",
-   "title": "Write the worktree setup line for every build lane",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "In run 2026-11-12 no lane installed packages itself and none stopped to ask permission, but the ledger carries a setup line for only some of the lanes (the design lane, the intake gate, the owner-answers lane and the lander show \"unsure\").",
-   "recommendation": "Approve: the orchestrator writes `- SETUP <lane> root=… functions=…` from `worktree-setup.sh`'s output at every spawn, and the spawn step refuses to go on without it (about 0.1 est-h). Why: a missing line hid whether four lanes were set up.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 34
-  },
-  {
-   "id": "J-530",
-   "issue": "HOA-1621",
-   "key": "J-530",
-   "title": "Stop the build lanes from reading screenshots",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "One image was read in run 2026-11-12; every image stays in context and is re-read on every later call.",
-   "recommendation": "Approve: add the hook for build and process lanes (about 0.1 est-h). Why: it costs nothing in quality and stops a habit that grows with context.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 35
-  },
-  {
-   "id": "J-534",
-   "issue": "HOA-1609",
-   "key": "J-534",
-   "title": "Run the integration tests once at the final check, not at every landing",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "about 15 minutes off every close, and the final check still proves every server rule before anything merges.",
-   "recommendation": "Approve: the lander runs the integration tests only when a batch touched a server file (`functions/`, `firestore.rules`, `storage.rules`, `tests/integration/`), and the final check always runs the full integration suite once before the PR. **Why:** about 15 minutes off every close, and the final check still proves every server rule before anything merges.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Deployment Work",
-   "source": "linear",
-   "group": "anytime",
-   "order": 36
-  },
-  {
-   "id": "J-547",
-   "issue": "HOA-1615",
-   "key": "J-547",
-   "title": "Refuse resending an old invitation until the office picks a home",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "a resend with no home recreates the defect the fix closes.",
-   "recommendation": "Approve: refuse the resend until the office picks a home (\"pick a home\"), as change 4 of the AutoPay review says. **Why:** a resend with no home recreates the defect the fix closes.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Community and Homeowner Onboarding",
-   "source": "linear",
-   "group": "anytime",
-   "order": 37
-  },
-  {
-   "id": "J-548",
-   "issue": "HOA-1616",
-   "key": "J-548",
-   "title": "Bugs filed before the review gate owe no review",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "reviewing every open bug before tonight's run would hold its whole bug pool, and the code already behaves this way.",
-   "recommendation": "Approve: no review owed for a bug filed before the gate; a full review still runs when one is picked for `/issue`. **Why:** reviewing every open bug before tonight's run would hold its whole bug pool, and the code already behaves this way.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 38
-  },
-  {
-   "id": "J-549",
-   "issue": "HOA-1617",
-   "key": "J-549",
-   "title": "Run the bug-review trial for 20 bugs, then decide on its numbers",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "20 is the floor below which the signal says nothing.",
-   "recommendation": "Approve: run the trial for 20 bugs and read `analyze` at the first Friday after the 20th review; then keep, change or drop the review on its numbers. **Why:** 20 is the floor below which the signal says nothing.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 39
-  },
-  {
-   "id": "J-550",
-   "issue": "HOA-1618",
-   "key": "J-550",
-   "title": "The bug-review rules for the run day, as approved",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "they make the unattended run safe under the new rule.",
-   "recommendation": "Approve all eleven as written. **Why:** they make the unattended run safe under the new rule.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 40
-  },
-  {
-   "id": "J-551",
-   "issue": "HOA-1610",
-   "key": "J-551",
-   "title": "Make the three text changes to the wrap-refresh guard before tonight",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "they remove two of the four stop points on the loop's first live night.",
-   "recommendation": "Approve: make all three before tonight's run. **Why:** they remove two of the four stop points on the loop's first live night.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 41
-  },
-  {
-   "id": "J-552",
-   "issue": "HOA-1611",
-   "key": "J-552",
-   "title": "Let your own word clear the wrap-refresh loop when the page is down",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "an outage must not leave the run red with no move left.",
-   "recommendation": "Approve: build the escape between runs, with the rest of the guard's code fixes (1.8 est-h in all). **Why:** an outage must not leave the run red with no move left.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 42
-  },
-  {
-   "id": "J-553",
-   "issue": "HOA-1612",
-   "key": "J-553",
-   "title": "Count a refresh as done when the page refuses its writes",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "blocking on it would stop the run for something no lane can fix.",
-   "recommendation": "Approve: keep it passing, and have the wrap write one seed row \"page writes owed\" naming the writes, so the next intake applies them. **Why:** blocking on it would stop the run for something no lane can fix.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 43
-  },
-  {
-   "id": "J-555",
-   "issue": "HOA-1613",
-   "key": "J-555",
-   "title": "Remove the three design-mock copies from the main checkout",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "`dev` already holds them word for word.",
-   "recommendation": "Approve: remove them. **Why:** `dev` already holds them word for word.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 44
-  },
-  {
-   "id": "J-556",
-   "issue": "HOA-1614",
-   "key": "J-556",
-   "title": "Land the passkey fix tonight, with its review's two changes as a follow-up",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "what is missing is a message and a line, not a regression. The same defect inside the iPhone and Android apps (F646) stays held: it reaches phones only in a new phone build, which is your word.",
-   "recommendation": "Approve: land it as parked, with the two changes as a follow-up row in the same run. **Why:** what is missing is a message and a line, not a regression. The same defect inside the iPhone and Android apps (F646) stays held: it reaches phones only in a new phone build, which is your word.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Authentication, Security and Reliability Updates",
-   "source": "linear",
-   "group": "anytime",
-   "order": 45
-  },
-  {
-   "id": "J-559",
-   "issue": "HOA-1603",
-   "key": "J-559",
-   "title": "Put 14 bug reviews back and stop the sweep archiving them",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "these are a skill's working files, not stray drafts: archived, the 14 cost 146 minutes of review again, and tonight's two fixes would start without the reviews their fixers work from.",
-   "recommendation": "Approve one small step before tonight's intake: add one row to the sign-off registry (`docs/launch/signoffs.md`) naming `bug-review/verdicts/*.md`, so the sweep leaves that folder alone, and move the 14 sign-off reviews and the review of the fixed passkey defect (F645) back from the archive; the older review of the passkey defect inside the apps (F646) stays archived, because a newer one replaced it. If tonight's gate still shows a sweep row for the two reviews, its answer is register, never archive. **Why:** these are a skill's working files, not stray drafts: archived, the 14 cost 146 minutes of review again, and tonight's two fixes would start without the reviews their fixers work from.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 46
-  },
-  {
-   "id": "J-562",
-   "issue": "HOA-1608",
-   "key": "J-562",
-   "title": "Build the other 25 process maps",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "the change check you asked for needs every workflow on the page, the run day most of all, and the costly part (the contract, the builder, the checks) is already written.",
-   "recommendation": "Approve all 25 in one build between runs, in the order run day, quality gates, work outside a run, launch plan, by the same method and checks as the first 14, with the page republished at the same link after each group. Expect about $375 of research agents by the same measure plus the session's own checking, and about three hours; that is an estimate from one group, not a measurement. **Why:** the change check you asked for needs every workflow on the page, the run day most of all, and the costly part (the contract, the builder, the checks) is already written.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 47
-  },
-  {
-   "id": "J-570",
-   "issue": "HOA-1604",
-   "key": "J-570",
-   "title": "Decide the clean code architecture proposal",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "your own record shows a written rule was broken eight times after it was written while rules with a check were caught the same run, and the one step proposed before the launch can only stop a lane that has just added a server crash.",
-   "recommendation": "Approve option B, in these six parts, as written. (1) The fourteen principles become the coding standard, committed as `docs/CODING_PRINCIPLES.md` with a nested `src/CLAUDE.md` and one pointer line in the root file. (2) Before the launch, one side branch landed first in a run (about 1.0 est-h): those files plus four server lint checks that find nothing today (undefined names, a name declared twice, a duplicate key, unreachable code). (3) In the week of Nov 30 (about 4.5 est-h): the remaining checks switched on with today's violations frozen. (4) In December (about 14.0 est-h), after a second opinion on the plan: `functions/index.js` thinned by scripted moves, test loader first, every exported name unchanged. (5) The front-end folder moves go inside phase 5 of the repository cleanup plan (J-506), with two added conditions. (6) Three ideas stay out until their probes say otherwise (named query definitions per feature, type checks on the server, a schema library). If you want nothing touched before the launch, use Change and write \"defer part 2 to Nov 30\": nothing else depends on it. **Why:** your own record shows a written rule was broken eight times after it was written while rules …",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 48
+   "order": 13
   },
   {
    "id": "J-575",
@@ -946,25 +292,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 49
-  },
-  {
-   "id": "J-576",
-   "issue": "HOA-1605",
-   "key": "J-576",
-   "title": "Approve the revised PlatPay estimate and the community connect step",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "without the connect step the first community cannot be switched on, and the live verification day waits on it.",
-   "recommendation": "Approve the three new pieces (2.5–3.0 est-h) inside the payment item's fixed fee, built in the next run's money lane after your partner-portal steps on the PlatPay follow-up (J-388); keep the per-community key screen (about 6) for before the fifth community, and the four PlatPay-API features (about 12–21, sketches) after launch until PlatPay publishes its API. **Why:** without the connect step the first community cannot be switched on, and the live verification day waits on it.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "PlatPay NMI Integration",
-   "source": "linear",
-   "group": "anytime",
-   "order": 50
+   "order": 14
   },
   {
    "id": "J-580",
@@ -989,101 +317,7 @@
    "project": "MVP2",
    "source": "linear",
    "group": "anytime",
-   "order": 51
-  },
-  {
-   "id": "J-581",
-   "issue": "HOA-1607",
-   "key": "J-581",
-   "title": "Set the go / no-go day for the Nov 30 launch",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "a go / no-go on Nov 20 would be decided before the tester's week of hands-on checks and NMI's boarding answers are in, and the Friday before the launch is the day after Thanksgiving.",
-   "recommendation": "Approve as written: the go / no-go moves to Wed Nov 25 (day 58), the last working day before Thanksgiving, and stage three's target date follows it; Thanksgiving and the day after stay counted, so Nov 30 stays day 61; the change orders and the PlatPay file stay as they are. **Why:** a go / no-go on Nov 20 would be decided before the tester's week of hands-on checks and NMI's boarding answers are in, and the Friday before the launch is the day after Thanksgiving.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 52
-  },
-  {
-   "id": "J-582",
-   "issue": "HOA-1606",
-   "key": "J-582",
-   "title": "Give Treasurer, Secretary and HOA Administrator from Assign access, rename the Residents heading, and file the",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "the server already gives these roles on this path under the President's own authority, nobody gains access they could not already get, and the \"HOA Administrator\" choice on the staff page silently makes the person President.",
-   "recommendation": "(1) Yes, add the three roles to Assign access, reversing the working default on Assign access roles (J-021), with the caller filter (each person sees only the roles they may give), the dead permission term dropped, and \"Invite resident\" renamed \"Invite someone\"; about 2.0 est-h. (2) Yes, fold the heading into the same fix: the heading becomes \"Member Management\" and its subtitle names board and staff roles too. (3) Yes, file the staff access page bug through the bug path. **Why:** the server already gives these roles on this path under the President's own authority, nobody gains access they could not already get, and the \"HOA Administrator\" choice on the staff page silently makes the person President.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Roles and Permissions",
-   "source": "linear",
-   "group": "anytime",
-   "order": 53
-  },
-  {
-   "id": "J-585",
-   "issue": "HOA-1602",
-   "key": "J-585",
-   "title": "Record your three PlatPay answers as overrides of the owners' decisions",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "PlatPay has no other application path, and NMI's logins and deposit pages do not cover PlatPay communities, so the owners' October answers cannot be built as written; waiting for the owners holds the first community's switch-on.",
-   "recommendation": "Approve: record the three decisions (D-398, D-399, D-400) as answered by your override, each with its recommendation word for word, so their cards (A128, A129) move to the owners' Answered Questions tab at the next sync with the reason that PlatPay offers no other path. Leave the deposit question (D-401) with the owners. **Why:** PlatPay has no other application path, and NMI's logins and deposit pages do not cover PlatPay communities, so the owners' October answers cannot be built as written; waiting for the owners holds the first community's switch-on.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "PlatPay NMI Integration",
-   "source": "linear",
-   "group": "anytime",
-   "order": 54
-  },
-  {
-   "id": "J-586",
-   "issue": "HOA-600",
-   "key": "J-586",
-   "title": "Name who at HOA HX answers disputes and account holds in launch week",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "there is one community at launch and you already have PlatPay's partner portal access (since Nov 16); naming nobody leaves a 20-day American Express window unwatched.",
-   "recommendation": "Approve: you carry disputes and holds yourself in launch week, with the support inbox as the treasurer's channel until the dispute response task (CB69) lands, and name a back-up once one exists; the agent records the names in the procedure. **Why:** there is one community at launch and you already have PlatPay's partner portal access (since Nov 16); naming nobody leaves a 20-day American Express window unwatched.",
-   "details": [
-    "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
-    "Tracks: J-586 · an item on Jacob's list, open: Name who at HOA HX answers disputes and account holds in launch week"
-   ],
-   "project": "Launch agreement",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 55
-  },
-  {
-   "id": "J-591",
-   "issue": "HOA-598",
-   "key": "J-591",
-   "title": "Look at the HOA Directory tab on a phone",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "A look on a real phone is the only check no test makes; the restyle changes layout only.",
-   "recommendation": "Open Community > Directory as a homeowner on one iPhone and one Android and mark pass or note what looks wrong; add it to the Neighbors design phone check if one exists. **Why:** A look on a real phone is the only check no test makes; the restyle changes layout only.",
-   "details": [
-    "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
-    "Tracks: J-591 · an item on Jacob's list, open: Look at the HOA Directory tab on a phone"
-   ],
-   "project": "iOS and Android App Development",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 56
+   "order": 15
   },
   {
    "id": "J-599",
@@ -1103,209 +337,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 57
-  },
-  {
-   "id": "J-601",
-   "issue": "HOA-1601",
-   "key": "J-601",
-   "title": "Correct the designer's surname in the launch documents",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "His own git name and the coding standard say \"Tenyson Partridge\".",
-   "recommendation": "Correct the spelling to \"Partridge\" in the launch files, and let the next approved publish of the Launch Plan and the proposal carry it; no publish for this alone. Why: it is a one-letter fix that changes no fact, so it is not worth a publish of its own.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 58
-  },
-  {
-   "id": "J-602",
-   "issue": "HOA-1594",
-   "key": "J-602",
-   "title": "Drop the screen walk at each landing, keep the one in the final check",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "about 69 minutes off every run's landings, and the final walk is the one that has been catching the findings.",
-   "recommendation": "Approve: the lander stops running the screen walk at each landing batch; the final check keeps its screen walk, blocking as it is today. **Why:** about 69 minutes off every run's landings, and the final walk is the one that has been catching the findings.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Deployment Work",
-   "source": "linear",
-   "group": "anytime",
-   "order": 59
-  },
-  {
-   "id": "J-603",
-   "issue": "HOA-593",
-   "key": "J-603",
-   "title": "Sign in to the PlatPay partner portal and allow one test fee schedule",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "it keeps one more question from being asked and touches only a test account that can never take real money. Not yet known: whether the portal lets a fee schedule be deleted afterwards; if not, it stays as an unused, clearly named row.",
-   "recommendation": "Sign in, then send `signed in, A` in the agent tab \"Self-answer PlatPay/NMI open questions\". A = allow one fee schedule named \"HOAHX-PROBE\" used only by the Test merchant, NMI's terms accepted for that Test merchant only, one test sale. B = no, and the webhook question goes to PlatPay as the extra line written in the file. **Why:** it keeps one more question from being asked and touches only a test account that can never take real money. Not yet known: whether the portal lets a fee schedule be deleted afterwards; if not, it stays as an unused, clearly named row.",
-   "details": [
-    "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
-    "Tracks: J-603 · an item on Jacob's list, open: Sign in to the PlatPay partner portal and allow one test fee schedule"
-   ],
-   "project": "PlatPay NMI Integration",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 60
-  },
-  {
-   "id": "J-605",
-   "issue": "HOA-1600",
-   "key": "J-605",
-   "title": "Set the go / no-go day for the Jan 1, 2027 launch, and confirm the holidays and the fee",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "a go / no-go on Nov 25 would be decided before the PlatPay features and the extra testing the move was made for, and Dec 29 keeps the same short gap before the launch as the earlier moves.",
-   "recommendation": "Approve as written: the go / no-go moves to Tue Dec 29 (day 82), three working days before the launch, and stage three's target date follows it; the four holiday days stay counted, so Jan 1 stays day 85; the fee and the 173 hours do not change. **Why:** a go / no-go on Nov 25 would be decided before the PlatPay features and the extra testing the move was made for, and Dec 29 keeps the same short gap before the launch as the earlier moves.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 61
-  },
-  {
-   "id": "J-606",
-   "issue": "HOA-594",
-   "key": "J-606",
-   "title": "Test Google Pay on a real Android phone",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "Nothing has yet shown NMI's real Google Pay button working; no community should have it switched on until a real phone has paid with it.",
-   "recommendation": "Do this once the Apple Pay and Google Pay build (I-013) is on staging and an agent has confirmed the switch and test mode, in the same sitting as your other phone checks (J-468) if that is open then. About 10 minutes. Why: only your own phone and Google Wallet card prove the real button and sheet.",
-   "details": [
-    "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
-    "Tracks: J-606 · an item on Jacob's list, open: Test Google Pay on a real Android phone"
-   ],
-   "project": "Launch agreement",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 62
-  },
-  {
-   "id": "J-607",
-   "issue": "HOA-1595",
-   "key": "J-607",
-   "title": "Fix the two booking refund alerts",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "Two filed defects.",
-   "recommendation": "Build both in the first run after the booking fees and deposits build (I-014) lands (about 0.3 est-h) and raise the closed-alert defect (F687) from Low to Normal. Why: together they stop a double refund and a missed one.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 63
-  },
-  {
-   "id": "J-608",
-   "issue": "HOA-1596",
-   "key": "J-608",
-   "title": "Close and reopen the failed-return alert",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "Found 2026-11-21 while checking the closed owed alert defect (F687), reproduced on the parked code with stand-ins.",
-   "recommendation": "Close it when the refund succeeds and reopen it, with a notice, on a new failure; build it with the closed owed alert fix (F687), about 0.2 est-h. Why: staff see an alert exactly while money is owed.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 64
-  },
-  {
-   "id": "J-609",
-   "issue": "HOA-1597",
-   "key": "J-609",
-   "title": "Tell staff how to refund an owed booking",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "On a booking with a refund owed, staff read \"Return it to the card or account it was paid with.\" The alerts now point to Refunds with two people; this screen does not.",
-   "recommendation": "Change the staff line to \"$X is owed back to the resident. Refund it from Refunds: one person requests it and a second approves it.\" The homeowner's line stays. About 0.1 est-h. Why: one path, so nobody refunds twice.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 65
-  },
-  {
-   "id": "J-610",
-   "issue": "HOA-1598",
-   "key": "J-610",
-   "title": "Show the newest booking payments to refund",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "The refund form reads 100 kept booking payments in no date order.",
-   "recommendation": "Read the kept payments newest first, with the database index it needs. About 0.3 est-h. Why: a recent booking is the one staff are asked to refund.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 66
-  },
-  {
-   "id": "J-611",
-   "issue": "HOA-1599",
-   "key": "J-611",
-   "title": "Keep dues refunds when bookings fail to load",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "The refunds list reads bookings and dues refunds together, so a missing index or an error in the booking read fails both (review finding 4 of the booking fees build).",
-   "recommendation": "Still show dues refunds, with the note \"Booking payments didn't load. Refresh to try again.\" About 0.2 est-h. Why: a booking fault should not stop dues refunds, and a gap must never look like nothing owed.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 67
-  },
-  {
-   "id": "J-612",
-   "issue": "HOA-1593",
-   "key": "J-612",
-   "title": "Fix when the run planner calls a run started",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "The run planner is the /prioritize-run-day script that decides what each night's run lands and builds.",
-   "recommendation": "Have the planner count a run as started only when its log has a start line, about 0.3 est-h between runs. Why: the Nov 21 line fixed that night only.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 68
+   "order": 16
   },
   {
    "id": "J-613",
@@ -1325,99 +357,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 69
-  },
-  {
-   "id": "J-614",
-   "issue": "HOA-596",
-   "key": "J-614",
-   "title": "Start Apple Pay's web address step",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "Apple Pay can't be switched on until our web address is verified for the payment account.",
-   "recommendation": "Keep this filed and start it once the Apple Pay and Google Pay build (I-013) is on dev and someone has access to that setting. Leave Apple Pay off until then. Why: the button draws even on an address Apple hasn't verified.",
-   "details": [
-    "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
-    "Tracks: J-614 · an item on Jacob's list, open: Start Apple Pay's web address step"
-   ],
-   "project": "Launch agreement",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 70
-  },
-  {
-   "id": "J-616",
-   "issue": "HOA-1592",
-   "key": "J-616",
-   "title": "Choose when the Launch Plan page shows January 1",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "Until it is published, the owners read launch Nov 30 and go/no-go Nov 25 on that page.",
-   "recommendation": "Send: `A redraw it Friday`. Why: a page whose text says January and whose chart ends in November would confuse the owners more, and you can tell them the date before then.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 71
-  },
-  {
-   "id": "J-618",
-   "issue": "HOA-1591",
-   "key": "J-618",
-   "title": "Allow a read-only production check for same-day subscription refunds that were never recorded",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "Before tonight's fix, such a refund left the charge counted as collected.",
-   "recommendation": "Send: `A run the read-only check`. Why: it changes nothing and is the only way to know the count is zero.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 72
-  },
-  {
-   "id": "J-619",
-   "issue": "HOA-1590",
-   "key": "J-619",
-   "title": "Add the staff-cancellation refund work (3.1 est-h) to the booking fees task before the live check",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "The owners' answer on a staff cancellation or rejection of a paid booking (D-403) changed the booking fees task (CB65): a staff cancellation now returns everything paid whatever the amenity rule says, staff pick a reason and see the exact amount before confirming, the homeowner's notice names the money, and a failed return gets a \"Try the return again\" button with no second approver.",
-   "recommendation": "Send: `A approve`. Why: it is what the owners asked for, and the pace lead (+104 est-h) covers it with no date move.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 73
-  },
-  {
-   "id": "J-620",
-   "issue": "HOA-1589",
-   "key": "J-620",
-   "title": "Card only for booking payments at launch (bank payment on a booking after launch)",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "The booking fees task (CB65) kept 0.5 est-h for paying a booking by bank.",
-   "recommendation": "Send: `A approve`. Why: the owners' own rule for booking fees (D-160) is that a charge that cannot be refunded cleanly is worse than none, and a booking bank return cannot be tested before launch.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 74
+   "order": 17
   },
   {
    "id": "J-621",
@@ -1433,119 +373,11 @@
     "Created by the Linear backfill batch of the run of 2026-11-27: an open item in jacob.md that had no ticket. The home line in jacob.md holds the full text.",
     "Tracks: J-621 · an item on Jacob's list, open: Pass two dashboard height questions to Tenyson"
    ],
-   "project": "Launch agreement",
+   "project": "Design",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 75
-  },
-  {
-   "id": "J-622",
-   "issue": "HOA-1588",
-   "key": "J-622",
-   "title": "Pick the wording for the Move to Preview window",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "The Move to Preview window on Launch readiness does not say what Preview is.",
-   "recommendation": "Send `B`. Why: it keeps the word Preview that you and the owners already use, says what it is and that the board cannot undo it, and changes the fewest tests and videos; the \"No live payments\" phrase is dropped.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 76
-  },
-  {
-   "id": "J-623",
-   "issue": "HOA-1587",
-   "key": "J-623",
-   "title": "Let three lanes change ten named existing lines of the server's main functions file tonight",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "Money and access lanes may only append to `functions/index.js`, since the landing script's guard (F753, the landing script lets in-place edits of that file through) is not live yet.",
-   "recommendation": "Send `approve`. Why: without it, the staff-cancellation refund, the AutoPay re-ask, the Preview payment check and the home-role fix park again, and the lanes only land what is append-only.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 77
-  },
-  {
-   "id": "J-624",
-   "issue": "HOA-1586",
-   "key": "J-624",
-   "title": "Approve tonight's refill queue (11 rows, 10.1 est-h)",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "The plan holds a ranked refill queue that starts later tonight only if room is left: review notes on the homeowner money writers (F737), the triggers that trust a browser-written actor, a planner fix (F683), older run-day process rows, one Linear backfill batch (J-625), between-run Linear rows, two staging proofs, a second staging pass, hands-on check cards, a cold read of ten staged run-day patches and a loaded reproduction of the test error under load (F713).",
-   "recommendation": "Send `approve`. Why: every row is unblocked or names its blocker, and money rows start only with a review left, so approving costs nothing if there is no room.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 78
-  },
-  {
-   "id": "J-625",
-   "issue": "HOA-1585",
-   "key": "J-625",
-   "title": "Allow one Linear backfill batch for the 278 balance findings",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "The Linear balance check lists 278 findings where tickets and the backlog disagree.",
-   "recommendation": "Send `approve`. Why: it has been carried since Nov 23, the batch goes through the checked ticket path with a ledger row per write, and it clears the noise in every Linear sync.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 79
-  },
-  {
-   "id": "J-626",
-   "issue": "HOA-1584",
-   "key": "J-626",
-   "title": "Move the screen walk off each landing, keep the final walk",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "Over the last 9 runs the screen walk at each landing caught nothing and cost a median 45 minutes a run.",
-   "recommendation": "Send `A approve, landing walk off, final walk stays`. Why: the final walk already covers every changed route and still blocks the day, so no screen defect gets through.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Deployment Work",
-   "source": "linear",
-   "group": "anytime",
-   "order": 80
-  },
-  {
-   "id": "J-627",
-   "issue": "HOA-1583",
-   "key": "J-627",
-   "title": "Run rules and integration tests once at the final, not at every landing",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "The landing step for rules tests costs a median 11 minutes and found nothing new in 3 of 8 runs; the integration step costs 10 minutes and found nothing new in 4 of 8.",
-   "recommendation": "Send `B approve trial 6 runs, revert if a red lands in the final that a landing would have caught`. Why: a lane's own pre-land checks and the final cover the rest, and the trial reverts itself on the first miss.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Deployment Work",
-   "source": "linear",
-   "group": "anytime",
-   "order": 81
+   "order": 18
   },
   {
    "id": "J-629",
@@ -1565,43 +397,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 82
-  },
-  {
-   "id": "J-630",
-   "issue": "HOA-1582",
-   "key": "J-630",
-   "title": "Fix the worktree-setup measure so it stops counting lanes that need no setup",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "The efficiency review says 10 lanes had no setup line, but they are the intake, docs, wrap, lander, staging and other lanes that never use a worktree.",
-   "recommendation": "Send `decline`, and the RD lane corrects the measure instead of Jacob adding an allow rule. Why: the four lanes that do use worktrees (HM, SB, AX, UP, RD) all show `SETUP ok`, so the finding is a false positive.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 83
-  },
-  {
-   "id": "J-632",
-   "issue": "HOA-1581",
-   "key": "J-632",
-   "title": "Tighten the final screen-walk skip to zero new and zero regressed findings",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "Today a night's closing check skips its screen walk when the UX lane already walked the same screens and none got worse (J-485).",
-   "recommendation": "Send `approve, skip the final walk only at 0 new and 0 regressed`. Why: it costs a walk only on a fallback night and closes the one gap that move (J-626) opens.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 84
+   "order": 19
   },
   {
    "id": "J-633",
@@ -1619,249 +415,7 @@
    "project": "PlatPay NMI Integration",
    "source": "linear",
    "group": "anytime",
-   "order": 85
-  },
-  {
-   "id": "J-634",
-   "issue": "HOA-726",
-   "key": "J-634",
-   "title": "Record that production alerts go to Jacob only",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "On 2026-11-28 Jacob had Dan's and Rustin's Google Cloud alert emails turned off: their email channels are disabled on hoahx-prod (already off since the runbook of Oct 9, J-004) and on hoahx-staging (switched off that day).",
-   "recommendation": "Record on the alert-recipients decision (D-112), through `/decide` as Jacob's own instructions, that production alerts go to Jacob only for now, with Dan and Rustin off by his word of 2026-11-28; tell the owners in the next weekly update in one line (\"production alerts now come to Jacob; he will call you if one needs you\"), and look at it again at launch plus 30 days. Why: the register is the record the owners read, and right now it says something that is no longer true.",
-   "details": [
-    "Jacob had the two other owners' Google Cloud alert emails turned off on 2026-11-28; only his email and text channels still deliver. The alert definitions now keep their channels off on a re-apply (on the test branch, Nov 30). Left: amend the alert-recipients decision, one weekly-update line, and a read of the live channels on staging and production.",
-    "Tracks: J-634 · an item on Jacob's list, open: Record that production alerts go to Jacob only"
-   ],
-   "project": "Protection, Monitoring, Backups and Rollback",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 86
-  },
-  {
-   "id": "J-637",
-   "issue": "HOA-1662",
-   "key": "J-637",
-   "title": "Check support@hoahx.com for the staging dispute-response test email of Nov 29",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "The staging check of the treasurer's dispute response (CB69) sent a test email on Nov 29 about 11:49 pm MST, subject 'Dispute response to enter by Friday, December 4: Cedar Hollow', to [support@hoahx.com](<mailto:support@hoahx.com>).",
-   "recommendation": "In the [support@hoahx.com](<mailto:support@hoahx.com>) inbox search `Dispute response to enter`, then send `J-637 arrived` or `J-637 not arrived`. Why: it is the last half of the staging row and only a person with that inbox can see it. If it arrived, the staging row closes; if not, it becomes a defect for the X lane.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 87
-  },
-  {
-   "id": "J-638",
-   "issue": "HOA-1574",
-   "key": "J-638",
-   "title": "Decline the twelve-trigger ticket and drop its refill row, since its bug review said HOLD",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "You approved the twelve-trigger ticket (PT-080), about twelve database triggers that trust an actor field the browser wrote) at the Nov 28 gate, on the premise that they were a defect.",
-   "recommendation": "Send `PT-080 decline, drop W27-8` (the twelve-trigger ticket, PT-080; its refill row, W27-8). Why: the 1.5 est-h would move triggers no browser can reach, and the guard test that pins the list passes 18 of 18. After your Send the carrier records the twelve-trigger ticket declined and removes the twelve-trigger row (W27-8) from the seed.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 88
-  },
-  {
-   "id": "J-639",
-   "issue": "HOA-1663",
-   "key": "J-639",
-   "title": "Start the shared-paths and build-guide work after tonight's run ends",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "The second issue of the run day redesign's build 10 (shared rules): it opens the six approved .claude/ paths in .gitignore and adds the one-page build guide and the pull request template.",
-   "recommendation": "Send `build I-052` in the /issue tab once the run named Tue Dec 1 has written its END line. Why: side builds stop at a run's prep, so it could not start tonight; it is about 1.5 est-h and parks well before Tuesday's prep at 20:30.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 89
-  },
-  {
-   "id": "J-640",
-   "issue": "HOA-1580",
-   "key": "J-640",
-   "title": "Let an agent add the missing test line to your no-self-permission-edit draft (#220)",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "The review of your draft pull request #220 (a person cannot change their own permissions, F779) found the code sound but one test line missing: the permissions save (updateMemberPermissions) is not on the list that pins the staff stand-in refusal on every project (tests/unit/impersonation-refusals.test.js).",
-   "recommendation": "Send `A add the stand-in test line to draft 220`. Why: a test-only commit of about five lines, and the draft cannot pass its review without it. After your Send the next run's lane commits it on your branch, the review lane writes review-pr220-2.md, and the draft is yours to mark ready.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Testing Efforts",
-   "source": "linear",
-   "group": "anytime",
-   "order": 90
-  },
-  {
-   "id": "J-641",
-   "issue": "HOA-1579",
-   "key": "J-641",
-   "title": "Decide whether a person may deactivate a custom role they hold",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "A rule choice on your draft #220 (a person cannot change their own permissions, F779), not blocking.",
-   "recommendation": "Send `A refuse deactivating a custom role you hold`. Why: it closes the last way to change your own access, with the same refusal words the draft already uses, for about 0.2 hours with its test; B needs a proof that is harder to keep true.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Architecture Update",
-   "source": "linear",
-   "group": "anytime",
-   "order": 91
-  },
-  {
-   "id": "J-642",
-   "issue": "HOA-1578",
-   "key": "J-642",
-   "title": "Let an agent add the two missing report tests to your report-balances draft (#218)",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "The review of your draft pull request #218 (the Monthly Summary's Outstanding no longer lets one home's credit cancel another home's debt, F780; the Delinquency screen counts a returned bank payment, F781) found no defect in the code but two tests missing, verdict FIX (2 blocking): (1) the browser's list of reversal types equals the server's, run through both copies of the delinquency figures (the defect was these lists drifting apart); (2) one financial-summary test for a returned payment (it moves the Analytics dashboard's collected, pending and overdue totals, which no test reads).",
-   "recommendation": "Send `A add the two report tests to draft 218`. Why: both are test-only, about 0.3 hours together, and they stop the two lists drifting again. After your Send the next run's lane commits them on your branch, the review lane writes review-pr218-2.md, and the draft is yours to mark ready.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Testing Efforts",
-   "source": "linear",
-   "group": "anytime",
-   "order": 92
-  },
-  {
-   "id": "J-643",
-   "issue": "HOA-1577",
-   "key": "J-643",
-   "title": "Let an agent name the homes in the history line of the unbilled-homes mark (#219)",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "Your draft pull request #219 (homes the daily dues run did not bill go on one item of the Treasurer's Waiting for you list, I-058) passed its review: nothing blocking, and what homes are charged does not change.",
-   "recommendation": "Send `A name the homes in the mark's history line on draft 219`. Why: the complete history is one of the five questions every money screen answers, for about 0.2 hours with its test.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 93
-  },
-  {
-   "id": "J-645",
-   "issue": "HOA-1575",
-   "key": "J-645",
-   "title": "Let an agent export the two returned-payment lists on your report-balances draft (#218)",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "Lane T added the two tests you approved (J-642) on your draft #218.",
-   "recommendation": "Send `approve: export the two reversal sets and pin them equal in a unit test`. Why: a one-line export in functions/finance.js and in src/lib/financialReportData.ts plus one parity test closes the finding the way the project asks for client copies of server rules; about 0.2 est-h, next run.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 94
-  },
-  {
-   "id": "J-648",
-   "issue": "HOA-1661",
-   "key": "J-648",
-   "title": "Clear the 16 tar audit entries: list the phone build tool as build-only now, force tar 8 at the next phone bui",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "The dependency audit keeps 16 high advisories in tar on its allowlist (`scripts/ci/audit-allowlist.json`, added by pull request #251 on Dec 2).",
-   "recommendation": "Part A in the next run (about 0.3 est-h): move `@capacitor/cli` to `devDependencies` and delete the 16 tar entries. Part B with the next phone build (0.5 to 1.0 est-h plus an iOS and an Android sync proof): add the override to tar 8 and remove it once Capacitor allows tar 8. Why: A ends the risk of a new tar advisory blocking a night and needs no phone testing; B is unsupported by Capacitor, so it rides a build whose testing proves it.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Deployment Work",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 95
-  },
-  {
-   "id": "J-649",
-   "issue": "HOA-1659",
-   "key": "J-649",
-   "title": "Upgrade react-router to 7.18.7 before launch, in its own group, on the test branch by the run named Fri Dec 11",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "`react-router-dom` is `^6.26.0` (6.30.6 in the lockfile), the last version 6 line, which gets no more fixes; its high advisory 1251043 (a slow pattern match) is on the audit allowlist and is fixed only from 7.18.3.",
-   "recommendation": "Upgrade to 7.18.7 in a group of its own, not tonight, on `dev` by the run named Fri Dec 11; if it is not in by then, after launch. Why: before launch a routing regression harms no one and the walk proves the code that launches; the cut-off keeps test-site time before the go or no-go.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Deployment Work",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 96
-  },
-  {
-   "id": "J-650",
-   "issue": "HOA-1660",
-   "key": "J-650",
-   "title": "Fix the list lint, which crashes on a gate row with no label",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "`jl.py lint` (the lint of this list, `.claude/skills/refresh-jacob-list/jl.py`) stops with an error in `read_gates` at line 103 before it checks anything, because one gate row has no label.",
-   "recommendation": "Fix it in the run-tooling lane of the next run (about 0.2 est-h): read a missing label as empty and warn. Why: the lint is the check that catches an entry with no recommendation or no quote of your words.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 97
-  },
-  {
-   "id": "J-651",
-   "issue": "HOA-1658",
-   "key": "J-651",
-   "title": "Run the billing-contacts cleanup on the test site, then close the bug",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "The code half of the billing-contacts leftovers defect (F219) is on `dev` (commit 0314b336f: the mover script, a real rules test, the history rows' target).",
-   "recommendation": "Let the staging-steps lane of the next run do it: the dry run, then `--apply` if the dry run lists any community, then a second dry run that lists none; the wrap then closes the row. Why: about ten minutes of agent time, no step of yours, and it is the last thing between this bug and closed.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 98
+   "order": 20
   },
   {
    "id": "J-656",
@@ -1887,244 +441,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 99
-  },
-  {
-   "id": "J-657",
-   "issue": "HOA-1657",
-   "key": "J-657",
-   "title": "Check that Vercel's production settings do not override the Android passkey key fix",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "The fix for the passkey upload key defect (F402; SEED row BT-2, not built yet) takes the Android upload key off production's passkey list and production's app-links file, so only the Play-signed app is trusted on [app.hoahx.com](<http://app.hoahx.com>).",
-   "recommendation": "Do the three steps below once the fix has landed; if the variable is there, delete it and redeploy production. Why: two minutes, and it is the only way to know the fix took effect.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "iOS and Android App Development",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 100
-  },
-  {
-   "id": "J-659",
-   "issue": "HOA-1656",
-   "key": "J-659",
-   "title": "Start the full check of the new setup step 9 after tonight's run ends",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "The laptop's branch that turns setup step 9 into Homes & residents, the spreadsheet import inside the setup wizard (I-061, `l2/onboarding-home-import` @ dddcf581d, draft PR #196), now carries the resident-home lane (`ac`) merged in and passes the adopt check.",
-   "recommendation": "once run 2026-12-04 shows its END line, send `build I-061` (the full check of setup step 9, Homes & residents, I-061) in its tab (or `/issue adopt l2/onboarding-home-import` then `build I-061` in a new tab). That approves the plan and its two defaults: close the \"home beside the email\" half of the proposal that the setup wizard collects each resident's home (PT-111) and keep its Live-community half as its own item; re-film the get-started videos after it lands. Why: the check needs the emulators free, and parking it before run 2026-12-05 lets that run land it right after `ac`.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Community and Homeowner Onboarding",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 101
-  },
-  {
-   "id": "J-660",
-   "issue": "HOA-1573",
-   "key": "J-660",
-   "title": "Approve one sign-in exemption for the stuck Google sign-up fix",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "An existing board account that uses Continue with Google on Get started is emailed a code it never gets to type (F800).",
-   "recommendation": "Approve: \"approve the address-proof exemption for An existing board account that uses Continue with Google… (F800)\". Why: the proof is the same thing the emailed code proves to whoever reads the inbox; without it the person is emailed a code they can never type.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Authentication, Security and Reliability Updates",
-   "source": "linear",
-   "group": "anytime",
-   "order": 102
-  },
-  {
-   "id": "J-661",
-   "issue": "HOA-1572",
-   "key": "J-661",
-   "title": "Approve who keeps access to a sold home at the sale handoff",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "At a confirmed sale today, a person the board added to the home who never owned it keeps seeing the buyer's home and payments (F798).",
-   "recommendation": "Approve the rule as written: \"approve The sale handoff leaves a non-owner's occupant link on… (F798)'s default\". Why: it follows the owners' decision on what ends at a confirmed handoff (D-361: no tenant's access ends there) and stops a former resident seeing the buyer's home and payments.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Roles and Permissions",
-   "source": "linear",
-   "group": "anytime",
-   "order": 103
-  },
-  {
-   "id": "J-662",
-   "issue": "HOA-1571",
-   "key": "J-662",
-   "title": "Approve that a staff-closed payment account stays closed when NMI restarts it",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "The bug review of A staff pause on a community's payment account is… (F794) (`docs/launch/bug-review/verdicts/F794.md`) found that today NMI's own \"processing started\" event reopens an account staff closed, the same hole as the paused case.",
-   "recommendation": "Approve: \"A staff pause on a community's payment account is… (F794) keeps a staff close too\" (NMI's restart returns it to Paused, lifted only by staff Connect). Why: the Merchant Connect runbook already says a closed account is reopened by staff Connect, never by NMI's event alone.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "PlatPay NMI Integration",
-   "source": "linear",
-   "group": "anytime",
-   "order": 104
-  },
-  {
-   "id": "J-665",
-   "issue": "HOA-1567",
-   "key": "J-665",
-   "title": "Approve a six-run trial: the unit tests run beside the other suites at landing",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "The weekly lane's Friday analysis of run 2026-12-04 (reports/WK-1.md) found the unit-test step at each landing costs a median 22 minutes on the critical path and caught one finding in the last 10 runs, nothing new in 8 of them (71 events).",
-   "recommendation": "Approve a six-run trial: the unit step runs beside the other suites instead of before them, so it leaves the critical path. Send: `approve unit trial 6 runs, revert if a unit red reaches dev that the landing step would have caught`. Why: nothing new caught in 8 of 10 runs at 22 minutes each; the step still runs, only its place changes.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Deployment Work",
-   "source": "linear",
-   "group": "anytime",
-   "order": 105
-  },
-  {
-   "id": "J-666",
-   "issue": "HOA-1568",
-   "key": "J-666",
-   "title": "Approve one gate word for publishing the Launch Plan page",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "On run 2026-12-04 the gate wrote the Launch Plan approval as `APPROVED publish:launch-plan`, but the page publisher only accepts `APPROVED publish:plan`, so the weekly lane had to publish the Launch Plan on your gate row 12 approval as your own word (reports/WK-1.md).",
-   "recommendation": "Approve: the gate writes `publish:plan` for the Launch Plan and proposal pages, and page_publisher.py accepts `publish:launch-plan` as the same key. Send: `approve, gate key publish:plan, publisher accepts both`. Why: without it every Friday the plan page needs a hand workaround or goes unpublished. Fix by the run-tooling lane, about 0.2.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 106
-  },
-  {
-   "id": "J-667",
-   "issue": "HOA-1569",
-   "key": "J-667",
-   "title": "Approve rewording three skill sentences that are out of date",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "The weekly lane's audit of run 2026-12-04 (reports/WK-1.md) found three sentences no longer true: `.claude/skills/issue/SKILL.md:223` says the coding-standard branch is not yet on dev (it landed, cf97a4ed7); `.claude/skills/run-day/pages.md:10` lists four pages as moved to the requirements site, but eight moved on 2026-11-18; `.claude/skills/impact/SKILL.md:53` (and `docs/launch/estimates.md:26,36`) keeps the 1.5 quoting factor until a Sep 18 re-fit that never happened.",
-   "recommendation": "Approve the rewording: drop 'not yet on dev', list all eight moved pages, and say the 1.5 factor stays 'until you re-fit it'. Send: `approve the three rewordings`. Why: a sentence naming a past date or a wrong list sends the next agent the wrong way. Fix by the run-tooling lane, about 0.2.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 107
-  },
-  {
-   "id": "J-668",
-   "issue": "HOA-1570",
-   "key": "J-668",
-   "title": "Approve trimming the launch status file under its size cap",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "[drift-guards.py](<http://drift-guards.py>) reports RULE-SIZE: `docs/launch/status.md` is 8,514 bytes, over its 8,192-byte cap.",
-   "recommendation": "Approve: the next wrap lane trims status.md under 8 KB, moving the oldest Position detail to the run's status-archive.md. Send: `approve, W trims status.md`. Why: it is read by every agent in every session. About 0.1.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 108
-  },
-  {
-   "id": "J-669",
-   "issue": "HOA-1562",
-   "key": "J-669",
-   "title": "Build the lost-chargeback fix after launch, once the card file arrives",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "The bug review of the proposed ticket \"a lost NMI chargeback webhook leaves a disputed payment shown as paid\" (PT-113) answered HOLD: the fix would read the chargeback tab of PlatPay's card file, which carries the original sale's transaction id, but how the file is delivered (SFTP or API, credentials, how often) is unanswered, so it cannot be built or proven yet.",
-   "recommendation": "File it as a bug blocked on PlatPay's card file, out of the launch, built as the first reader of the card file in the reconciliation automation package (CB64 part 2); before launch only if PlatPay answers that chargebacks do not reach the NMI gateway (then a chargeback-only reader, about 1.5 est-h once the file arrives). Send: `PT-113 after launch, blocked on the card file`. Why: a reader built before the file is delivered would be guessed code on the money path.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 109
-  },
-  {
-   "id": "J-670",
-   "issue": "HOA-1565",
-   "key": "J-670",
-   "title": "Put the QuickBooks export in the launch (was: first after-launch candidate)",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "The QuickBooks export the owners put first on the Dec 4 accounting call is sized at 6 to 9 est-h (payments and backend).",
-   "recommendation": "Write it as an after-launch candidate at rank 1, following the bookkeeping export decision (D-122), built once Weston's updated template arrives. Send: `approve the QuickBooks export as candidate rank 1, build after Weston's template` (or `put the QuickBooks export in the launch` to pull it in: the pace lead of 54 est-h over target covers it). Why: it is the owners' accounting priority and the cheapest piece; building before the template arrives would mean redoing the columns.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Accounting Export for Launch",
-   "source": "linear",
-   "group": "anytime",
-   "order": 110
-  },
-  {
-   "id": "J-671",
-   "issue": "HOA-1654",
-   "key": "J-671",
-   "title": "Remove the Apple hidden-email accounts the invitation bug left",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "The fix for the invitation page that left behind the account a refused Apple \"Hide My Email\" sign-in made (F791, landed in group PR #287, dev a3f0d5168) stops new ones but does not remove old ones: accounts with a relay address (ending @privaterelay.appleid.com) and no membership, home role or platform role, on staging at least from your own try during the sign-off walk; production may have none.",
-   "recommendation": "Let the staging lane list them read-only on hoahx-staging, then on hoahx-prod named explicitly, and delete each by hand (the sign-in account and its user record) on your word; no script, since the review expects a handful. Send: `approve: ST lists the relay accounts read-only, I approve each delete`. Why: the fix stops new ones; the old ones are stray accounts that can never join an invitation.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Community and Homeowner Onboarding",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 111
-  },
-  {
-   "id": "J-672",
-   "issue": "HOA-1566",
-   "key": "J-672",
-   "title": "Say what replaces the 173-hour budget now that it is not tracked",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "The proposal, the launch plan and the weekly entries tell the owners \"the fixed fee does not change and the 173 hours stay the budget\"; `.claude/rules/launch-docs.md` holds the proposal's hours at 173, and `status.md` shows \"119.9 of 173 used\".",
-   "recommendation": "Drop the hours from what the owners read, keep the fixed fee: \"The fixed fee does not change.\" (no hours number), and retire the 173 from `status.md`'s Hours line and the launch-docs rule. Why: the pace is already measured in work finished, not hours (your word of 2026-09-28), and a number nobody tracks would mislead the owners.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 112
+   "order": 21
   },
   {
    "id": "J-673",
@@ -2139,66 +456,11 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Launch Readiness",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 113
-  },
-  {
-   "id": "J-674",
-   "issue": "HOA-1653",
-   "key": "J-674",
-   "title": "Carry the restore drill's evidence to its ticket and the backups milestone",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "the proof exists only in a report file, and the milestone is past due partly for want of it.",
-   "recommendation": "the wrap of the run named Sun Dec 6 carries it: a comment on the ticket with the evidence file's facts (the ticket stays open, its other half, the alert on rules refusals, is not built), a note on the backlog row that the drill half is done with the evidence path, and the milestone's status line no longer listing the restore drill as missing. **Why:** the proof exists only in a report file, and the milestone is past due partly for want of it.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Protection, Monitoring, Backups and Rollback",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 114
-  },
-  {
-   "id": "J-675",
-   "issue": "HOA-1564",
-   "key": "J-675",
-   "title": "Decide whether to ask the owners to move the founding-community date with the launch",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "a promise customers read should not run out two weeks after opening without the owners choosing that.",
-   "recommendation": "ask the owners one question: \"The launch is now January 15, 2027. Should the founding-community date stay January 31, 2027, or move to 60 days after launch (March 16, 2027)?\", recommending 60 days after launch. Send: `approve: ask the owners, recommend 60 days after launch` or `keep Jan 31, do not ask`. **Why:** a promise customers read should not run out two weeks after opening without the owners choosing that.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 115
-  },
-  {
-   "id": "J-677",
-   "issue": "HOA-1561",
-   "key": "J-677",
-   "title": "Keep the change that runs the rules and integration tests once at night's end (the six-night trial is done)",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "On Nov 30 you approved a six-night trial (J-627, recorded as E-129): the rules tests and the integration tests stop running at each landing and run once in the final check.",
-   "recommendation": "keep the change for good. Send: `keep J-627`. Why: six nights with no red the skipped runs would have caught, and each skipped landing saves its minutes in a month that projects over your $450 Actions limit.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Deployment Work",
-   "source": "linear",
-   "group": "anytime",
-   "order": 116
+   "order": 22
   },
   {
    "id": "J-678",
@@ -2213,295 +475,11 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Architecture Update",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 117
-  },
-  {
-   "id": "J-679",
-   "issue": "HOA-1648",
-   "key": "J-679",
-   "title": "Clean up the platform map folder: drop the committed cache file and the unused home-folder paths",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "The platform map (the file-level architecture page under `docs/architecture/platform/`) landed on `dev` on Dec 6.",
-   "recommendation": "One small change on a side branch: remove the cache file from git, add `__pycache__/` to `.gitignore`, delete the unused paths. Why: nothing reads them, and a home-folder path does not belong in a shared repository.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 118
-  },
-  {
-   "id": "J-680",
-   "issue": "HOA-1649",
-   "key": "J-680",
-   "title": "Keep the built platform map page out of git and check a small stamp instead",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "The platform map's built page (`docs/architecture/platform/platform-map.html`) is 9.0 MB and is in git; the docs lane rebuilds and recommits it every run that merged a group.",
-   "recommendation": "Take the built page out of git and ignore it; keep `data/now-diff.json` and the sealed starting data in git; replace the page guard with a check on a small tracked stamp that says the diff was built from today's inputs; the docs lane still builds the page every run, at the same path on this Mac. Why: one change stops about 9 MB a run and closes the hand-edit gap, and the page stays one 20-second command away for anyone with the repository.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 119
-  },
-  {
-   "id": "J-681",
-   "issue": "HOA-1652",
-   "key": "J-681",
-   "title": "Trim the two launch-schedule phrases from the approval record in the shared repository",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "The first entry of `docs/architecture/architecture-update/approvals.json` quotes your Dec 4 approval in full, and `tests/unit/guards/architecture-update-map.test.js` pins the same words.",
-   "recommendation": "Remove those two phrases from the tracked entry and from the test's pin, in one commit, with a note on the entry that two schedule phrases were trimmed on your word of Dec 6 and that the full words stay in the build spec report on this Mac. Why: the architectural words are what the lock needs; the schedule words belong to the launch files only.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 120
-  },
-  {
-   "id": "J-682",
-   "issue": "HOA-1647",
-   "key": "J-682",
-   "title": "Load the architecture update every night until it is finished (standing order)",
-   "kind": "order",
-   "status": "open",
-   "state": "Todo",
-   "why": "A standing order.",
-   "recommendation": "none written on his list",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 121
-  },
-  {
-   "id": "J-683",
-   "issue": "HOA-1650",
-   "key": "J-683",
-   "title": "Allow one file copy to the second laptop: the sign-in code secrets",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "The QA seed writes the test accounts' sign-in code secrets (`docs/launch/qa/totp-secrets.json` on the run Mac) beside the accounts file.",
-   "recommendation": "none written on his list",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Testing Efforts",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 122
-  },
-  {
-   "id": "J-684",
-   "issue": "HOA-1651",
-   "key": "J-684",
-   "title": "Run the QA seed check on the second laptop once the lookup has landed",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "The laptop secrets lookup (I-063, defect row F812) is parked on `side/2026-12-05/i063-secrets` and lands in a run of the week of Dec 7.",
-   "recommendation": "none written on his list",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Testing Efforts",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 123
-  },
-  {
-   "id": "J-685",
-   "issue": "HOA-1560",
-   "key": "J-685",
-   "title": "Approve one more workflow line: a red unit test cancels the browser tests on queue pull requests too",
-   "kind": "question",
-   "status": "open",
-   "state": "Todo",
-   "why": "Tonight the CI lane (PR #235, landed in group pull request #305) made a red verify job cancel the browser tests on queue pull requests too, as you approved at the gate (row 2).",
-   "recommendation": "Approve. Send: `approve J-685`. Why: it is the same rule you approved for the verify job tonight, applied to the unit shards; one line, 0.1 est-h, and it stops minutes being spent on a run that is already red.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Deployment Work",
-   "source": "linear",
-   "group": "anytime",
-   "order": 124
-  },
-  {
-   "id": "J-688",
-   "issue": "HOA-1646",
-   "key": "J-688",
-   "title": "Put the one money writer's first parts and the third money track on tonight's gate",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "Money is the longest chain of the architecture update: the one money writer (OP2-34), the money jobs, whole cents in four releases, and the money area last.",
-   "recommendation": "tonight's gate carries a row for the first parts of the one money writer, so they can be loaded tonight or tomorrow, and a row asking whether to open the third money track, with the plan's own recommendation, cost and clashes. Why: money sets the last landing date, and each night without a gate row is a night lost on it.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 125
-  },
-  {
-   "id": "J-689",
-   "issue": "HOA-1644",
-   "key": "J-689",
-   "title": "Give a halted run start a process, so a halted run reads as not live",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "On Mon Dec 7 at 22:06 the Day Orchestrator started run 2026-12-08 on agent mail, and Jacob halted it at 22:12 (the ledger's `HALT` line).",
-   "recommendation": "one run-tooling ticket: the skill gets a \"halted start\" step (the orchestrator writes one `HALT` line and voids its own START and CUTOFF lines, naming what it closed), and the live-run reader and the two clock readers treat a halted start as not started, each with a test; built by day, staged, applied only after a run's END line. Why: without it a halted start blocks every park and adoption until someone edits the ledger by hand.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 126
-  },
-  {
-   "id": "J-690",
-   "issue": "HOA-1643",
-   "key": "J-690",
-   "title": "File the seven app bugs the crawl found, before launch",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "The browser monkey crawl (laptop branch `l2/crawl-monkey`, draft pull request 268) left seven app bugs as leftovers, about 10 est-h by the laptop's own figures, all \"before launch\" by Jacob's word of Dec 6 as the crawl's QA tab reports it (not re-read by the Project Manager).",
-   "recommendation": "file each of the seven as its own bug through the bug path (its review first), from a run-Mac tab after the run named Tue Dec 8 ends, with the fix timing \"before launch\"; none goes into that run's build lanes. Why: about 10 est-h of before-launch defects are on no list, so no run can load them.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 127
-  },
-  {
-   "id": "J-691",
-   "issue": "HOA-1635",
-   "key": "J-691",
-   "title": "Roles follow permissions: give the laptop tab its words after tonight's run",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "The roles tab on the second laptop has waited on these since Dec 6 and 7, and a park is refused while a run is live.",
-   "recommendation": "After the run ends, send the two lines below in the laptop tab \"Roles follow permissions spec\". They park the ledger screen check for a later night with its sentence kept, and put the four small follow-ups on your list.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Roles and Permissions",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 128
-  },
-  {
-   "id": "J-692",
-   "issue": "HOA-1636",
-   "key": "J-692",
-   "title": "Roles follow permissions: three words that wait on the architecture update",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "Three roles steps are built or decided and only wait on architecture tickets; without a record they are forgotten or built twice.",
-   "recommendation": "Give each line when what it waits on is on dev, as written below. The first keeps the revoked permission on direct reads from being built from scratch when its start already exists on the laptop.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Roles and Permissions",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 129
-  },
-  {
-   "id": "J-693",
-   "issue": "HOA-1637",
-   "key": "J-693",
-   "title": "Get the impact reading: do the roles work and the architecture update fit before the launch",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "Whether both fit before the launch on Fri Jan 15, 2027 has been asked since Dec 7 and is unanswered.",
-   "recommendation": "After the run ends, send `4 A` in the laptop tab \"Roles plan vs architecture update fit\", then paste the impact line it gives you in a run-Mac tab. Option A is the reading the roles tab recommends.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Roles and Permissions",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 130
-  },
-  {
-   "id": "J-694",
-   "issue": "HOA-1638",
-   "key": "J-694",
-   "title": "App crawl: park the two crawl branches and start the crawler's memory fix",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "Two crawl branches are built and unparked, and the crawler's own memory growth has had no builder since Dec 4.",
-   "recommendation": "After the run ends, send the two lines below in the laptop tab \"Crawl gaps: lost rows and homeowner pass\". You said on Dec 7 not to add the crawl to tonight's run.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Testing Efforts",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 131
-  },
-  {
-   "id": "J-695",
-   "issue": "HOA-1639",
-   "key": "J-695",
-   "title": "Two steps on claude.ai for the cloud crawl trial",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "The trial of running the app crawl in the cloud has waited on one setting since Dec 4.",
-   "recommendation": "Add the one allowed domain, tell the crawl QA tab, and delete the five finished tasks. Nothing in a run depends on it.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Testing Efforts",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 132
+   "order": 23
   },
   {
    "id": "J-696",
@@ -2520,102 +498,7 @@
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
-   "order": 133
-  },
-  {
-   "id": "J-697",
-   "issue": "HOA-1641",
-   "key": "J-697",
-   "title": "Check that a Facebook SDK entry stays out of an iPhone release",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "A command-line iPhone build on the laptop added a Facebook SDK entry to the iPhone package lock file, which the setup is meant to leave out.",
-   "recommendation": "Have the next release-prep work check whether that entry can reach a release archive, and fix the setup if it can. The entry was reverted and never committed.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "iOS and Android App Development",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 134
-  },
-  {
-   "id": "J-698",
-   "issue": "HOA-1642",
-   "key": "J-698",
-   "title": "Run day redesign cut-over: two answers in the runday check in tab",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "The staged cut-over still waits on two of your answers and on whether to file its retirement issue.",
-   "recommendation": "Send the two lines below in the run Mac tab \"runday check in\". Both are that tab's own recommendations.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 135
-  },
-  {
-   "id": "J-699",
-   "issue": "HOA-1634",
-   "key": "J-699",
-   "title": "Launch List page: show \"Loading\" until your items arrive, not \"all caught up\"",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "Your Launch List page shows \"Mine, outstanding 0\" and \"You are all caught up\" for about 11 seconds on every visit, while its 548 items load, so an open list reads as empty.",
-   "recommendation": "Fix the page so it shows \"Loading your list\" and no counts until the items have arrived, and look at loading the open items before the closed ones. Publish the fixed page with the next run's page work.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 136
-  },
-  {
-   "id": "J-700",
-   "issue": "HOA-1633",
-   "key": "J-700",
-   "title": "Retire the night's questions file and shrink the status file",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "The end design moves a lane's question to a comment on its issue and reads status from pull requests, but no step retired the night's questions file (`runs/<date>/questions.jsonl`) or the launch status file (`docs/launch/status.md`); the cut-over (I-050) keeps both on his word.",
-   "recommendation": "build step 1 the first day after both the four shared skills and the cut-over are in; steps 2 and 3 as the plan dates them.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 137
-  },
-  {
-   "id": "J-701",
-   "issue": "HOA-1632",
-   "key": "J-701",
-   "title": "Land the browser install fix with your CI work before tonight",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "Two browser test parts went red on Dec 8 (group 3's part H, CI run 48073991491; group 4's part A, CI run 48085082439) with the same cause.",
-   "recommendation": "have the CI lane build both on one branch, two commits, one CI run of about $2, and land that branch by hand with the manual landing command (`/land-group`) after this run's wrap. The two change different files; if the safe restart is not green by the wrap, the install fix can be cut onto its own branch and land alone.",
-   "details": [
-    "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
-   ],
-   "project": "Deployment Work",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 138
+   "order": 24
   },
   {
    "id": "J-703",
@@ -2630,83 +513,10 @@
    "details": [
     "Created by the one-record cut-over (I-050): an open item of Jacob's list (docs/launch/jacob.md, frozen 2026-12-09) with no issue."
    ],
-   "project": null,
+   "project": "Tooling",
    "source": "linear",
    "group": "anytime",
-   "order": 139
-  },
-  {
-   "id": "HOA-1703",
-   "issue": "HOA-1703",
-   "key": null,
-   "title": "Custom roles: keep the eight protected permissions? (custom roles without protected permis",
-   "kind": "question",
-   "status": "open",
-   "state": "Triage",
-   "why": "They are the access and money settings the decision names; the rest is the daily treasurer and board work custom roles exist for.",
-   "recommendation": "Send: keep the eight as built.",
-   "details": [
-    "Custom roles: keep the eight protected permissions? (custom roles without protected permissions, CB75; the owners' decision D-416). Built as protected: managing permissions, appointing administrators, naming a home's owner, the community's payment account, its billing details, naming the Financial Approvers, refunds, cancelling the plan. Left ordinary: approving a budget, changing or buying the plan, recording and reconciling payments, setting dues. Side effect: a President whose role is a custom role no longer manages permissions or appoints administrators, so a board member cannot give one t"
-   ],
-   "project": "Roles and Permissions",
-   "source": "linear",
-   "group": "anytime",
-   "order": 140
-  },
-  {
-   "id": "HOA-1704",
-   "issue": "HOA-1704",
-   "key": null,
-   "title": "Allow small wiring edits to functions/index.js in a lane? The plan bars lane edits to that",
-   "kind": "question",
-   "status": "open",
-   "state": "Triage",
-   "why": "Moving manageCustomRole out of index.js only to remove one branch would have cost more than the change and touched more lines.",
-   "recommendation": "Send: allow a lane two or three lines of wiring in a callable of functions/index.js when no other lane touches that function and the logic lives in functions/lib or a service file.",
-   "details": [
-    "Allow small wiring edits to functions/index.js in a lane? The plan bars lane edits to that file; for custom roles without protected permissions (CB75) the lane made two small ones in manageCustomRole (call the new action check, remove the delete branch), with the orchestrator's leave, all logic in functions/lib."
-   ],
-   "project": null,
-   "source": "linear",
-   "group": "anytime",
-   "order": 141
-  },
-  {
-   "id": "HOA-1705",
-   "issue": "HOA-1705",
-   "key": null,
-   "title": "Production: clean the custom roles that still list a protected permission (Custom roles cannot carry protected permissions,…), after it",
-   "kind": "action",
-   "status": "open",
-   "state": "Triage",
-   "why": "The roles already read without the protected permissions; the clean makes the stored lists and the holders' saved overrides match and writes the history row.",
-   "recommendation": "Send: run it after the release that carries Custom roles cannot carry protected permissions, and are archived… (CB75), dry run first; if a role's holder is a community's only President, ask HOA HX support to give the built-in President role back before applying.",
-   "details": [
-    "Production: clean the custom roles that still list a protected permission (CB75), after it reaches production and the staging run is green. Production data step: dry run, then apply with a backup file; holders keep their roles. In a terminal on the Mac, in the hoahx checkout on main: node scripts/clean-custom-role-protected-permissions.cjs --project hoahx-prod, read the list (each role, what it loses, how many holders), then node scripts/clean-custom-role-protected-permissions.cjs --project hoahx-prod --apply --confirm hoahx-prod. Undo: node scripts/clean-custom-role-protected-permissions.cjs "
-   ],
-   "project": "Roles and Permissions",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 142
-  },
-  {
-   "id": "HOA-1707",
-   "issue": "HOA-1707",
-   "key": null,
-   "title": "The landing queue held the cloud gate lane (side/2026-12-09/cloud-gate): it adds .github/w",
-   "kind": "question",
-   "status": "open",
-   "state": "Triage",
-   "why": "The queue refuses a change that cannot be undone until its approval and way back are on record.",
-   "recommendation": "Send: `cloud gate: approved, record it`, if you approved it at the gate. The orchestrator then records it (spec_record.py record 2026-12-10 cloud-gate) and the queue serves it next night.",
-   "details": [
-    "The landing queue held the cloud gate lane (side/2026-12-09/cloud-gate): it adds .github/workflows/cloud-gate-seal.yml, cannot be undone, and has no recorded dry run and restore command. It was also left out of tonight's group over the one-group cap, so it lands next night at the earliest."
-   ],
-   "project": "Deployment Work",
-   "source": "linear",
-   "group": "anytime",
-   "order": 143
+   "order": 25
   },
   {
    "id": "HOA-1723",
@@ -2719,19 +529,19 @@
    "why": "",
    "recommendation": "",
    "details": [
-    "What: Jacob takes the v2 sample zip and the QuickBooks test findings to the Dec 11 accounting meeting with Weston. Weston approves the files and their columns, or lists the changes he wants, and answers how corrections should go (adjustment journals or a full replacement file).",
+    "What: Jacob takes the v2 sample zip and the accounting test findings to the Dec 11 accounting meeting with Weston. Weston approves the files and their columns, or lists the changes he wants, and answers how corrections should go (adjustment journals or a full replacement file).",
     "Done when: Weston's approval, or his list of changes, is recorded on this ticket.",
     "Blocks: storing the missing data (Jacob's word: the data work waits on this approval).",
     "Size: no build time; Jacob's meeting.",
-    "Tracks: CB81 · a Core build package: QuickBooks export: Weston approves the sample export",
-    "Naming (Jacob, 2026-12-10): this is the accounting export, for any accounting software, not a QuickBooks feature. QuickBooks Online is the first target, so the QuickBooks-ready files inside the packet and the QuickBooks test stay; the feature, the button and every screen label say \"accounting\", never QuickBooks. Where this description says \"QuickBooks export\", read \"accounting export\"."
+    "Tracks: CB81 · a Core build package: accounting export: Weston approves the sample export",
+    "Naming (Jacob, 2026-12-10, carried to the files and tickets 2026-12-11): this is the accounting export, for any accounting software. The feature, the button, every screen label, every file in the packet and this ticket say \"accounting\", never a product name."
    ],
    "project": "Accounting Export for Launch",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
    "ref": "CB81",
-   "order": 144
+   "order": 26
   },
   {
    "id": "HOA-1729",
@@ -2748,15 +558,15 @@
     "Done when: PlatPay's answers are recorded on this ticket and the columns are fixed.",
     "Blocks: reading PlatPay's report files.",
     "Size: no build time; Jacob's message to PlatPay.",
-    "Tracks: CB87 · a Core build package: QuickBooks export: PlatPay signs off its three report files",
-    "Naming (Jacob, 2026-12-10): this is the accounting export, for any accounting software, not a QuickBooks feature. QuickBooks Online is the first target, so the QuickBooks-ready files inside the packet and the QuickBooks test stay; the feature, the button and every screen label say \"accounting\", never QuickBooks. Where this description says \"QuickBooks export\", read \"accounting export\"."
+    "Tracks: CB87 · a Core build package: accounting export: PlatPay signs off its three report files",
+    "Naming (Jacob, 2026-12-10, carried to the files and tickets 2026-12-11): this is the accounting export, for any accounting software. The feature, the button, every screen label, every file in the packet and this ticket say \"accounting\", never a product name."
    ],
    "project": "Accounting Export for Launch",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
    "ref": "CB87",
-   "order": 145
+   "order": 27
   },
   {
    "id": "HOA-1758",
@@ -2765,65 +575,16 @@
    "title": "Clubhouse booking lines: keep them on the ledger, or give them a record of their own? A bo",
    "kind": "question",
    "status": "open",
-   "state": "Triage",
+   "state": "Todo",
    "why": "Keeping them as ledger lines means adding a history row to each, which changes what homeowners see in their money history and the clubhouse recording, for lines that move no money.",
    "recommendation": "Send: \"booking lines: a record of their own\". They move no money (amount 0), so they leave the ledger for a booking record of their own, and the writer's rule (every ledger line has its history row) holds with no exception.",
    "details": [
     "Clubhouse booking lines: keep them on the ledger, or give them a record of their own? A booking's fee and deposit lines (postBookingLedgerLines and bookingReturnDependencies) are saved on the home's ledger at zero dollars, with no line in the homeowner's money history, and later marked returned. They are now the last ledger lines written outside the one money writer."
    ],
-   "project": null,
+   "project": "Other Features",
    "source": "linear",
    "group": "anytime",
-   "order": 146
-  },
-  {
-   "id": "HOA-202",
-   "issue": "HOA-202",
-   "key": null,
-   "title": "The only President can close their own account (deleteAccount skips the keep-a-President check…",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "",
-   "recommendation": "",
-   "details": [
-    "The only President can close their own account (deleteAccount skips the keep-a-President check that revokeHoaRole and retireUserAccount run). Fix: transactionLeavesNoPresident per community, ONLY_PRESIDENT_MESSAGE · Owner: X lane · Cost: 1.0",
-    "* **Found by:** lane E security review, run 2026-10-14 (deferred, not launch-blocking)",
-    "* **Where:** `functions/index.js:5965`",
-    "* **Est. h:** 1.0",
-    "* **Priority:** after launch-blocking",
-    "* **Pays:** 0",
-    "* **Launch:** Core"
-   ],
-   "project": "Roles and Permissions",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "ref": "F292",
-   "order": 147
-  },
-  {
-   "id": "HOA-810",
-   "issue": "HOA-810",
-   "key": null,
-   "title": "The sign-in pass has one writer… · The sign-in pass has one writer and a size guard",
-   "kind": "action",
-   "status": "open",
-   "state": "Todo",
-   "why": "",
-   "recommendation": "",
-   "details": [
-    "Part of the architecture update (Option 2), approved by Jacob on Fri Dec 4, 2026. It builds the pass writer piece of the architecture map (AU-15).",
-    "**Done when:** A pass over 1,000 bytes is refused at its writer.",
-    "**Class:** C, money, access or rules: needs its own gate row. **Estimate:** 2.0 est-h. **First night:** Sun Dec 6.",
-    "The plan: the build spec and the ticket set of the architecture update (local reports, row 24).",
-    "Bug review: VERDICT: GO WITH CHANGES (4) · docs/launch/bug-review/verdicts/OP2-24.md"
-   ],
-   "project": "Architecture Update",
-   "source": "linear",
-   "group": "anytime",
-   "waitingOn": "jacob",
-   "order": 148
+   "order": 28
   }
  ],
  "bugs": [
@@ -2856,20 +617,6 @@
    "ref": "F160"
   },
   {
-   "id": "HOA-13",
-   "issue": "HOA-13",
-   "title": "Browser crash reports never reach the error alert",
-   "what": "`reportClientError` writes `[client-error]` with `console.error`, which Cloud Run stores as plain text with no severity, so the \"a Cloud Function logged an error\" policy (`severity>=ERROR`) never matches it.",
-   "area": "I08 Defects verification turns up",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 3,
-   "source": "linear",
-   "ref": "F363"
-  },
-  {
    "id": "HOA-16",
    "issue": "HOA-16",
    "title": "Community export files have no bucket lifecycle backstop",
@@ -2879,23 +626,9 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 4,
+   "order": 3,
    "source": "linear",
    "ref": "F426"
-  },
-  {
-   "id": "HOA-18",
-   "issue": "HOA-18",
-   "title": "Android Play build fails App Check attestation on staging",
-   "what": "The Play build gets 403 \"App attestation failed\" on hoahx-staging, so every Android call arrives with App Check missing. The Play Console probably links Play Integrity to another Cloud project.",
-   "area": "I08 Defects verification turns up",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 5,
-   "source": "linear",
-   "ref": "F407"
   },
   {
    "id": "HOA-40",
@@ -2907,79 +640,9 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 6,
+   "order": 4,
    "source": "linear",
    "ref": "F49"
-  },
-  {
-   "id": "HOA-50",
-   "issue": "HOA-50",
-   "title": "Leftover billing-contacts field on staging community records",
-   "what": "An early `billing_contacts` field still sits on staging `hoas` documents, its rules test passes without testing anything, and the history rows' target still says `hoas`.",
-   "area": "I08 Defects verification turns up",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 7,
-   "source": "linear",
-   "ref": "F219"
-  },
-  {
-   "id": "HOA-59",
-   "issue": "HOA-59",
-   "title": "Amenity limits collected in setup are never used",
-   "what": "The setup wizard asks for each amenity's maximum booking length, days in advance and deposit, and nothing reads them.",
-   "area": "F13 Calendar, Events, Directory, and HOA Information",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 8,
-   "source": "linear",
-   "ref": "F39"
-  },
-  {
-   "id": "HOA-61",
-   "issue": "HOA-61",
-   "title": "Turning off announcements also silences the in-app copy",
-   "what": "The screen says the switch controls email, but it also hides the in-app copy. Deferred past launch.",
-   "area": "I11 Push notifications",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 9,
-   "source": "linear",
-   "ref": "F35"
-  },
-  {
-   "id": "HOA-68",
-   "issue": "HOA-68",
-   "title": "Record that a community accepted the agreements",
-   "what": "Nothing writes `hoas.agreements_accepted_at`, so the \"agreements\" item in go-live readiness can only ever be a warning.",
-   "area": "I08 Defects verification turns up",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "In Progress · HOA-68",
-   "order": 10,
-   "source": "linear",
-   "ref": "F390"
-  },
-  {
-   "id": "HOA-82",
-   "issue": "HOA-82",
-   "title": "Profile icon sometimes does nothing on iPhone Safari",
-   "what": "Tapping the profile icon at the top right of the homeowner header sometimes does nothing on the phone. Tapping the bell first, then the profile icon, makes it open. Seen only on iPhone Safari so far.",
-   "area": "I08 Defects verification turns up",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "In Progress · HOA-82",
-   "order": 11,
-   "source": "linear",
-   "ref": "F399"
   },
   {
    "id": "HOA-86",
@@ -2991,162 +654,8 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 12,
+   "order": 5,
    "source": "linear"
-  },
-  {
-   "id": "HOA-164",
-   "issue": "HOA-164",
-   "title": "Native dropdowns look unstyled on Safari, iPhone and the iOS app",
-   "what": "The native dropdowns (about 50 in 34 files) each have their own height and padding, look off-centre on some screens, and open the plain Apple picker. The design's dropdown styling sits behind `@supports (appearance: base-select)`, which Safari, iOS and the iOS app (WebKit) don't support, so they get none of it.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "In Progress · HOA-164",
-   "order": 13,
-   "source": "linear",
-   "ref": "F270"
-  },
-  {
-   "id": "HOA-191",
-   "issue": "HOA-191",
-   "title": "Staff-only text on a violation readable by its subject; move it to a private sibling record",
-   "what": "Staff-only text on a violation readable by its subject; move it to a private sibling record",
-   "area": "F10 Violations and Resolution",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 14,
-   "source": "linear",
-   "ref": "F13"
-  },
-  {
-   "id": "HOA-193",
-   "issue": "HOA-193",
-   "title": "No way to revoke a guest pass before it expires",
-   "what": "No way to revoke a guest pass before it expires",
-   "area": "F16 Parking, Visitors, and Gate Information",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 15,
-   "source": "linear",
-   "ref": "F41"
-  },
-  {
-   "id": "HOA-194",
-   "issue": "HOA-194",
-   "title": "ModuleNotEnabled is never mounted; a direct URL to a switched-off module renders denied reads",
-   "what": "ModuleNotEnabled is never mounted; a direct URL to a switched-off module renders denied reads",
-   "area": "I08 Defects verification turns up",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 16,
-   "source": "linear",
-   "ref": "F50"
-  },
-  {
-   "id": "HOA-196",
-   "issue": "HOA-196",
-   "title": "A newly added Functions secret stops every functions deploy until a human grants IAM on it: the…",
-   "what": "A newly added Functions secret stops every functions deploy until a human grants IAM on it: the deploy service account can create nothing and cannot call secrets.setIamPolicy, so the production deploy of PR #60 failed all five groups on the missing NMI_MERCHANT_API_KEY, then failed groups 1–4 with a 403 after the secret existed. It needed Jacob to create the secret and grant the runtime account secretAccessor by hand",
-   "area": "I08 Defects verification turns up",
-   "affects": "Behind the scenes (money)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 17,
-   "source": "linear",
-   "ref": "F97"
-  },
-  {
-   "id": "HOA-197",
-   "issue": "HOA-197",
-   "title": "Staff emails remain on resident-visible history records written before A staff member's email can appear…: a one-time script…",
-   "what": "Staff emails remain on resident-visible history records written before F128: a one-time script that blanks actor_email, dry-run first; running it on production is Jacob's step",
-   "area": "I08 Defects verification turns up",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 18,
-   "source": "linear",
-   "ref": "F165"
-  },
-  {
-   "id": "HOA-200",
-   "issue": "HOA-200",
-   "title": "Opening-balance import follow-ups: a round-1 home left out after a send-back keeps its staged…",
-   "what": "Opening-balance import follow-ups: a round-1 home left out after a send-back keeps its staged balance; a superseded figure is dropped with no notice; a save that died outside the catch cannot be sent back; a kept line still offers \"Correct this\"; the ledger read skips ask's own-home check",
-   "area": "I08 Defects verification turns up",
-   "affects": "Behind the scenes (money)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 19,
-   "source": "linear",
-   "ref": "F226"
-  },
-  {
-   "id": "HOA-201",
-   "issue": "HOA-201",
-   "title": "A tenant whose owner left \"Can see community announcements\" on cannot read /announcements:…",
-   "what": "A tenant whose owner left \"Can see community announcements\" on cannot read /announcements: firestore.rules lists no hoa_tenant on that read (refuses more than the owner's switch allows; not a leak)",
-   "area": "F07 Basic Ownership Transfer",
-   "affects": "Behind the scenes (privacy)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 20,
-   "source": "linear",
-   "ref": "F252"
-  },
-  {
-   "id": "HOA-202",
-   "issue": "HOA-202",
-   "title": "The only President can close their own account (deleteAccount skips the keep-a-President check…",
-   "what": "The only President can close their own account (deleteAccount skips the keep-a-President check that revokeHoaRole and retireUserAccount run). Fix: transactionLeavesNoPresident per community, ONLY_PRESIDENT_MESSAGE · Owner: X lane · Cost: 1.0",
-   "area": "I08 Defects verification turns up",
-   "affects": "Behind the scenes (security)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 21,
-   "source": "linear",
-   "ref": "F292"
-  },
-  {
-   "id": "HOA-204",
-   "issue": "HOA-204",
-   "title": "Texts inside the iPhone app stay hidden until a project's phone provider has the reCAPTCHA…",
-   "what": "Texts inside the iPhone app stay hidden until a project's phone provider has the reCAPTCHA Enterprise check on (F306 follow-up): the app side is PR #95 (textCheck(), texts offered and sent with no widget when the check is on; proved on staging in the Simulator 2026-10-16); production configured 2026-10-16 (J-253 done: service agent granted, phone provider AUDIT, keys WEB/IOS/ANDROID). Fix: merge PR #95 and release; reCAPTCHA on texts: AUDIT or ENFORCE in production (J-254) (AUDIT vs ENFORCE) still proposed · Owner: next release · Cost: 0",
-   "area": "I08 Defects verification turns up",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 22,
-   "source": "linear",
-   "ref": "F332"
-  },
-  {
-   "id": "HOA-205",
-   "issue": "HOA-205",
-   "title": "Old anonymous survey receipts still hold response_id",
-   "what": "Old anonymous survey receipts still hold response_id. Fix: a one-off script, dry run by default, that removes the field · Owner: next X lane · Cost: 0.2 2026-10-17 (W): script built 84998c58 (PR #97); awaiting: the strip script dry run then apply on staging · Owner: ST lane.",
-   "area": "I08 Defects verification turns up",
-   "affects": "Behind the scenes (privacy)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 23,
-   "source": "linear",
-   "ref": "F361"
   },
   {
    "id": "HOA-207",
@@ -3157,24 +666,10 @@
    "affects": "Behind the scenes (security)",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "",
-   "order": 24,
+   "stateLabel": "In Review · HOA-207",
+   "order": 6,
    "source": "linear",
    "ref": "F400"
-  },
-  {
-   "id": "HOA-208",
-   "issue": "HOA-208",
-   "title": "Surveys saved before Surveys: question types, drafts, dates, reminders,… have no audience, and the A resident who reads the surveys… rule hides them from residents until…",
-   "what": "Surveys saved before Surveys: question types, drafts, dates, reminders, eligible audiences, identified… (D-157) have no audience, and the A resident who reads the surveys collection directly sees… (F393) rule hides them from residents until the backfill runs (staging after the merge; production at the next release). Fix: run scripts/backfill-survey-audience.cjs on staging (staging-steps) and add it to RP-1's production steps before the rules deploy · Owner: ST lane, then RP lane · Cost: 0.2",
-   "area": "I08 Defects verification turns up",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "In Progress · HOA-208",
-   "order": 25,
-   "source": "linear",
-   "ref": "F404"
   },
   {
    "id": "HOA-384",
@@ -3186,7 +681,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 26,
+   "order": 7,
    "source": "linear",
    "ref": "F464"
   },
@@ -3200,7 +695,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 27,
+   "order": 8,
    "source": "linear",
    "ref": "F490"
   },
@@ -3214,7 +709,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 28,
+   "order": 9,
    "source": "linear",
    "ref": "F493"
   },
@@ -3227,94 +722,10 @@
    "affects": "Behind the scenes (security)",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "",
-   "order": 29,
+   "stateLabel": "In Review · HOA-412",
+   "order": 10,
    "source": "linear",
    "ref": "F507"
-  },
-  {
-   "id": "HOA-448",
-   "issue": "HOA-448",
-   "title": "The \"Set a quick code\" sheet keeps coming back after a code and Face ID are set",
-   "what": "**What happened:** The \"Set a quick code\" sheet appears every time, even after Jacob set a code and turned on \"Also unlock with Face ID\".",
-   "area": "",
-   "affects": "Behind the scenes (security)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "In Progress · HOA-448",
-   "order": 30,
-   "source": "linear",
-   "ref": "F582"
-  },
-  {
-   "id": "HOA-450",
-   "issue": "HOA-450",
-   "title": "A survey's close date does not save the first time a date is picked on iPhone",
-   "what": "**What happened:** While creating a survey, Jacob picked a date in \"Close automatically on\" from the iPhone date picker. It did not save the first time; he had to pick it again.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "In Progress · HOA-450",
-   "order": 31,
-   "source": "linear",
-   "ref": "F584"
-  },
-  {
-   "id": "HOA-453",
-   "issue": "HOA-453",
-   "title": "The iPhone keyboard bar covers the Quick code box while typing",
-   "what": "**What happened:** Tapping into \"Quick code\" on the \"Set a quick code\" sheet raises the iPhone keyboard, and its ˄ ˅ ✓ bar sits on top of the box being typed in.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "In Progress · HOA-453",
-   "order": 32,
-   "source": "linear",
-   "ref": "F587"
-  },
-  {
-   "id": "HOA-463",
-   "issue": "HOA-463",
-   "title": "Apple sign-in on the website was never set up (production config left)",
-   "what": "Apple sign-in on the website was never set up: the [apple.com](<http://apple.com>) provider on hoahx-staging and hoahx-prod held only the iPhone bundle id, so Continue with Apple on the web and in iPhone Safari answered 'This sign-in provider is not enabled yet' (auth/operation-not-allowed). Fix: Services ID `com.hoahx.app.web` (domains hoahx-staging/hoahx-prod.firebaseapp.com, return URLs their /\\_\\_/auth/handler) and key DF3C6LQ6Z7 (team CJU3ZL6F9Q, file in \\~/.hoahx-secrets) made in Apple Developer; staging's [apple.com](<http://apple.com>) set to clientId + codeFlowConfig, bundleIds kept; ",
-   "area": "",
-   "affects": "Behind the scenes (security)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 33,
-   "source": "linear",
-   "ref": "F553"
-  },
-  {
-   "id": "HOA-488",
-   "issue": "HOA-488",
-   "title": "Android: bottom tab bar scrolls away and is covered by system buttons",
-   "what": "On an Android phone, the bar at the bottom of the app (Home, Billing, HOA Clients, More in the Platform Owner view) does not stay at the bottom while the page scrolls. It only shows when the person scrolls all the way to the bottom.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "In Progress · HOA-488",
-   "order": 34,
-   "source": "linear",
-   "ref": "F611"
-  },
-  {
-   "id": "HOA-504",
-   "issue": "HOA-504",
-   "title": "On iPhone during a stand-in the safe area counts twice: an empty band under the banner, and the Assistant panel's keyboard offset too large",
-   "what": "On iPhone during a stand-in the safe area counts twice: an empty band under the banner, and the Assistant panel's keyboard offset too large",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 35,
-   "source": "linear",
-   "ref": "F635"
   },
   {
    "id": "HOA-514",
@@ -3326,7 +737,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 36,
+   "order": 11,
    "source": "linear",
    "ref": "F646"
   },
@@ -3339,38 +750,10 @@
    "affects": "Behind the scenes",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "In Progress · HOA-551",
-   "order": 37,
+   "stateLabel": "In Review · HOA-551",
+   "order": 12,
    "source": "linear",
    "ref": "F713"
-  },
-  {
-   "id": "HOA-558",
-   "issue": "HOA-558",
-   "title": "A void naming another transaction cancels the good subscription charge",
-   "what": "A void event that names a different transaction than the one on the charge is still applied to the good charge, which cancels it. Fix: compare the transaction id before applying the void, failing test first; the review found the dues path has the same gap, so the fix covers both. Source: run 2026-11-22 audit, planned as seed row W22-31; Jacob approved the run plan at the 2026-11-23 gate.",
-   "area": "",
-   "affects": "Behind the scenes (money)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "In Progress · HOA-558",
-   "order": 38,
-   "source": "linear",
-   "ref": "F720"
-  },
-  {
-   "id": "HOA-587",
-   "issue": "HOA-587",
-   "title": "The landing script lets edits to existing lines of functions/index.js through on a night when the file is add-only",
-   "what": "Bug review: VERDICT: GO WITH CHANGES (6) · docs/launch/bug-review/verdicts/F753.md",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 39,
-   "source": "linear",
-   "ref": "F753"
   },
   {
    "id": "HOA-714",
@@ -3382,51 +765,9 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "In Progress · HOA-714",
-   "order": 40,
+   "order": 13,
    "source": "linear",
    "ref": "F764"
-  },
-  {
-   "id": "HOA-715",
-   "issue": "HOA-715",
-   "title": "A board's resident invitation carries no home (Invite Resident, Add resident, the list import, provisionResidentAccount)",
-   "what": "After the defect where home roles were written with no home (F757), a board's resident invitation is the main maker of residents with no home: Invite Resident, Add resident, the list import and provisionResidentAccount carry no home, and the owners' answer text says otherwise. Fix: a home picker on Invite Resident and Add resident, a backfill for the rows already written, and the owners' answer text corrected in the same change. About 2.5 est-h. Review verdict: GO WITH CHANGES (8).",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 41,
-   "source": "linear",
-   "ref": "F765"
-  },
-  {
-   "id": "HOA-716",
-   "issue": "HOA-716",
-   "title": "Two backlog rows share one number: an open one about a function's first request after a deploy and a fixed one about a skipped UI shard deploy",
-   "what": "Two defects carry the same backlog number (F58): the open row about a function's first request being refused or slow after a deploy, and a fixed row about a skipped UI shard deploy. The sync and the audit read the wrong row. Fix: the second row gets a new number. About 0.2 est-h. Review verdict: GO WITH CHANGES (5).",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 42,
-   "source": "linear",
-   "ref": "F766"
-  },
-  {
-   "id": "HOA-720",
-   "issue": "HOA-720",
-   "title": "The passkey and quick code offers open over an open money dialog in the Android app",
-   "what": "In the Android app, the \"Log in faster next time\" passkey offer and then the \"Set a quick code\" offer open over an open money dialog (Turn on AutoPay) a few seconds after sign-in. A tap meant for the form can start the phone's create-passkey sheet instead.",
-   "area": "",
-   "affects": "Behind the scenes (money, security)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 43,
-   "source": "linear",
-   "ref": "F674"
   },
   {
    "id": "HOA-721",
@@ -3437,52 +778,10 @@
    "affects": "Behind the scenes (money)",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "",
-   "order": 44,
+   "stateLabel": "In Review · HOA-721",
+   "order": 14,
    "source": "linear",
    "ref": "F709"
-  },
-  {
-   "id": "HOA-722",
-   "issue": "HOA-722",
-   "title": "The Google Pay hands-on card is a draft with no cold read, so testers do not see it",
-   "what": "The Google Pay hands-on check card is still a draft with no cold read, so testers do not see it. Fix: once the Apple Pay and Google Pay build is on staging, give the card its cold read, check its labels there and set it ready.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 45,
-   "source": "linear",
-   "ref": "F710"
-  },
-  {
-   "id": "HOA-723",
-   "issue": "HOA-723",
-   "title": "Suspending, deleting or retiring an account leaves the phone's token working for up to an hour",
-   "what": "Suspending, deleting or retiring an account leaves that person's phone signed in for up to an hour, until its token runs out. The fix is built on its lane branch and lands with the next night's first group.",
-   "area": "",
-   "affects": "Behind the scenes (security)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "In Progress · HOA-723",
-   "order": 46,
-   "source": "linear",
-   "ref": "F761"
-  },
-  {
-   "id": "HOA-724",
-   "issue": "HOA-724",
-   "title": "A password reset by emailed link leaves a lost phone's token working for up to an hour",
-   "what": "A password reset by emailed link leaves a phone that was signed in before it working for up to an hour. The fix is built on its lane branch and lands with the next night's first group.",
-   "area": "",
-   "affects": "Behind the scenes (security)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "In Progress · HOA-724",
-   "order": 47,
-   "source": "linear",
-   "ref": "F762"
   },
   {
    "id": "HOA-747",
@@ -3494,51 +793,9 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 48,
+   "order": 15,
    "source": "linear",
    "ref": "F795"
-  },
-  {
-   "id": "HOA-748",
-   "issue": "HOA-748",
-   "title": "A bank return on a refunded or disputed payment reaches nobody",
-   "what": "A bank return on a payment that was already refunded (in part or whole) or disputed means the money went out twice, the case staff most need to see. Today neither path shows it: the daily return pass skips such a record and only counts it, and NMI's own webhook answers 'nothing to do', which the morning unapplied-event check drops as a no-op. The pass's handled test also matches 'already refunded', so that race would be marked handled. Checked on dev at 28dc78e7e.",
-   "area": "",
-   "affects": "Behind the scenes (money)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 49,
-   "source": "linear",
-   "ref": "F796"
-  },
-  {
-   "id": "HOA-749",
-   "issue": "HOA-749",
-   "title": "Property Ledger report leaves out homes with no activity",
-   "what": "The outside CFO found on staging Dec 1 that the Property Ledger report listed 11 of 14 homes: a home with no opening balance and no ledger entry in the period gets no row. The other half of the same report (rows that did not add up) is already fixed on dev by the Adjustments column of Dec 3, so this ticket is the missing homes alone.",
-   "area": "",
-   "affects": "Behind the scenes (money)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 50,
-   "source": "linear",
-   "ref": "F797"
-  },
-  {
-   "id": "HOA-751",
-   "issue": "HOA-751",
-   "title": "Payment History report shows UTC dates and its total counts returned, pending and refunded payments",
-   "what": "The outside CFO found on staging Dec 1: the Payment History report prints each payment's date as stored (UTC) instead of the community's own day, and its Total adds every listed payment whatever its status, refunded and returned included. The review found a third fault in the same code: the date range drops every payment made on the range's last day on screen, while the downloaded file keeps them, so the screen total and the file disagree for the same month. The Monthly Summary shares the range code. Still on dev at 28dc78e7e.",
-   "area": "",
-   "affects": "Behind the scenes (money)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 51,
-   "source": "linear",
-   "ref": "F799"
   },
   {
    "id": "HOA-809",
@@ -3550,20 +807,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 52,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-810",
-   "issue": "HOA-810",
-   "title": "The sign-in pass has one writer… · The sign-in pass has one writer and a size guard",
-   "what": "Part of the architecture update (Option 2), approved by Jacob on Fri Dec 4, 2026. It builds the pass writer piece of the architecture map (AU-15).",
-   "area": "",
-   "affects": "Behind the scenes (money, security)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 53,
+   "order": 16,
    "source": "linear"
   },
   {
@@ -3575,37 +819,9 @@
    "affects": "Behind the scenes",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "In Progress · HOA-812",
-   "order": 54,
+   "stateLabel": "In Review · HOA-812",
+   "order": 17,
    "source": "linear"
-  },
-  {
-   "id": "HOA-814",
-   "issue": "HOA-814",
-   "title": "The daily bank-return pass reads every NMI transaction, not only returns",
-   "what": "On staging, the daily pass that looks for returned bank payments asked NMI for returns only, but got back every transaction of the 75-day window: 51 rows per community account, none of them a return, and one warning in the log for each row. NMI ignores the return filter the pass sends. At production volume an account with more than 1,000 transactions in the window would hit the result limit every day, and a return past the limit would never be seen. Fix, per its review: add NMI's documented bank-transaction filter to the query (in its own constant, leaving the return action names used for even",
-   "area": "",
-   "affects": "Behind the scenes (money)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 55,
-   "source": "linear",
-   "ref": "F809"
-  },
-  {
-   "id": "HOA-815",
-   "issue": "HOA-815",
-   "title": "A return applied twice leaves its NMI event row marked unapplied",
-   "what": "When two daily return passes run at once over the same returned bank payment (a scheduled job delivered twice, or two test files at once), the money is reversed only once, which is right, but the record of NMI's event ends marked unapplied. The pass that loses the race throws a version conflict and its error handler writes unapplied over the row the winner had just marked applied. The morning unapplied-events check then reports a return that was in fact applied, and the pass counts a false error. Cause verified on the current development branch by its review. Fix, per its review: never move an",
-   "area": "",
-   "affects": "Behind the scenes (money)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 56,
-   "source": "linear",
-   "ref": "F810"
   },
   {
    "id": "HOA-947",
@@ -3617,7 +833,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 57,
+   "order": 18,
    "source": "linear"
   },
   {
@@ -3630,7 +846,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 58,
+   "order": 19,
    "source": "linear"
   },
   {
@@ -3643,7 +859,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 59,
+   "order": 20,
    "source": "linear"
   },
   {
@@ -3656,7 +872,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 60,
+   "order": 21,
    "source": "linear"
   },
   {
@@ -3669,241 +885,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 61,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-955",
-   "issue": "HOA-955",
-   "title": "Removed permissions are ignored by the security rules: a person with a permission removed still reads and writes dire...",
-   "what": "Moved from the ticket proposals waiting in the file queue (`docs/launch/linear/proposed.jsonl:138`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes (security)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 62,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-956",
-   "issue": "HOA-956",
-   "title": "The Financials ledger page opened without the raw-money permission: a person with it removed kept the page (screen st...",
-   "what": "Moved from the ticket proposals waiting in the file queue (`docs/launch/linear/proposed.jsonl:139`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes (money)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 63,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-957",
-   "issue": "HOA-957",
-   "title": "A board Secretary or Treasurer who owns the home cannot see a tenant's appeal photos on live Storage",
-   "what": "Moved from the ticket proposals waiting in the file queue (`docs/launch/linear/proposed.jsonl:141`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 64,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-959",
-   "issue": "HOA-959",
-   "title": "A handed-back lane pull request stays out of draft; the queue should put it back to draft when it hands a lane back, ...",
-   "what": "Moved from the ticket proposals waiting in the file queue (`docs/launch/linear/proposed.jsonl:144`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 65,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-960",
-   "issue": "HOA-960",
-   "title": "A unit-test job that fails with every test passed and one stray error costs a whole group; the queue should re-run th...",
-   "what": "Moved from the ticket proposals waiting in the file queue (`docs/launch/linear/proposed.jsonl:145`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 66,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-972",
-   "issue": "HOA-972",
-   "title": "Empty charts on board and staff screens: no blank rings, zero grids or made-up figures",
-   "what": "Moved from the issue files jacob entered (`docs/launch/issues/index.md:9`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 67,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-982",
-   "issue": "HOA-982",
-   "title": "Scaling fixes before the first real charge (Approve the scaling fixes to build…): 26 of 29 landed; the processor's duplicate refusal left (The processor's duplicate refusal is not…)",
-   "what": "Moved from the issue files jacob entered (`docs/launch/issues/index.md:21`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes (money)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 68,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-985",
-   "issue": "HOA-985",
-   "title": "A person's first sign-in after accepting an invitation can leave them with no community (scaling row A-9, A person's first sign-in after accepting…)",
-   "what": "Moved from the issue files jacob entered (`docs/launch/issues/index.md:28`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes (security)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 69,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1001",
-   "issue": "HOA-1001",
-   "title": "Log out everywhere ends a phone's sign-in on its next server call, as Log out device does",
-   "what": "Moved from the issue files jacob entered (`docs/launch/issues/index.md:45`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes (security)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 70,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1002",
-   "issue": "HOA-1002",
-   "title": "The app checks its sign-in as soon as it comes back on screen",
-   "what": "Moved from the issue files jacob entered (`docs/launch/issues/index.md:46`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes (security)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 71,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1003",
-   "issue": "HOA-1003",
-   "title": "Resetting two-factor also refuses the phone's token in hand",
-   "what": "Moved from the issue files jacob entered (`docs/launch/issues/index.md:47`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes (security)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 72,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1015",
-   "issue": "HOA-1015",
-   "title": "Report balances that tie (laptop #218)",
-   "what": "Moved from the issue files jacob entered (`docs/launch/issues/index.md:63`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 73,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1016",
-   "issue": "HOA-1016",
-   "title": "Homes not billed dues on the Waiting for you card (laptop #219)",
-   "what": "Moved from the issue files jacob entered (`docs/launch/issues/index.md:64`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes (money)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 74,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1017",
-   "issue": "HOA-1017",
-   "title": "Nobody changes their own permissions (laptop #220)",
-   "what": "Moved from the issue files jacob entered (`docs/launch/issues/index.md:65`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 75,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1018",
-   "issue": "HOA-1018",
-   "title": "Access Denied: Contact Support runs past the card (laptop l2/access-denied-actions)",
-   "what": "Moved from the issue files jacob entered (`docs/launch/issues/index.md:66`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes (security)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 76,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1024",
-   "issue": "HOA-1024",
-   "title": "The ledger page asks for the permission to see individual money records (laptop l2/ledger-raw-finance-gate)",
-   "what": "Moved from the issue files jacob entered (`docs/launch/issues/index.md:75`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes (money)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 77,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1090",
-   "issue": "HOA-1090",
-   "title": "Four lines still name the removed master architecture documents: comments in roleArchitecture.ts, roleRouting.ts, use...",
-   "what": "Moved from the open defects (`docs/launch/backlog.md:721`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 78,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1091",
-   "issue": "HOA-1091",
-   "title": "The run still reads Linear through the connector's fetch subagent: when the connector fails, intake and the wrap carr...",
-   "what": "Moved from the open defects (`docs/launch/backlog.md:752`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 79,
+   "order": 22,
    "source": "linear"
   },
   {
@@ -3916,46 +898,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 80,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1093",
-   "issue": "HOA-1093",
-   "title": "Linear ready to be the record: an issue's state follows its pull request to live; triage and a \"Built, not live\" stat...",
-   "what": "Moved from the open defects (`docs/launch/backlog.md:765`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 81,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1094",
-   "issue": "HOA-1094",
-   "title": "One filing path: anyone files straight into Linear's triage, a repeat becomes a comment, the proposal file stops, one...",
-   "what": "Moved from the open defects (`docs/launch/backlog.md:766`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 82,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1095",
-   "issue": "HOA-1095",
-   "title": "In Setup the import saves homes and people at once; opening balances wait as a draft a Treasurer approves before Go L...",
-   "what": "Moved from the open defects (`docs/launch/backlog.md:767`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes (money)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 83,
+   "order": 23,
    "source": "linear"
   },
   {
@@ -3968,7 +911,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 84,
+   "order": 24,
    "source": "linear"
   },
   {
@@ -3981,7 +924,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 85,
+   "order": 25,
    "source": "linear"
   },
   {
@@ -3994,20 +937,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 86,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1099",
-   "issue": "HOA-1099",
-   "title": "The Payments card's new \"Almost there\" line uses a dash the brand voice may not allow (In Setup the import saves homes… review, non-blocking) · ...",
-   "what": "Moved from the open defects (`docs/launch/backlog.md:771`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 87,
+   "order": 26,
    "source": "linear"
   },
   {
@@ -4020,46 +950,20 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 88,
+   "order": 27,
    "source": "linear"
   },
   {
    "id": "HOA-1101",
    "issue": "HOA-1101",
-   "title": "One malformed community address opened by HOA HX staff breaks the staff Activity Log for all staff · Jacob, /issue I-...",
-   "what": "Moved from the open defects (`docs/launch/backlog.md:778`) by the one-record move (I-046), 2026-12-09.",
+   "title": "Bad values and unknown communities no longer break HOA HX staff pages",
+   "what": "Four faults on the pages only HOA HX staff see. Each has its own bug review: **read all four before building**, because each one changes the first proposed fix.",
    "area": "",
-   "affects": "Behind the scenes",
+   "affects": "Behind the scenes (security)",
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 89,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1102",
-   "issue": "HOA-1102",
-   "title": "HOA HX staff can create a community whose name, type, unit count and administrator email are numbers, which can break...",
-   "what": "Moved from the open defects (`docs/launch/backlog.md:779`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 90,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1103",
-   "issue": "HOA-1103",
-   "title": "The staff legal-holds page for a community that does not exist draws as if it existed · Jacob, /issue The crawlers: every screen as every… 2026-12-0...",
-   "what": "Moved from the open defects (`docs/launch/backlog.md:780`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 91,
+   "order": 28,
    "source": "linear"
   },
   {
@@ -4072,7 +976,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 92,
+   "order": 29,
    "source": "linear"
   },
   {
@@ -4085,20 +989,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 93,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1106",
-   "issue": "HOA-1106",
-   "title": "No rule says how the run-tooling lane changes the shared settings or .claude/hooks/shared/: a staged patch applied in...",
-   "what": "Moved from the open defects (`docs/launch/backlog.md:785`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 94,
+   "order": 30,
    "source": "linear"
   },
   {
@@ -4111,7 +1002,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 95,
+   "order": 31,
    "source": "linear"
   },
   {
@@ -4124,7 +1015,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 96,
+   "order": 32,
    "source": "linear"
   },
   {
@@ -4137,7 +1028,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 97,
+   "order": 33,
    "source": "linear"
   },
   {
@@ -4150,20 +1041,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 98,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1111",
-   "issue": "HOA-1111",
-   "title": "The class list is tracked and every pull request into dev shows its class in CI (The class list is tracked and…: scripts/ci/risk-classes.json,...",
-   "what": "Moved from the open defects (`docs/launch/backlog.md:791`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 99,
+   "order": 34,
    "source": "linear"
   },
   {
@@ -4176,33 +1054,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 100,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1113",
-   "issue": "HOA-1113",
-   "title": "Four shared skills: file, spec, lane and land, readable by any clone (Four shared skills: file, spec, lane…: .claude/skills/{file,spec,lane,land}/SKI...",
-   "what": "Moved from the open defects (`docs/launch/backlog.md:793`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 101,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1114",
-   "issue": "HOA-1114",
-   "title": "The cut-over to one record (The cut-over: one switch, the old…): the one-record switch, the frozen headers and refusing writers on the retired fil...",
-   "what": "Moved from the open defects (`docs/launch/backlog.md:794`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 102,
+   "order": 35,
    "source": "linear"
   },
   {
@@ -4215,7 +1067,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 103,
+   "order": 36,
    "source": "linear"
   },
   {
@@ -4228,7 +1080,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 104,
+   "order": 37,
    "source": "linear"
   },
   {
@@ -4241,20 +1093,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 105,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1118",
-   "issue": "HOA-1118",
-   "title": "lane-protocol.md still repeats most of the build rules the shared lane skill now carries (quality, never loosen a che...",
-   "what": "Moved from the open defects (`docs/launch/backlog.md:798`) by the one-record move (I-046), 2026-12-09.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 106,
+   "order": 38,
    "source": "linear"
   },
   {
@@ -4267,7 +1106,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 107,
+   "order": 39,
    "source": "linear"
   },
   {
@@ -4280,7 +1119,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 108,
+   "order": 40,
    "source": "linear"
   },
   {
@@ -4293,7 +1132,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 109,
+   "order": 41,
    "source": "linear"
   },
   {
@@ -4306,7 +1145,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 110,
+   "order": 42,
    "source": "linear"
   },
   {
@@ -4319,33 +1158,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 111,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1677",
-   "issue": "HOA-1677",
-   "title": "The build-lanes marker test fails when its two records are stamped one second apart",
-   "what": "Where: .claude/skills/run-day/tests/test_count12a_build_lanes_marker.py:57, test_it_yields_the_same_records_as_a_row_quoting_the_hours",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 112,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1680",
-   "issue": "HOA-1680",
-   "title": "The staff Access Diagnostics panel on a community's page always gets a server error",
-   "what": "Found by the second laptop's monkey crawl, hand-reproduced on fresh seed data (Dec 3; crawl verdict row 308f67eebf1e on the laptop's crawl branch). Filed on Jacob's list item to file the crawl's app bugs, before launch.",
-   "area": "",
-   "affects": "Behind the scenes (security)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 113,
+   "order": 43,
    "source": "linear"
   },
   {
@@ -4358,7 +1171,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 114,
+   "order": 44,
    "source": "linear"
   },
   {
@@ -4371,20 +1184,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 115,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1683",
-   "issue": "HOA-1683",
-   "title": "A double-click on Create Folder makes two folders",
-   "what": "Found by the second laptop's monkey crawl, hand-reproduced on fresh seed data (Dec 4; crawl verdict row 7d4778806ec5 on the laptop's crawl branch). Filed on Jacob's list item to file the crawl's app bugs, before launch.",
-   "area": "",
-   "affects": "Behind the scenes (money)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 116,
+   "order": 45,
    "source": "linear"
   },
   {
@@ -4397,20 +1197,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 117,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1685",
-   "issue": "HOA-1685",
-   "title": "The maintenance request dialog has no name for a screen reader, and three other dialogs log the missing-title warning",
-   "what": "Found by the second laptop's monkey crawl, hand-reproduced on fresh seed data (Dec 3-4; crawl verdict rows 03f1db8e79f8 and bcba80eaae0d on the laptop's crawl branch). Filed on Jacob's list item to file the crawl's app bugs; Jacob moved it to before launch.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 118,
+   "order": 46,
    "source": "linear"
   },
   {
@@ -4423,20 +1210,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 119,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1699",
-   "issue": "HOA-1699",
-   "title": "lane_draft.py ready --partial is ignored when the proof table is filled, so a lane that is part of an issue gets Closes and the issue is Done early",
-   "what": "Where: docs/launch/run-day-redesign/tools/lane_draft.py cmd_ready (closing=(word == 'FILLED'); the Partial line only when not filled)",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 120,
+   "order": 47,
    "source": "linear"
   },
   {
@@ -4449,20 +1223,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 121,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1716",
-   "issue": "HOA-1716",
-   "title": "The landing queue closes a whole ticket on any commit that starts with its id",
-   "what": "What happens: when a group of lanes lands on dev, the landing queue writes a closing line for every ticket whose id starts a commit subject, unless the subject says slice, phase, part or step. A review round, a fix, a follow-up or a plain first commit of a multi-part ticket therefore closes the whole ticket early. Since today the same rule also keeps those tickets out of the next night's plan (the ready list's Already on dev line): 67 Todo tickets were held back on dev, the area move and the moving script among them.",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 122,
+   "order": 48,
    "source": "linear"
   },
   {
@@ -4475,7 +1236,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 123,
+   "order": 49,
    "source": "linear"
   },
   {
@@ -4488,7 +1249,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 124,
+   "order": 50,
    "source": "linear"
   },
   {
@@ -4501,7 +1262,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 125,
+   "order": 51,
    "source": "linear"
   },
   {
@@ -4514,7 +1275,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 126,
+   "order": 52,
    "source": "linear"
   },
   {
@@ -4527,7 +1288,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 127,
+   "order": 53,
    "source": "linear"
   },
   {
@@ -4540,7 +1301,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 128,
+   "order": 54,
    "source": "linear"
   },
   {
@@ -4553,7 +1314,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 129,
+   "order": 55,
    "source": "linear"
   },
   {
@@ -4566,7 +1327,189 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 130,
+   "order": 56,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1881",
+   "issue": "HOA-1881",
+   "title": "Four searches the homeowner screens send are refused by the released rules on staging (documents, document folders, feed posts)",
+   "what": "Where: scripts/ci/staging-real-searches.json knownRefused (4 entries): documents by hoa_id (with and without created_date order), document_folders by hoa_id, hoas/{id}/feed_posts by createdAt desc",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 57,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1883",
+   "issue": "HOA-1883",
+   "title": "Every staging deploy emails a burst of false function-error alerts: the deploy's signed-out check makes every callable log an error",
+   "what": "Where: the 'a Cloud Function logged an error' alert policy (scripts monitoring definitions) and the deploy's Verify functions step",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 58,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1885",
+   "issue": "HOA-1885",
+   "title": "Group and release pull requests miss every Linear issue filed after Dec 10: the Linear section reads the last run-day export, never a fresh one",
+   "what": "Where: docs/launch/run-day-redesign/tools/release_issues.py newest_export() (only docs/launch/runs/\\*/linear); read by .claude/skills/land-group/land_group.py linear_lines()",
+   "area": "",
+   "affects": "Behind the scenes (security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 59,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1887",
+   "issue": "HOA-1887",
+   "title": "The money writers guard crashes with 'file is not defined' instead of naming the unlisted writer when a nameless block writes money",
+   "what": "Where: tests/unit/guards/money-writers-recorded.test.js:193 (loop at :185), origin/dev 441320721",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 60,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1891",
+   "issue": "HOA-1891",
+   "title": "Cancelling Apple Pay's sheet also closes the Make a payment dialog behind it; the card form is lost",
+   "what": "Where: staging /my-payments, Make a payment, homeowner, desktop Chrome 158 macOS",
+   "area": "",
+   "affects": "Behind the scenes (money, security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 61,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1892",
+   "issue": "HOA-1892",
+   "title": "Confirm tenant leaving after a sale ends only one of two duplicate tenant records; the other stays active",
+   "what": "Where: staging Cedar Hollow 31 Birch Court, Confirm handoff then tenant confirm, President; tenants collection",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 62,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1893",
+   "issue": "HOA-1893",
+   "title": "An import row with two problems cannot be made ready: saving the second fix replaces the first",
+   "what": "Where: staging /properties/import, Check rows, Fix dialog, President; functions/communityImport.js:3267",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 63,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1895",
+   "issue": "HOA-1895",
+   "title": "Add Contact to a category opens a form titled Edit Contact with a Save Changes button",
+   "what": "Seen on staging (Cedar Hollow) on 2026-12-12 during Jacob's hands-on checks, as the community President, on the Android app and on the web (the Directory screen).",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 64,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1897",
+   "issue": "HOA-1897",
+   "title": "The 'Log in faster next time' passkey offer opens on every log-in even when the person already has a passkey",
+   "what": "**What happens:** every time Jacob logs in with his password, the \"Log in faster next time\" sheet (Add a passkey / Not now) opens, even though he already has a passkey on his account. Seen on the platform dashboard right after log-in: the sheet sits over the Production HOAs and Active HOAs tiles (screenshot on Jacob's Mac: /Users/jacobwest/.agentsroom/screenshots/screenshot-1797145547869.png).",
+   "area": "",
+   "affects": "Behind the scenes (security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 65,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1898",
+   "issue": "HOA-1898",
+   "title": "Emulator start script can die on a stop signal sent just after the Firebase tool starts",
+   "what": "The emulator start script can be killed by a stop signal sent right after it starts the Firebase tool. When that happens, the signal is never passed on, the Firebase tool keeps running on its own, and a test fails for no real reason.",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 66,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1899",
+   "issue": "HOA-1899",
+   "title": "The Property Manager money tasks browser test fails at random: after Escape the refund form's address keeps its query, or the form never opens",
+   "what": "Where: tests/ui/property-manager/property-manager-money-tasks.spec.ts:79 (assertions near :153), Role UI suites (J), dev push run",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 67,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1905",
+   "issue": "HOA-1905",
+   "title": "The cloud gate ends red when the cloud refuses a machine, instead of waiting for a free one",
+   "what": "Where: scripts/cloud-gate/launch.cjs startJob (api.beta.sessions.create has no catch) and its launch loop; lib.cjs maxMachines 18; .github/workflows/cloud-gate-seal.yml concurrency group cloud-gate-<sha>",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 68,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1911",
+   "issue": "HOA-1911",
+   "title": "The spreadsheet import's waiting-for-approval email is plain text, not the HOA HX email template",
+   "what": "The email an approver gets when someone sends a spreadsheet import for approval (\"An import is waiting for your approval — Cedar Hollow\") arrives as plain text: no HOA HX card, no heading, no button. Every other HOA HX email uses the branded card (blue top bar, white card, a heading, one button, the plain link under it). Seen by Jacob on his phone on Saturday, Dec 12, from staging.",
+   "area": "",
+   "affects": "Behind the scenes (money, security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 69,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1912",
+   "issue": "HOA-1912",
+   "title": "Server service files sit flat in functions/ instead of beside the area that uses them",
+   "what": "The server's 287 service files (the code that holds each feature's rules) all sit loose at the top of `functions/`. The server-file move put every operation into `functions/areas/<area>/`, but it covered only what lived inside `index.js`, so the service files were never sorted.",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 70,
    "source": "linear"
   }
  ]

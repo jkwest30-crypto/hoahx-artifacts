@@ -594,7 +594,7 @@ function pageDate(iso){
 function renderPages(){
   document.getElementById("stats").innerHTML = "";
   const checked = pages.map(p => p.checkedAt).filter(Boolean).sort().pop();
-  document.getElementById("how").textContent = "Every page the run day keeps up to date. Each date is read from the page itself (claude.ai's own history, or the requirements site's last published change), never typed" + (checked ? `; last checked ${pageDate(checked).text}.` : ".");
+  document.getElementById("how").textContent = "Every page kept up to date. Each date is read from the page itself (claude.ai's own history, or the requirements site's last published change), never typed" + (checked ? `; last checked ${pageDate(checked).text}.` : ".");
   const q = pageQ.trim().toLowerCase();
   const list = pages.filter(p => !q || [p.title, p.description].some(s => String(s || "").toLowerCase().includes(q)))
     .sort((a, b) => (a.order || 0) - (b.order || 0) || String(a.title).localeCompare(String(b.title)));
@@ -1441,8 +1441,8 @@ document.addEventListener("input", e => {
       oneRecord = v; bugs = v.bugs || []; bugsLoad = "ok";
       const age = (Date.now() - Date.parse(v.at)) / 36e5, note = document.createElement("p");
       note.className = "how"; note.id = "recordnote";
-      note.textContent = `Mine and Bugs are read from the record (Linear) at ${when(v.at)}: ${(v.todo || []).length} to do, ${(v.bugs || []).length} bugs.` +
-        (age > 36 ? " That read is more than a day and a half old: the run has not published a new one, so trust Linear over this page." : "");
+      note.textContent = `Mine and Bugs are your list and bugs in Linear, read at ${when(v.at)}: ${(v.todo || []).length} to do, ${(v.bugs || []).length} bugs.` +
+        (age > 36 ? " That read is more than a day and a half old, so trust Linear over this page. Say /for-jacob view in chat to bring it up to date." : "");
       document.getElementById("sub").after(note);
     }
   } catch(e){}
