@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "groups": [
+  {
+   "id": "money",
+   "title": "Money: dues, the ledger, and the books"
+  },
   {
    "id": "pricing",
    "title": "Pricing"
@@ -20,6 +24,121 @@
      ],
      "rec": "Move it with the launch: the first ten communities that subscribe within 60 days after launch, by Tuesday, March 16, 2027, keep their starting monthly price for 24 months. Everything else you agreed for the founding communities stays the same.",
      "videos": []
+    }
+   ]
+  },
+  {
+   "id": "A134",
+   "group": "money",
+   "title": "The merchant application: what HOA HX fills in, and three questions",
+   "why": "PlatPay sent its merchant application marked up to show which answers HOA HX fills in for every community and which the board gives. The first ten lines are the answers we chose for every community: please confirm each one or change it. The last three are new questions the markup raised. Together they make the board's application shorter, and every answer HOA HX gives for a community is kept in the record of what was sent to PlatPay.",
+   "rows": [
+    {
+     "id": "A134-1",
+     "qs": [
+      "Should HOA HX fill in what the community sells?"
+     ],
+     "rec": "What the community sells: filled in as \"HOA assessments, dues and fees\". The board no longer types it.",
+     "videos": []
+    },
+    {
+     "id": "A134-2",
+     "qs": [
+      "Should business type be filled in as Non-Profit, for the board to confirm?"
+     ],
+     "rec": "Business type: filled in as Non-Profit. The board confirms it or picks another of the form's seven types.",
+     "videos": []
+    },
+    {
+     "id": "A134-3",
+     "qs": [
+      "Should the board still be asked whether to accept American Express?"
+     ],
+     "rec": "American Express: the board is still asked whether to accept it.",
+     "videos": []
+    },
+    {
+     "id": "A134-4",
+     "qs": [
+      "Should every application say the community has no card reader?"
+     ],
+     "rec": "Card readers: none. HOA HX takes cards online only, so every application says no card reader.",
+     "videos": []
+    },
+    {
+     "id": "A134-5",
+     "qs": [
+      "Should every application say cards are taken 100% online?"
+     ],
+     "rec": "How cards are taken: 100% online, typed by the homeowner. No cards taken by mail or by phone. The board is not asked.",
+     "videos": []
+    },
+    {
+     "id": "A134-6",
+     "qs": [
+      "Should HOA HX's standard answers on stock, shipping, security, card data and advertising be sent without showing them to the board?"
+     ],
+     "rec": "Stock, shipping, delivery time, free trials, website security, how card data is held, and how the community advertises: HOA HX's standard answers. The board does not see them; they are kept in the record of what was sent to PlatPay.",
+     "videos": []
+    },
+    {
+     "id": "A134-7",
+     "qs": [
+      "Should how often dues are billed come from the community's dues schedule?"
+     ],
+     "rec": "How often dues are billed: read from the dues schedule the board sets up, and kept current if the board changes it later. Not asked again.",
+     "videos": []
+    },
+    {
+     "id": "A134-8",
+     "qs": [
+      "Should the refund policy default to overpayments being credited to the owner's account?"
+     ],
+     "rec": "Refund policy: \"Other: overpayments are credited to the owner's account\" unless the board changes it later.",
+     "videos": []
+    },
+    {
+     "id": "A134-9",
+     "qs": [
+      "Should the consumer and business split be removed?"
+     ],
+     "rec": "Sales to consumers and to businesses: removed, because PlatPay's form does not ask it.",
+     "videos": []
+    },
+    {
+     "id": "A134-10",
+     "qs": [
+      "Should pricing and fees come from HOA HX's agreement with PlatPay, shown to the board read-only?"
+     ],
+     "rec": "Pricing and fees: filled in from the standard schedule in HOA HX's agreement with PlatPay, and shown to the board read-only.",
+     "videos": []
+    },
+    {
+     "id": "A134-11",
+     "qs": [
+      "Should HOA HX review and sign off on every community's application before it goes to PlatPay?"
+     ],
+     "rec": "Yes. HOA HX staff review every application and sign PlatPay's site survey section on it, after a desk check of the community (its registration with the state, its address and its board). We also ask PlatPay to confirm in writing that a desk check counts as the site inspection.",
+     "videos": [],
+     "why": "Section 5 of PlatPay's application is a site survey: the agent signs a statement that they personally inspected the business. PlatPay told us this section is filled out and signed by HOA HX or by PlatPay's own agent, and its markup puts HOA HX's name and signature on every application, with only the date changing. Since HOA HX signs that statement, someone at HOA HX should look at each application before it goes. PlatPay's own note also suggests asking whether a desk review is enough, because every community is set up remotely and nobody visits it."
+    },
+    {
+     "id": "A134-12",
+     "qs": [
+      "Which answer should HOA HX give on every application for when a homeowner is charged?"
+     ],
+     "rec": "\"At time of order\" on every application. A homeowner is always charged at the moment they pay, for dues and for bookings alike.",
+     "videos": [],
+     "why": "PlatPay's form asks when a payer is charged. PlatPay filled in \"At time of order\" and noted that \"After service rendered\" fits a community that charges for a reservation or an event afterwards. HOA HX charges a booking when it is made, so one answer fits every community and the board is not asked."
+    },
+    {
+     "id": "A134-13",
+     "qs": [
+      "How should a board see who pays the card cost, if at all?"
+     ],
+     "rec": "Show it to the board read-only on the application: \"Homeowners who pay by card pay the card cost, shown before they confirm. Bank payments are free. To have the community pay the card cost instead, contact HOA HX.\"",
+     "videos": [],
+     "why": "You decided the homeowner pays the card cost and bank payments stay free, and that a community may ask to pay it instead. That choice changes the pricing on PlatPay's application, so HOA HX sets it rather than a button. Showing it read-only tells the board what its homeowners will pay before it applies, and how to ask for the other choice; a choice on the form would promise a change HOA HX still has to arrange with PlatPay."
     }
    ]
   }
