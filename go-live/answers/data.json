@@ -6,11 +6,38 @@
    "title": "Money: dues, the ledger, and the books"
   },
   {
+   "id": "community",
+   "title": "Community life"
+  },
+  {
    "id": "pricing",
    "title": "Pricing"
   }
  ],
  "cards": [
+  {
+   "id": "A42",
+   "group": "community",
+   "title": "Tenants and rental managers for a home",
+   "why": "The person looking after the home can follow its repairs, and every notice they get opens something they can read. The owner keeps control: they name the rental manager and set the dates.",
+   "rows": [
+    {
+     "id": "A42-3",
+     "qs": [
+      "Should a rental manager see the maintenance requests the owner filed for the home they manage?"
+     ],
+     "rec": "Yes. While their dates run, the rental manager sees every maintenance request for that home, with its status, updates and photos, as the owner sees it. They cannot change or cancel a request the owner filed. Architectural requests and other homes stay closed to them. Today they get a notice about the owner's requests but cannot open them.",
+     "videos": [],
+     "earlier": {
+      "id": "A42-2",
+      "qs": [
+       "An owner who rents out a home can name a rental manager (a rental company or a person) for that home, with a start and end date. What may the rental manager do?"
+      ],
+      "agreed": "Pay the home's dues with their own payment method, receive the home's notices and send maintenance requests for it; never vote, never see the owner's saved payment details or other homes. The owner, or the board at the owner's request, names and removes them, and every change is in the home's history."
+     }
+    }
+   ]
+  },
   {
    "id": "A133",
    "group": "pricing",
