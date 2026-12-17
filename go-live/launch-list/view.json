@@ -1,13 +1,13 @@
 {
  "one_record": true,
- "at": "2026-12-15T23:56:32-07:00",
- "date": "2026-12-15",
- "source": "runs/2026-12-15/linear",
+ "at": "2026-12-16T23:04:10-07:00",
+ "date": "2026-12-16",
+ "source": "runs/2026-12-16/linear",
  "label": "Needs a person",
  "assignee": "jacob",
  "counts": {
-  "todo": 22,
-  "bugs": 42,
+  "todo": 24,
+  "bugs": 53,
   "labelled_not_his": 3
  },
  "labelled_not_his": [
@@ -516,23 +516,61 @@
    "source": "linear",
    "group": "anytime",
    "order": 22
+  },
+  {
+   "id": "HOA-1987",
+   "issue": "HOA-1987",
+   "key": null,
+   "title": "Make sure support@hoahx.com and dmarc@hoahx.com receive mail",
+   "kind": "action",
+   "status": "open",
+   "state": "Todo",
+   "why": "",
+   "recommendation": "create both as Google Groups today. Why: boards will reply to NMI's emails as soon as the first community is boarded, and DMARC reports start within a day.",
+   "details": [
+    "**Why a person:** it needs a [hoahx.com](<http://hoahx.com>) administrator signed in to the Google Workspace admin console.",
+    "**What and why**",
+    "* NMI's partner account names [support@hoahx.com](<mailto:support@hoahx.com>) as the support contact (set Dec 16). Every community's NMI welcome email, password reset and control-panel footer shows it, and the app already sends staff its technical support notices there.",
+    "* [hoahx.com](<http://hoahx.com>)'s DMARC record (added Dec 16) sends daily delivery reports to [dmarc@hoahx.com](<mailto:dmarc@hoahx.com>).",
+    "* If either address does not exist in Google Workspace, boards' replies and the reports bounce.",
+    "**Steps**",
+    "1. Sign in at [admin.google.com](<http://admin.google.com>) as a [hoahx.com](<http://hoahx.com>) administrator.",
+    "2. Check Directory › Users and Directory › Groups for [support@hoahx.com](<mailto:support@hoahx.com>) and [dmarc@hoahx.com](<mailto:dmarc@hoahx.com>)."
+   ],
+   "project": "Notifications (Email, Text and In-App, Web)",
+   "source": "linear",
+   "group": "anytime",
+   "waitingOn": "jacob",
+   "order": 23
+  },
+  {
+   "id": "HOA-1988",
+   "issue": "HOA-1988",
+   "key": null,
+   "title": "Turn hoahx.com's DMARC from monitor-only to quarantine once the reports are clean",
+   "kind": "action",
+   "status": "open",
+   "state": "Todo",
+   "why": "",
+   "recommendation": "switch to quarantine around Jan 6, 2027, after three weeks of clean reports and before the go/no-go on Jan 11. Why: it blocks fake HOA HX email before homeowners pay through it.",
+   "details": [
+    "**Why a person:** the change is made in GoDaddy's DNS, signed in to the account that owns [hoahx.com](<http://hoahx.com>).",
+    "**What and why**",
+    "* [hoahx.com](<http://hoahx.com>)'s DMARC record is `v=DMARC1; p=none; rua=mailto:dmarc@hoahx.com; fo=1` (monitor only: providers report, act on nothing).",
+    "* Three services legitimately send as [hoahx.com](<http://hoahx.com>), each signed: Gmail, the app's email service ([noreply@hoahx.com](<mailto:noreply@hoahx.com>)) and NMI ([support@hoahx.com](<mailto:support@hoahx.com>)).",
+    "* Once the reports show only those three passing, `p=quarantine` sends anyone else's \"HOA HX\" email to spam. That matters once homeowners pay through HOA HX.",
+    "**Steps**",
+    "1. Forward two or three dmarc@ reports to an agent; it confirms only Gmail, the app's email service and NMI's mail service ([safewebservices.com](<http://safewebservices.com>)) appear, all passing.",
+    "2. If clean: GoDaddy › My Products › [hoahx.com](<http://hoahx.com>) › DNS, edit TXT `_dmarc`, replace the value with `v=DMARC1; p=quarantine; rua=mailto:dmarc@hoahx.com; fo=1`, Save."
+   ],
+   "project": "Notifications (Email, Text and In-App, Web)",
+   "source": "linear",
+   "group": "anytime",
+   "waitingOn": "jacob",
+   "order": 24
   }
  ],
  "bugs": [
-  {
-   "id": "HOA-7",
-   "issue": "HOA-7",
-   "title": "Saved-method charges carry no stored-credential marking",
-   "what": "Scheduled AutoPay charges go out without the stored-credential fields (`cit_mit`) that NMI's guide says are always required.",
-   "area": "I02 PlatPay integration with the NMI gateway",
-   "affects": "Behind the scenes (money)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "In Progress · HOA-7",
-   "order": 1,
-   "source": "linear",
-   "ref": "F155"
-  },
   {
    "id": "HOA-8",
    "issue": "HOA-8",
@@ -543,7 +581,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 2,
+   "order": 1,
    "source": "linear",
    "ref": "F160"
   },
@@ -557,7 +595,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 3,
+   "order": 2,
    "source": "linear",
    "ref": "F49"
   },
@@ -571,7 +609,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "In Review · HOA-207",
-   "order": 4,
+   "order": 3,
    "source": "linear",
    "ref": "F400"
   },
@@ -585,7 +623,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 5,
+   "order": 4,
    "source": "linear",
    "ref": "F464"
   },
@@ -599,7 +637,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 6,
+   "order": 5,
    "source": "linear"
   },
   {
@@ -612,7 +650,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "In Review · HOA-412",
-   "order": 7,
+   "order": 6,
    "source": "linear",
    "ref": "F507"
   },
@@ -626,7 +664,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "In Progress · HOA-714",
-   "order": 8,
+   "order": 7,
    "source": "linear"
   },
   {
@@ -639,7 +677,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 9,
+   "order": 8,
    "source": "linear"
   },
   {
@@ -652,7 +690,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "In Review · HOA-809",
-   "order": 10,
+   "order": 9,
    "source": "linear"
   },
   {
@@ -664,8 +702,8 @@
    "affects": "Behind the scenes",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "In Review · HOA-812",
-   "order": 11,
+   "stateLabel": "",
+   "order": 10,
    "source": "linear"
   },
   {
@@ -678,7 +716,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 12,
+   "order": 11,
    "source": "linear"
   },
   {
@@ -691,7 +729,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 13,
+   "order": 12,
    "source": "linear"
   },
   {
@@ -704,7 +742,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 14,
+   "order": 13,
    "source": "linear"
   },
   {
@@ -717,7 +755,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 15,
+   "order": 14,
    "source": "linear"
   },
   {
@@ -730,7 +768,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 16,
+   "order": 15,
    "source": "linear"
   },
   {
@@ -743,7 +781,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 17,
+   "order": 16,
    "source": "linear"
   },
   {
@@ -756,7 +794,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 18,
+   "order": 17,
    "source": "linear"
   },
   {
@@ -769,7 +807,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 19,
+   "order": 18,
    "source": "linear"
   },
   {
@@ -782,7 +820,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 20,
+   "order": 19,
    "source": "linear"
   },
   {
@@ -795,7 +833,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 21,
+   "order": 20,
    "source": "linear"
   },
   {
@@ -808,7 +846,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 22,
+   "order": 21,
    "source": "linear"
   },
   {
@@ -821,7 +859,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 23,
+   "order": 22,
    "source": "linear"
   },
   {
@@ -834,7 +872,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 24,
+   "order": 23,
    "source": "linear"
   },
   {
@@ -847,7 +885,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 25,
+   "order": 24,
    "source": "linear"
   },
   {
@@ -860,7 +898,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 26,
+   "order": 25,
    "source": "linear"
   },
   {
@@ -873,7 +911,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 27,
+   "order": 26,
    "source": "linear"
   },
   {
@@ -886,7 +924,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 28,
+   "order": 27,
    "source": "linear"
   },
   {
@@ -899,7 +937,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 29,
+   "order": 28,
    "source": "linear"
   },
   {
@@ -912,7 +950,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 30,
+   "order": 29,
    "source": "linear"
   },
   {
@@ -925,7 +963,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 31,
+   "order": 30,
    "source": "linear"
   },
   {
@@ -938,7 +976,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 32,
+   "order": 31,
    "source": "linear"
   },
   {
@@ -951,7 +989,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 33,
+   "order": 32,
    "source": "linear"
   },
   {
@@ -964,7 +1002,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 34,
+   "order": 33,
    "source": "linear"
   },
   {
@@ -977,7 +1015,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 35,
+   "order": 34,
    "source": "linear"
   },
   {
@@ -990,7 +1028,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 36,
+   "order": 35,
    "source": "linear"
   },
   {
@@ -1003,7 +1041,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 37,
+   "order": 36,
    "source": "linear"
   },
   {
@@ -1015,8 +1053,8 @@
    "affects": "Behind the scenes (money)",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "",
-   "order": 38,
+   "stateLabel": "In Review · HOA-1977",
+   "order": 37,
    "source": "linear"
   },
   {
@@ -1029,7 +1067,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 39,
+   "order": 38,
    "source": "linear"
   },
   {
@@ -1042,7 +1080,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 40,
+   "order": 39,
    "source": "linear"
   },
   {
@@ -1055,7 +1093,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 41,
+   "order": 40,
    "source": "linear"
   },
   {
@@ -1068,7 +1106,163 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
+   "order": 41,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1983",
+   "issue": "HOA-1983",
+   "title": "My Household cannot remove the last pet or the last vehicle",
+   "what": "A homeowner who removes their only pet, or their only vehicle, on My Household cannot save the change. The Save button shows only while the list has an item, so it disappears with the last one, and the pet or vehicle is back after a reload. Nothing tells the homeowner it was not removed.",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
    "order": 42,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1985",
+   "issue": "HOA-1985",
+   "title": "The Residents page details panel always says \"No balance due\"",
+   "what": "**What happens:** on the Residents page, opening a person's details panel always shows \"No balance due\", whatever their home owes.",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 43,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1986",
+   "issue": "HOA-1986",
+   "title": "An appeal record can be saved straight from a browser, and can block a neighbour's appeal",
+   "what": "**What happens:** the security rules still let a signed-in homeowner save an appeal record straight to the database, around the server step the app uses. The rule doesn't check that the violation is theirs. Someone who knew the id of a neighbour's violation could save an appeal record for it, and the neighbour's own appeal would then fail.",
+   "area": "",
+   "affects": "Behind the scenes (money, security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 44,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1989",
+   "issue": "HOA-1989",
+   "title": "Community setup's dues step says residents choose their payment frequency during onboarding; they do not. Remove that sentence.",
+   "what": "Where: src/pages/onboarding/HoaSetupWizard.tsx:501 (community setup wizard, Dues Schedule step, board role)",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 45,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1994",
+   "issue": "HOA-1994",
+   "title": "An old manual grant gives a custom-role holder back a permission the custom role takes away",
+   "what": "**What happens:** a community can give a person a custom role that holds fewer permissions than the role it is based on. If that person also has a manual permission grant saved before July 18, 2026, the grant cancels the custom role's removal of that permission. The server then lets them do what the custom role was meant to stop, such as naming administrators or refunding a payment.",
+   "area": "",
+   "affects": "Behind the scenes (money, security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 46,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1995",
+   "issue": "HOA-1995",
+   "title": "The Platform Owner can list every community's history by leaving the community out of the query",
+   "what": "**What happens:** HOA HX staff have no standing access to a community's records. To read a community's history they go through the server, which asks for the community's approval and a reason and records each read. The database rule refuses the Platform Owner one community row asked for by name. It does not refuse a list that leaves the community out: that list returned every community's rows, payments and violation case text included.",
+   "area": "",
+   "affects": "Behind the scenes (money, security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 47,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1996",
+   "issue": "HOA-1996",
+   "title": "The Upload documents switch on the Permissions screen does nothing: turning it off does not stop uploads",
+   "what": "**What happens:** on Settings, Permissions, and in the custom role editor, a President can turn off \"Upload documents\" for a person. The switch reads off and the change is saved, but the person can still add documents and new versions. The server checks \"Publish documents\" for that, never \"Upload documents\". \"Edit budget figures\" is in the same state: the server follows the permission to draft a budget instead.",
+   "area": "",
+   "affects": "Behind the scenes (money, security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 48,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1997",
+   "issue": "HOA-1997",
+   "title": "A Property Manager is offered document uploads that are always refused",
+   "what": "**What happens:** Documents & Files shows \"Upload document\" to anyone who may manage documents, but adding a file needs \"Publish documents\", which a Property Manager does not hold. The manager fills in the whole form, presses Upload Document, and is told they have no permission and should sign in again. Signing in again does not help.",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 49,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-1998",
+   "issue": "HOA-1998",
+   "title": "Violation case text, and rows about a person's own home, can be read by listing the community's history",
+   "what": "**What happens:** the database refuses some history rows when a person asks for one by itself, but returns them in a list.",
+   "area": "",
+   "affects": "Behind the scenes (money, privacy, security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 50,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2006",
+   "issue": "HOA-2006",
+   "title": "A tenant's appeal photos need three record lookups for a board member who owns the home, so live file storage refuses them",
+   "what": "Where: rules/storage/06-violations.rules (appeals get); tests/unit/guards/storage-rule-lookups.test.js:36",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 51,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2007",
+   "issue": "HOA-2007",
+   "title": "A refund whose payment processor answer is a server error or unreadable is marked failed, so a second refund of the same payment can be sent",
+   "what": "Where: functions/paymentReversals.js:870 (decidePaymentReversal catch)",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 52,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2009",
+   "issue": "HOA-2009",
+   "title": "Plan charges, plan purchase and AutoPay treat a processor server error or unreadable answer as a definite failure, so a retry can charge twice",
+   "what": "Where: functions/subscriptionCharges.js:444, functions/subscriptionPurchase.js:837, functions/nmiAutoPayScheduler.js:1030",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 53,
    "source": "linear"
   }
  ]
