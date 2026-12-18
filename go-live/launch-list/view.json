@@ -1,16 +1,17 @@
 {
  "one_record": true,
- "at": "2026-12-16T23:04:10-07:00",
- "date": "2026-12-16",
- "source": "runs/2026-12-16/linear",
+ "at": "2026-12-17T23:06:34-07:00",
+ "date": "2026-12-17",
+ "source": "runs/2026-12-17/linear",
  "label": "Needs a person",
  "assignee": "jacob",
  "counts": {
   "todo": 24,
-  "bugs": 53,
-  "labelled_not_his": 3
+  "bugs": 61,
+  "labelled_not_his": 4
  },
  "labelled_not_his": [
+  "HOA-2026",
   "HOA-27",
   "HOA-77",
   "HOA-78"
@@ -663,7 +664,7 @@
    "affects": "Behind the scenes (security)",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "In Progress · HOA-714",
+   "stateLabel": "In Review · HOA-714",
    "order": 7,
    "source": "linear"
   },
@@ -1263,6 +1264,110 @@
    "state": "open",
    "stateLabel": "",
    "order": 53,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2012",
+   "issue": "HOA-2012",
+   "title": "Closing an account leaves the person's address and name on their conversations, so a new account at that address in the same community can read the old threads",
+   "what": "Where: functions/accountDeletion.js (participant_emails, participant_names, recipient_email on conversations and messages)",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 54,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2013",
+   "issue": "HOA-2013",
+   "title": "Custom roles end home access: a homeowner given a custom role loses their home context, a vendor who has a home cannot work jobs, a big role change fails",
+   "what": "Where: functions: assignCustomRole, manageCustomRole, revokeHoaRole, loadLinkedVendorAccount (sharedHelpers.js:1248)",
+   "area": "",
+   "affects": "Behind the scenes (security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 55,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2015",
+   "issue": "HOA-2015",
+   "title": "A tenant move-out scheduled for a later date never takes effect: the tenant keeps the home, its role and any custom role after the date passes",
+   "what": "Where: functions/tenantRecords.js (manageTenantRecord move_out with a future date); no scheduled job ends it",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 56,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2020",
+   "issue": "HOA-2020",
+   "title": "An active tenant whose lease end date has passed keeps the home, role and Active card; nothing ends the tenancy or warns anyone",
+   "what": "Where: functions/tenantRecords.js and the daily step the scheduled move-out fix adds; the owner's Tenants card (HomeTenantsSection.tsx)",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 57,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2021",
+   "issue": "HOA-2021",
+   "title": "A retirement that fails after the account is marked retired is left half done: sign-in may stay on, roles stay active, and the retry is refused",
+   "what": "Where: functions/areas/people/retireuseraccount.js:109-117 (and deleteAccount, same cause); Retire on EditUserModal.tsx and ResidentAccountActionsMenu.tsx",
+   "area": "",
+   "affects": "Behind the scenes (security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 58,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2022",
+   "issue": "HOA-2022",
+   "title": "When a later batch of a vendor's job clean-up fails, the jobs stay active while the history row says all ended, and nothing retries them",
+   "what": "Where: finishVendorAccessRemovalAfterCommit (functions/maintenanceVendorLifecycle.js, new in merge request 3) and its seven callers; the completion-photo storage rule after link_account",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 59,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2023",
+   "issue": "HOA-2023",
+   "title": "AutoPay setup fails when the saved payment method has no label (undefined payment_method_label); saved-method history rows write the word undefined",
+   "what": "Where: functions/nmiPayments.js:846; functions/nmiPaymentMethods.js:131, 345, 376-405; functions/nmiAutoPayScheduler.js:316",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 60,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2024",
+   "issue": "HOA-2024",
+   "title": "A repeated subscription purchase answers an empty receipt recipients list, although the receipt went out once",
+   "what": "Where: functions/subscriptionPurchase.js:1050 (the stored result saved before the receipt is sent, :1180)",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 61,
    "source": "linear"
   }
  ]
