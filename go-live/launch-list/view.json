@@ -1,20 +1,22 @@
 {
  "one_record": true,
- "at": "2026-12-17T23:06:34-07:00",
- "date": "2026-12-17",
- "source": "runs/2026-12-17/linear",
+ "at": "2026-12-19T23:08:56-07:00",
+ "date": "2026-12-19",
+ "source": "runs/2026-12-19/linear",
  "label": "Needs a person",
  "assignee": "jacob",
  "counts": {
-  "todo": 24,
-  "bugs": 61,
-  "labelled_not_his": 4
+  "todo": 25,
+  "bugs": 83,
+  "labelled_not_his": 6
  },
  "labelled_not_his": [
-  "HOA-2026",
+  "HOA-2042",
+  "HOA-2043",
   "HOA-27",
   "HOA-77",
-  "HOA-78"
+  "HOA-78",
+  "HOA-798"
  ],
  "todo": [
   {
@@ -569,6 +571,32 @@
    "group": "anytime",
    "waitingOn": "jacob",
    "order": 24
+  },
+  {
+   "id": "HOA-2034",
+   "issue": "HOA-2034",
+   "key": null,
+   "title": "On Sat Dec 26: get the architecture measurement report and choose which changes become bui",
+   "kind": "action",
+   "status": "open",
+   "state": "Triage",
+   "why": "A guard only pays where new offenders are still being added, and this touches no money logic before the first live charge.",
+   "recommendation": "Approve specs for the lists and guards of every mechanism the report marks \"keep\"; hold the code moves and the processor answer machine until after launch.",
+   "details": [
+    "On Sat Dec 26: get the architecture measurement report and choose which changes become build specs.",
+    "What it is: a tool has been measuring `dev` every night (22:30, Dec 18 to 24) for six ways the architecture produces bugs. The four weeks before showed three still growing (the same rule copied into another file, a permission name typed in a screen, a record saved from more than one file), two not growing, and one that could not be measured. The live week confirms or changes that.",
+    "How: 1. Open a new Architect agent tab in AgentsRoom. 2. Paste this prompt:",
+    "Read docs/launch/architecture/bug-origins-2026-12-17.md (sections 5, 5a, 5b and 6), then run",
+    "python3 docs/launch/architecture/offenders/measure.py report --days 7",
+    "Compare the live week (Dec 18 to 24) with the four-week backfill in section 5b, count the bugs filed that week by the six mechanisms, and give me a keep, drop or measure-again line for each, using the decision rule Jacob accepted on Dec 17: still applies at 2 or more new offenders or 1 new bug; drop at none in both; otherwise measure a second week. Then remove the launchd job com.hoahx.offenders-measure and ask me which changes become build specs.",
+    "3. Read its keep, drop or measure-again line per mechanism and answer its question in that tab.",
+    "By when: Dec 26 or soon after; needed that week for anything to land before the Jan 11 go/no-go. Nothing else waits on it."
+   ],
+   "project": null,
+   "source": "linear",
+   "group": "anytime",
+   "waitingOn": "jacob",
+   "order": 25
   }
  ],
  "bugs": [
@@ -1111,10 +1139,10 @@
    "source": "linear"
   },
   {
-   "id": "HOA-1983",
-   "issue": "HOA-1983",
-   "title": "My Household cannot remove the last pet or the last vehicle",
-   "what": "A homeowner who removes their only pet, or their only vehicle, on My Household cannot save the change. The Save button shows only while the list has an item, so it disappears with the last one, and the pet or vehicle is back after a reload. Nothing tells the homeowner it was not removed.",
+   "id": "HOA-1982",
+   "issue": "HOA-1982",
+   "title": "Night step on the Mac cannot email: NIGHTLY_EMAIL_TO is unset in the /night schedule's environment (exit 2, urgent email not sent)",
+   "what": "Where: nightly/run.mjs mac email step; the AgentsRoom 23:00 /night schedule's environment",
    "area": "",
    "affects": "Behind the scenes",
    "severity": "normal",
@@ -1124,12 +1152,12 @@
    "source": "linear"
   },
   {
-   "id": "HOA-1985",
-   "issue": "HOA-1985",
-   "title": "The Residents page details panel always says \"No balance due\"",
-   "what": "**What happens:** on the Residents page, opening a person's details panel always shows \"No balance due\", whatever their home owes.",
+   "id": "HOA-1983",
+   "issue": "HOA-1983",
+   "title": "My Household cannot remove the last pet or the last vehicle",
+   "what": "A homeowner who removes their only pet, or their only vehicle, on My Household cannot save the change. The Save button shows only while the list has an item, so it disappears with the last one, and the pet or vehicle is back after a reload. Nothing tells the homeowner it was not removed.",
    "area": "",
-   "affects": "Behind the scenes (money)",
+   "affects": "Behind the scenes",
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
@@ -1137,12 +1165,12 @@
    "source": "linear"
   },
   {
-   "id": "HOA-1986",
-   "issue": "HOA-1986",
-   "title": "An appeal record can be saved straight from a browser, and can block a neighbour's appeal",
-   "what": "**What happens:** the security rules still let a signed-in homeowner save an appeal record straight to the database, around the server step the app uses. The rule doesn't check that the violation is theirs. Someone who knew the id of a neighbour's violation could save an appeal record for it, and the neighbour's own appeal would then fail.",
+   "id": "HOA-1985",
+   "issue": "HOA-1985",
+   "title": "The Residents page details panel always says \"No balance due\"",
+   "what": "**What happens:** on the Residents page, opening a person's details panel always shows \"No balance due\", whatever their home owes.",
    "area": "",
-   "affects": "Behind the scenes (money, security)",
+   "affects": "Behind the scenes (money)",
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
@@ -1228,16 +1256,55 @@
    "source": "linear"
   },
   {
-   "id": "HOA-2006",
-   "issue": "HOA-2006",
-   "title": "A tenant's appeal photos need three record lookups for a board member who owns the home, so live file storage refuses them",
-   "what": "Where: rules/storage/06-violations.rules (appeals get); tests/unit/guards/storage-rule-lookups.test.js:36",
+   "id": "HOA-2002",
+   "issue": "HOA-2002",
+   "title": "The test site's search check never runs the homeowner's real community feed search (hidden posts left out), so the feed refusal has no matching answer check",
+   "what": "Where: scripts/ci/staging-real-searches.mjs (pass 2, accountValue), scripts/ci/staging-real-searches.json (settings)",
    "area": "",
    "affects": "Behind the scenes",
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
    "order": 51,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2003",
+   "issue": "HOA-2003",
+   "title": "A title company opens a sale's document package by matching its email address; bind the package grant to its account at first open",
+   "what": "Where: functions/transferPackage.js:1212-1217 (the title company's package grant check)",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 52,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2004",
+   "issue": "HOA-2004",
+   "title": "The stand-in preview can offer a screen whose direct read the rules refuse, when the member's permission was taken",
+   "what": "Where: src/lib/usePermissions.ts (stand-in preview)",
+   "area": "",
+   "affects": "Behind the scenes (security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 53,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2005",
+   "issue": "HOA-2005",
+   "title": "Clubhouse reservations and gate access logs stay readable by role after the amenities permission is taken; move read and server check to it",
+   "what": "Where: rules/firestore/19-amenities-pets-parking.rules:95,101; functions/index.js reservation check (by role)",
+   "area": "",
+   "affects": "Behind the scenes (security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 54,
    "source": "linear"
   },
   {
@@ -1250,7 +1317,20 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 52,
+   "order": 55,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2008",
+   "issue": "HOA-2008",
+   "title": "A refund held as outcome unknown has no way for staff to release it; it waits on the processor's answer with no screen or step to end the hold",
+   "what": "Where: functions/paymentReversals.js (request status unknown); the staff refund screens",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 56,
    "source": "linear"
   },
   {
@@ -1263,7 +1343,20 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 53,
+   "order": 57,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2010",
+   "issue": "HOA-2010",
+   "title": "After a processor outage, a charge held as unconfirmed is never resent even when a later check says no sale was made; let that release the date",
+   "what": "Where: functions/nmiAutoPayScheduler.js, functions/subscriptionCharges.js (re-query of held charges)",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 58,
    "source": "linear"
   },
   {
@@ -1276,7 +1369,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 54,
+   "order": 59,
    "source": "linear"
   },
   {
@@ -1289,7 +1382,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 55,
+   "order": 60,
    "source": "linear"
   },
   {
@@ -1301,8 +1394,8 @@
    "affects": "Behind the scenes",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "",
-   "order": 56,
+   "stateLabel": "In Review · HOA-2015",
+   "order": 61,
    "source": "linear"
   },
   {
@@ -1314,8 +1407,8 @@
    "affects": "Behind the scenes",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "",
-   "order": 57,
+   "stateLabel": "In Review · HOA-2020",
+   "order": 62,
    "source": "linear"
   },
   {
@@ -1327,8 +1420,8 @@
    "affects": "Behind the scenes (security)",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "",
-   "order": 58,
+   "stateLabel": "In Review · HOA-2021",
+   "order": 63,
    "source": "linear"
   },
   {
@@ -1340,8 +1433,8 @@
    "affects": "Behind the scenes",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "",
-   "order": 59,
+   "stateLabel": "In Review · HOA-2022",
+   "order": 64,
    "source": "linear"
   },
   {
@@ -1354,7 +1447,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 60,
+   "order": 65,
    "source": "linear"
   },
   {
@@ -1367,7 +1460,228 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 61,
+   "order": 66,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2027",
+   "issue": "HOA-2027",
+   "title": "Pin with tests that a Secretary without an architectural committee seat sees the refused message on Requests to review, and one with a seat sees the list",
+   "what": "Where: /architectural-assigned (Requests to review); manageArchitecturalReview; tests/ui/secretary",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 67,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2028",
+   "issue": "HOA-2028",
+   "title": "Document that violation transition evidence records carry no community: fix the records list's readers and add a comment in the violations rules",
+   "what": "Where: records.json (violation_transition_evidence read_by); rules/firestore/21-violations-records.rules",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 68,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2029",
+   "issue": "HOA-2029",
+   "title": "Violation history skips a write that only adds whole cents, so old violations join the whole cents fill (whole cents release 2, Whole cents release 2: move old…)",
+   "what": "Where: functions/areas/people/two-factor-sign-in-who-must-have-one.js:804 onViolationAuditWritten; functions/wholeCentsFill.js",
+   "area": "",
+   "affects": "Behind the scenes (security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 69,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2030",
+   "issue": "HOA-2030",
+   "title": "A board-role event reply during database contention is refused as 'The committed role does not permit this action' instead of retried",
+   "what": "Where: functions/manageEventRsvp.js:24-28 (admitRsvpCaller's bare catch); updateEventRsvp; seen as the flaky integration test door-votes-answers-op2-43c",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 70,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2031",
+   "issue": "HOA-2031",
+   "title": "Offline, opening a screen not visited yet (My Amenities) shows the browser's own error page",
+   "what": "Found on the laptop's hands-on check of the offline messages, staging, Dec 18. Steps: load Help while online, cut the connection, then open My Amenities for the first time. Expected: the app stays on screen and says the screen could not open without a connection, with Try again. Actual: the browser's own No internet page replaces the app. Cause (bug review): the stale-file reload answers the failed screen file with a page reload, and the reload cannot reach the server offline. Any screen first opened offline does the same.",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 71,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2032",
+   "issue": "HOA-2032",
+   "title": "Offline, Help's Your reports and My Bookings show the last loaded answer and never say they could not refresh",
+   "what": "Found on the laptop's hands-on check of the offline messages, staging, Dec 18. Steps: as a homeowner, load Help and My Bookings online, cut the connection, open them again. Expected: a notice that the list could not refresh because the connection is down, with Try again. Actual: the last loaded answer (No reservations yet) shows as if current, with no message and no Try again. Cause (bug review): the app's data reads pause while offline instead of failing, and neither screen treats a paused read as its own state. Jacob judged the offline messages check a pass anyway.",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 72,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2033",
+   "issue": "HOA-2033",
+   "title": "Cancelling a paid amenity booking does not return the money",
+   "what": "Found on the laptop's hands-on check of the paid-booking cancel (QA-092), staging, Dec 18. Steps: with booking payments and automatic return on for Cedar Hollow, a homeowner books an amenity with a fee and pays with the sandbox card; the president opens Clubhouse Reservations, All requests, and presses Cancel Reservation with a reason. Expected: Cancelled and Returned, the full amount back to the card. Actual: Cancelled and Refund owed; Try the return again fails too, and the screen wrongly says the payment processor refused it. Evidence: amenity_booking_charges/booking-bkpay-31454616-0369-487",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 73,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2038",
+   "issue": "HOA-2038",
+   "title": "A refused message is never emailed, and its sender is told",
+   "what": "From merge request 4's reviews (filed on Jacob's word). (1) The email task does not check the participant-ids refusal mark, so the sweep can send the emails of a message refused after its task was saved. (2) No integration test proves the joined path: a stamped message gets one email task, a refused one none. (3) An unverified sender sees the raw 'Missing or insufficient permissions.' in the three composers (same as dev before): plain words plus a component test from a recorded envelope. (4) The Owner's full stand-in sending as an unverified person: the rule passes on the Owner's pass, the tri",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 74,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2039",
+   "issue": "HOA-2039",
+   "title": "Ending a tenant's payment or tenancy ends AutoPay unless the payer still holds the home",
+   "what": "From merge request 4's review of the ticket 'a tenant move-out scheduled for a later date never takes effect' (HOA-2015); filed on Jacob's word. The payment-switch caller (functions/areas/community-life/gate-and-guest-codes.js:647) ends AutoPay with no check that the person still holds the home, and an immediate move-out or a removal does not end the tenant's AutoPay. Source: docs/launch/side-tasks/2026-12-15/reports/review-hoa-2015-hoa-2015-2.md finding 2. Bug review: docs/launch/bug-review/verdicts/MR4-C.md (GO WITH CHANGES; the fixer's brief carries its changes).",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 75,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2040",
+   "issue": "HOA-2040",
+   "title": "Deleting an account: the Log out retries, and the dialog stays open while it is sent",
+   "what": "From merge request 4's review of the delete-account group fix (filed on Jacob's word). (1) If the log-out itself fails, the panel's Log out button does not try again: the once-only guard (src/components/account/DeleteAccountFlow.tsx:48-52) is never taken back; clear it when the log-out rejects. (2) The dialog can be closed (Escape, a click outside) while 'Deleting your account…' is being sent; the closing then succeeds and the person is logged out to the plain sign-in page without reading 'Your access has ended.'. Do not close the dialog while the call is out. Also seen: with a second open tab",
+   "area": "",
+   "affects": "Behind the scenes (security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 76,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2041",
+   "issue": "HOA-2041",
+   "title": "Possible lost history row: the subscription refund history row read 0 once in the cloud",
+   "what": "From merge request 4 (filed on Jacob's word). tests/integration/subscription-invoice-version.test.ts:134 failed once in the cloud checks on 8fb1ddbb3 (the refund history row read 0 one line after the invoice read refunded) and passed on the rerun of the same sha (cloud-runs/8fb1ddbb3-checks-160959 then -162810). Make the read wait for the history row or prove the order. Source: docs/launch/side-tasks/2026-12-18/reports/review-group-4-review-fixes.md finding 3. Bug review: docs/launch/bug-review/verdicts/MR4-E.md (GO WITH CHANGES; the fixer's brief carries its changes).",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 77,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2045",
+   "issue": "HOA-2045",
+   "title": "Message attachments cannot be downloaded in the browser (no CORS setting on the storage buckets)",
+   "what": "From merge request 4's staging checks (step 10; filed on Jacob's word). Opening a message attachment fails in the browser: the download (src/lib/messageAttachments.ts, getBlob) needs a CORS setting on the storage bucket, and neither the staging nor the production bucket has one. The storage rules are right (participants read, others are refused). The failed download also shows nothing for up to 2 minutes, then the SDK's raw text. Not from merge request 4: the download dates from July 24. Tests missed it because the storage emulator allows every origin. Fix (bug review): one CORS file per proje",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 78,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2050",
+   "issue": "HOA-2050",
+   "title": "Renewing an ended tenancy does not restore the tenant's custom role, and a lease end reads \"Tenant moved out\"",
+   "what": "From merge request 4's review of the lease-end step (HOA-2020); filed on Jacob's word. Renew restores only the ended record's home row: a custom role built on Resident that ended with the last home stays ended, the AutoPay the lease end cancelled stays cancelled, and nobody is told. The lease end's history row is titled \"Tenant moved out\" and staff analytics count it as \"Moved Out\". Source: docs/launch/side-tasks/2026-12-15/reports/review-hoa-2020-hoa-2020.md findings 3-4. Bug review: docs/launch/bug-review/verdicts/MR4-G.md (GO WITH CHANGES; the fixer's brief carries its changes).",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 79,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2051",
+   "issue": "HOA-2051",
+   "title": "A homeowner can save a violation appeal directly, without the server's checks",
+   "what": "**Proven together:** One rules test run: a browser's direct save of an appeal record is refused for every role, and an appeal filed through the server still succeeds.",
+   "area": "",
+   "affects": "Behind the scenes (money, security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 80,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2052",
+   "issue": "HOA-2052",
+   "title": "Announcement and message emails: a late re-run can email twice, a refused address retries for 81 minutes",
+   "what": "From merge request 4's review of the email carrier (HOA-794); filed on Jacob's word. (a) A staff re-run more than 24 hours after an announcement can email a batch a second time. (b) Any 'already used' answer from the email provider is counted as sent, including 'still in progress'. (c) An address the provider refuses for good is retried five times over about 81 minutes, and one refused address fails the whole announcement batch of up to 100 on every try. (d) A history row written by a later sweep carries the write time, not the time of the change. Source: docs/launch/side-tasks/2026-12-15/repo",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 81,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2053",
+   "issue": "HOA-2053",
+   "title": "Turning off a custom Vendor role can pass the 500-write budget from about 20 holders",
+   "what": "From merge request 4's review of the custom role vendor clean-up (HOA-2022); filed on Jacob's word. The custom role change and the vendor access removal share one transaction, and past about 20 vendor holders it passes HOA HX's own 500-write budget; the code comment about that budget is out of date. Nothing fails today. Source: docs/launch/side-tasks/2026-12-15/reports/review-hoa-2022-hoa-2022.md note 1. Bug review: docs/launch/bug-review/verdicts/MR4-J.md (GO WITH CHANGES; the fixer's brief carries its changes).",
+   "area": "",
+   "affects": "Behind the scenes (security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 82,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2054",
+   "issue": "HOA-2054",
+   "title": "The office's message search breaks on a thread whose first name is not text",
+   "what": "From merge request 4's review of the message size limits (HOA-1696); filed on Jacob's word. The announcements page and the office's communication hub lower-case the first name of each thread while searching; the rules let a number or a yes-or-no be saved there, and the search then throws as soon as the office types. Source: docs/launch/side-tasks/2026-12-15/reports/review-hoa-1696-size-and-field-limits-on-messages-and-c-2.md finding 2. Bug review: docs/launch/bug-review/verdicts/MR4-K.md (GO WITH CHANGES; the fixer's brief carries its changes).",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 83,
    "source": "linear"
   }
  ]

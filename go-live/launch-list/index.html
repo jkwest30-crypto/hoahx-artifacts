@@ -248,7 +248,7 @@ label.label{display:block}
     <input class="search" id="search" type="search" placeholder="Search titles, ids, recommendations…" aria-label="Search the list">
   </div>
   <p class="how" id="how"></p>
-  <div id="groups"><div class="list"><div class="empty">Loading your list…</div></div></div>
+  <div id="groups"><div class="list"><div class="empty">Loading the tickets that need you…</div></div></div>
   <div class="sendbar" id="sendbar" hidden aria-live="polite"></div>
 </div>
 
@@ -516,7 +516,7 @@ function render(){
     document.getElementById("filterbox").hidden = true;
     document.getElementById("stats").innerHTML = "";
     document.getElementById("how").textContent = "";
-    document.getElementById("groups").innerHTML = loadLine(itemsLoad, "your list");
+    document.getElementById("groups").innerHTML = loadLine(itemsLoad, "the tickets that need you");
     return;
   }
   document.getElementById("how").textContent = filt.show === "left"
@@ -1441,13 +1441,13 @@ document.addEventListener("input", e => {
       oneRecord = v; bugs = v.bugs || []; bugsLoad = "ok";
       const age = (Date.now() - Date.parse(v.at)) / 36e5, note = document.createElement("p");
       note.className = "how"; note.id = "recordnote";
-      note.textContent = `Mine and Bugs are your list and bugs in Linear, read at ${when(v.at)}: ${(v.todo || []).length} to do, ${(v.bugs || []).length} bugs.` +
+      note.textContent = `Mine is the tickets in Linear that need you, Bugs the open bugs, read at ${when(v.at)}: ${(v.todo || []).length} to do, ${(v.bugs || []).length} bugs.` +
         (age > 36 ? " That read is more than a day and a half old, so trust Linear over this page. Say /for-jacob view in chat to bring it up to date." : "");
       document.getElementById("sub").after(note);
     }
   } catch(e){}
   if (!db){
-    document.getElementById("groups").innerHTML = `<div class="list"><div class="empty">Open this page in claude.ai to load your list.</div></div>`;
+    document.getElementById("groups").innerHTML = `<div class="list"><div class="empty">Open this page in claude.ai to load the tickets that need you.</div></div>`;
     return;
   }
   db.collection("glossary").onSnapshot(snap => {   // every document's ids merged: `current`, or `part-N` shards under the store's 256 KB cap
