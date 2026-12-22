@@ -1,13 +1,13 @@
 {
  "one_record": true,
- "at": "2026-12-19T23:08:56-07:00",
- "date": "2026-12-19",
- "source": "runs/2026-12-19/linear",
+ "at": "2026-12-21T23:30:39-07:00",
+ "date": "2026-12-21",
+ "source": "linear/export",
  "label": "Needs a person",
  "assignee": "jacob",
  "counts": {
   "todo": 25,
-  "bugs": 83,
+  "bugs": 87,
   "labelled_not_his": 6
  },
  "labelled_not_his": [
@@ -900,7 +900,7 @@
    "affects": "Behind the scenes (security)",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "",
+   "stateLabel": "In Review · HOA-1750",
    "order": 23,
    "source": "linear"
   },
@@ -1095,7 +1095,7 @@
    "affects": "Behind the scenes",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "",
+   "stateLabel": "In Review · HOA-1978",
    "order": 38,
    "source": "linear"
   },
@@ -1277,7 +1277,7 @@
    "affects": "Behind the scenes",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "",
+   "stateLabel": "In Review · HOA-2003",
    "order": 52,
    "source": "linear"
   },
@@ -1303,7 +1303,7 @@
    "affects": "Behind the scenes (security)",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "",
+   "stateLabel": "In Review · HOA-2005",
    "order": 54,
    "source": "linear"
   },
@@ -1498,7 +1498,7 @@
    "affects": "Behind the scenes (security)",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "",
+   "stateLabel": "In Review · HOA-2029",
    "order": 69,
    "source": "linear"
   },
@@ -1641,7 +1641,7 @@
    "affects": "Behind the scenes (money, security)",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "",
+   "stateLabel": "In Review · HOA-2051",
    "order": 80,
    "source": "linear"
   },
@@ -1682,6 +1682,58 @@
    "state": "open",
    "stateLabel": "",
    "order": 83,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2059",
+   "issue": "HOA-2059",
+   "title": "Nightly cloud proof stops at start with CLOUD GATE ERROR 404 on /v1/files, two nights running: no Night proof on dev since Dec 17",
+   "what": "Where: nightly/run.mjs cloud step (the cloud gate launcher's file upload); claude/nightly-results 2026-12-18/cloud, 2026-12-19/cloud",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 84,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2061",
+   "issue": "HOA-2061",
+   "title": "Board and office roles get Access Denied on a single document's page, so a document link in an announcement fails for them",
+   "what": "Found by the test-site check of documents, messages and votes on 2026-12-20 (docs/launch/manual-landing/auto-land/2026-12-19/reports/check-HOA-788.md, finding 3). The route /documents/:id (src/lib/appRouteRegistry.ts) allows hoa_resident, hoa_tenant, hoa_treasurer, hoa_board_member, hoa_auditor and hoa_attorney; the managing roles (Management Company Admin, Property Manager, President, HOA Administrator, Secretary) are left off and manage documents from /documents/admin. Links that go to /documents/🆔 an announcement's library document link (LibraryDocumentLinkPicker), the budget's source docum",
+   "area": "",
+   "affects": "Behind the scenes (security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 85,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2065",
+   "issue": "HOA-2065",
+   "title": "Taking a person's appeal permission does not stop them appealing a violation",
+   "what": "A board can take one permission away from a person (a permission override), and \"Appeal your own violation\" (hoa:appeal_own_violations) is one of them. Neither the screen nor the server honours that: the violation's detail still offers \"Send appeal\" (src/components/violations/ViolationDetailModal.tsx), and the server's appeal (transitionViolation, submit_appeal) only checks that the caller is the person the violation names. Found while landing the violation-appeal fix (HOA-2051, Jacob chose to land it as is); the browser's direct save that fix removes was the only check that read the permissio",
+   "area": "",
+   "affects": "Behind the scenes (privacy)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 86,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2071",
+   "issue": "HOA-2071",
+   "title": "The clubhouse booking sent twice through the door answered INTERNAL once on a cloud run",
+   "what": "Seen by the builder of the repeat-key ticket (HOA-1978), auto-land run 2026-12-19, merge request 1: tests/integration/door-sent-twice-op2-43.test.ts:144 (the clubhouse reservation case) answered INTERNAL once on a cloud run and passed on rerun; no saved log.",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 87,
    "source": "linear"
   }
  ]
