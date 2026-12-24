@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-23",
  "groups": [
   {
    "id": "money",
@@ -161,7 +161,7 @@
      "qs": [
       "How should a board see who pays the card cost, if at all?"
      ],
-     "rec": "Context: Section 7 asks for the \"Pricing type\": Interchange Plus, Flat Rate, Dual Pricing or Surcharge. PlatPay's note says this changes if an HOA can choose whether to absorb the card cost or pass it to residents (Dual Pricing or Surcharge). You decided that homeowners who pay by card pay the card cost, shown before they confirm, and bank payments stay free; a community may ask to pay it instead. The question is whether, and how, the board sees this on its application. Our recommendation: show it to the board without letting it edit: \"Homeowners who pay by card pay the card cost, shown before they confirm. Bank payments are free. To have the community pay the card cost instead, contact HOA HX.\"",
+     "rec": "Context: Section 7 asks for the \"Pricing type\": Interchange Plus, Flat Rate, Dual Pricing or Surcharge. PlatPay's note says this changes if an HOA can choose whether to absorb the card cost or pass it to residents (Dual Pricing or Surcharge). You decided that homeowners who pay by card pay the card cost, shown before they confirm, and since December 23 a bank payment carries a small fixed fee paid by the homeowner; a community may ask to pay it instead. The question is whether, and how, the board sees this on its application. Our recommendation: show it to the board without letting it edit: \"Homeowners who pay by card pay the card cost, shown before they confirm. Bank payments carry a small fixed fee. To have the community pay the card cost instead, contact HOA HX.\"",
      "videos": []
     }
    ]
