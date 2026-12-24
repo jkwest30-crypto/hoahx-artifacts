@@ -1,19 +1,22 @@
 {
  "one_record": true,
- "at": "2026-12-21T23:30:39-07:00",
- "date": "2026-12-21",
- "source": "linear/export",
+ "at": "2026-12-23T23:11:52-07:00",
+ "date": "2026-12-23",
+ "source": "runs/2026-12-23/linear",
  "label": "Needs a person",
  "assignee": "jacob",
  "counts": {
   "todo": 25,
-  "bugs": 87,
-  "labelled_not_his": 6
+  "bugs": 91,
+  "labelled_not_his": 9
  },
  "labelled_not_his": [
   "HOA-2042",
   "HOA-2043",
+  "HOA-2103",
+  "HOA-2135",
   "HOA-27",
+  "HOA-608",
   "HOA-77",
   "HOA-78",
   "HOA-798"
@@ -579,7 +582,7 @@
    "title": "On Sat Dec 26: get the architecture measurement report and choose which changes become bui",
    "kind": "action",
    "status": "open",
-   "state": "Triage",
+   "state": "Backlog",
    "why": "A guard only pays where new offenders are still being added, and this touches no money logic before the first live charge.",
    "recommendation": "Approve specs for the lists and guards of every mechanism the report marks \"keep\"; hold the code moves and the processor answer machine until after launch.",
    "details": [
@@ -592,7 +595,7 @@
     "3. Read its keep, drop or measure-again line per mechanism and answer its question in that tab.",
     "By when: Dec 26 or soon after; needed that week for anything to land before the Jan 11 go/no-go. Nothing else waits on it."
    ],
-   "project": null,
+   "project": "Tooling",
    "source": "linear",
    "group": "anytime",
    "waitingOn": "jacob",
@@ -731,7 +734,7 @@
    "affects": "Behind the scenes",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "",
+   "stateLabel": "In Review · HOA-812",
    "order": 10,
    "source": "linear"
   },
@@ -892,19 +895,6 @@
    "source": "linear"
   },
   {
-   "id": "HOA-1750",
-   "issue": "HOA-1750",
-   "title": "File and record rules that disagree about who may read",
-   "what": "**Proven together:** One rules test run for each role on files and records.",
-   "area": "",
-   "affects": "Behind the scenes (security)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "In Review · HOA-1750",
-   "order": 23,
-   "source": "linear"
-  },
-  {
    "id": "HOA-1891",
    "issue": "HOA-1891",
    "title": "Cancelling Apple Pay's sheet also closes the Make a payment dialog behind it; the card form is lost",
@@ -914,7 +904,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 24,
+   "order": 23,
    "source": "linear"
   },
   {
@@ -927,7 +917,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 25,
+   "order": 24,
    "source": "linear"
   },
   {
@@ -940,7 +930,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 26,
+   "order": 25,
    "source": "linear"
   },
   {
@@ -953,7 +943,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 27,
+   "order": 26,
    "source": "linear"
   },
   {
@@ -966,7 +956,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 28,
+   "order": 27,
    "source": "linear"
   },
   {
@@ -978,21 +968,8 @@
    "affects": "Behind the scenes",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "",
-   "order": 29,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1964",
-   "issue": "HOA-1964",
-   "title": "Subscription terms say the plan renews by itself, but they show before any plan or card exists; reword the first line to say once a plan and card are on file",
-   "what": "Where: /my-subscription, President, terms box; functions/shared/subscriptionTermsData.json summary\\[0\\]",
-   "area": "",
-   "affects": "Behind the scenes (money)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 30,
+   "stateLabel": "In Review · HOA-1912",
+   "order": 28,
    "source": "linear"
   },
   {
@@ -1005,7 +982,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 31,
+   "order": 29,
    "source": "linear"
   },
   {
@@ -1018,7 +995,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 32,
+   "order": 30,
    "source": "linear"
   },
   {
@@ -1031,7 +1008,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 33,
+   "order": 31,
    "source": "linear"
   },
   {
@@ -1044,7 +1021,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 34,
+   "order": 32,
    "source": "linear"
   },
   {
@@ -1057,7 +1034,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 35,
+   "order": 33,
    "source": "linear"
   },
   {
@@ -1070,7 +1047,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 36,
+   "order": 34,
    "source": "linear"
   },
   {
@@ -1083,20 +1060,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "In Review · HOA-1977",
-   "order": 37,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1978",
-   "issue": "HOA-1978",
-   "title": "Screens keep one repeat key per action so two quick taps are one request, starting with the guest pass form",
-   "what": "Where: The guest pass form first, then each screen that saves; functions/lib/repeatKey.js for the server side",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "In Review · HOA-1978",
-   "order": 38,
+   "order": 35,
    "source": "linear"
   },
   {
@@ -1109,7 +1073,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 39,
+   "order": 36,
    "source": "linear"
   },
   {
@@ -1122,7 +1086,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 40,
+   "order": 37,
    "source": "linear"
   },
   {
@@ -1135,7 +1099,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 41,
+   "order": 38,
    "source": "linear"
   },
   {
@@ -1148,7 +1112,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 42,
+   "order": 39,
    "source": "linear"
   },
   {
@@ -1161,7 +1125,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 43,
+   "order": 40,
    "source": "linear"
   },
   {
@@ -1174,20 +1138,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 44,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-1989",
-   "issue": "HOA-1989",
-   "title": "Community setup's dues step says residents choose their payment frequency during onboarding; they do not. Remove that sentence.",
-   "what": "Where: src/pages/onboarding/HoaSetupWizard.tsx:501 (community setup wizard, Dues Schedule step, board role)",
-   "area": "",
-   "affects": "Behind the scenes (money)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 45,
+   "order": 41,
    "source": "linear"
   },
   {
@@ -1200,7 +1151,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 46,
+   "order": 42,
    "source": "linear"
   },
   {
@@ -1213,7 +1164,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 47,
+   "order": 43,
    "source": "linear"
   },
   {
@@ -1226,7 +1177,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 48,
+   "order": 44,
    "source": "linear"
   },
   {
@@ -1239,7 +1190,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 49,
+   "order": 45,
    "source": "linear"
   },
   {
@@ -1252,7 +1203,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 50,
+   "order": 46,
    "source": "linear"
   },
   {
@@ -1264,47 +1215,8 @@
    "affects": "Behind the scenes",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "",
-   "order": 51,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-2003",
-   "issue": "HOA-2003",
-   "title": "A title company opens a sale's document package by matching its email address; bind the package grant to its account at first open",
-   "what": "Where: functions/transferPackage.js:1212-1217 (the title company's package grant check)",
-   "area": "",
-   "affects": "Behind the scenes",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "In Review · HOA-2003",
-   "order": 52,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-2004",
-   "issue": "HOA-2004",
-   "title": "The stand-in preview can offer a screen whose direct read the rules refuse, when the member's permission was taken",
-   "what": "Where: src/lib/usePermissions.ts (stand-in preview)",
-   "area": "",
-   "affects": "Behind the scenes (security)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "",
-   "order": 53,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-2005",
-   "issue": "HOA-2005",
-   "title": "Clubhouse reservations and gate access logs stay readable by role after the amenities permission is taken; move read and server check to it",
-   "what": "Where: rules/firestore/19-amenities-pets-parking.rules:95,101; functions/index.js reservation check (by role)",
-   "area": "",
-   "affects": "Behind the scenes (security)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "In Review · HOA-2005",
-   "order": 54,
+   "stateLabel": "In Review · HOA-2002",
+   "order": 47,
    "source": "linear"
   },
   {
@@ -1317,7 +1229,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 55,
+   "order": 48,
    "source": "linear"
   },
   {
@@ -1330,7 +1242,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 56,
+   "order": 49,
    "source": "linear"
   },
   {
@@ -1343,7 +1255,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 57,
+   "order": 50,
    "source": "linear"
   },
   {
@@ -1356,7 +1268,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 58,
+   "order": 51,
    "source": "linear"
   },
   {
@@ -1369,7 +1281,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 59,
+   "order": 52,
    "source": "linear"
   },
   {
@@ -1382,7 +1294,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 60,
+   "order": 53,
    "source": "linear"
   },
   {
@@ -1395,7 +1307,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "In Review · HOA-2015",
-   "order": 61,
+   "order": 54,
    "source": "linear"
   },
   {
@@ -1408,7 +1320,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "In Review · HOA-2020",
-   "order": 62,
+   "order": 55,
    "source": "linear"
   },
   {
@@ -1421,7 +1333,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "In Review · HOA-2021",
-   "order": 63,
+   "order": 56,
    "source": "linear"
   },
   {
@@ -1434,7 +1346,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "In Review · HOA-2022",
-   "order": 64,
+   "order": 57,
    "source": "linear"
   },
   {
@@ -1447,7 +1359,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 65,
+   "order": 58,
    "source": "linear"
   },
   {
@@ -1460,7 +1372,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 66,
+   "order": 59,
    "source": "linear"
   },
   {
@@ -1473,7 +1385,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 67,
+   "order": 60,
    "source": "linear"
   },
   {
@@ -1486,20 +1398,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 68,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-2029",
-   "issue": "HOA-2029",
-   "title": "Violation history skips a write that only adds whole cents, so old violations join the whole cents fill (whole cents release 2, Whole cents release 2: move old…)",
-   "what": "Where: functions/areas/people/two-factor-sign-in-who-must-have-one.js:804 onViolationAuditWritten; functions/wholeCentsFill.js",
-   "area": "",
-   "affects": "Behind the scenes (security)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "In Review · HOA-2029",
-   "order": 69,
+   "order": 61,
    "source": "linear"
   },
   {
@@ -1511,8 +1410,8 @@
    "affects": "Behind the scenes",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "",
-   "order": 70,
+   "stateLabel": "In Review · HOA-2030",
+   "order": 62,
    "source": "linear"
   },
   {
@@ -1525,7 +1424,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 71,
+   "order": 63,
    "source": "linear"
   },
   {
@@ -1538,7 +1437,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 72,
+   "order": 64,
    "source": "linear"
   },
   {
@@ -1551,7 +1450,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 73,
+   "order": 65,
    "source": "linear"
   },
   {
@@ -1564,7 +1463,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 74,
+   "order": 66,
    "source": "linear"
   },
   {
@@ -1577,7 +1476,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 75,
+   "order": 67,
    "source": "linear"
   },
   {
@@ -1590,7 +1489,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 76,
+   "order": 68,
    "source": "linear"
   },
   {
@@ -1603,7 +1502,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 77,
+   "order": 69,
    "source": "linear"
   },
   {
@@ -1616,7 +1515,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 78,
+   "order": 70,
    "source": "linear"
   },
   {
@@ -1629,20 +1528,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 79,
-   "source": "linear"
-  },
-  {
-   "id": "HOA-2051",
-   "issue": "HOA-2051",
-   "title": "A homeowner can save a violation appeal directly, without the server's checks",
-   "what": "**Proven together:** One rules test run: a browser's direct save of an appeal record is refused for every role, and an appeal filed through the server still succeeds.",
-   "area": "",
-   "affects": "Behind the scenes (money, security)",
-   "severity": "normal",
-   "state": "open",
-   "stateLabel": "In Review · HOA-2051",
-   "order": 80,
+   "order": 71,
    "source": "linear"
   },
   {
@@ -1655,7 +1541,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 81,
+   "order": 72,
    "source": "linear"
   },
   {
@@ -1668,7 +1554,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 82,
+   "order": 73,
    "source": "linear"
   },
   {
@@ -1681,7 +1567,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 83,
+   "order": 74,
    "source": "linear"
   },
   {
@@ -1694,7 +1580,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 84,
+   "order": 75,
    "source": "linear"
   },
   {
@@ -1707,7 +1593,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 85,
+   "order": 76,
    "source": "linear"
   },
   {
@@ -1720,7 +1606,7 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
-   "order": 86,
+   "order": 77,
    "source": "linear"
   },
   {
@@ -1733,7 +1619,176 @@
    "severity": "normal",
    "state": "open",
    "stateLabel": "",
+   "order": 78,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2115",
+   "issue": "HOA-2115",
+   "title": "Treasurer report lists paid amenity bookings as at NMI, not in HOA HX",
+   "what": "**What happens.** The treasurer's Reports and reconciliation screen (/ledger/reports) lists every paid amenity booking as \"At NMI, not in HOA HX\", although HOA HX recorded it. Found on staging on Dec 23 (Cedar Hollow, December 2026): two clubhouse bookings by the test homeowner Jordan Pryce, $75 each (a $50 fee and a $25 deposit), NMI transactions 12949060082 and 12949182702.",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 79,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2116",
+   "issue": "HOA-2116",
+   "title": "Voided card payment with a fee reads refunded $40.00 of $41.40 on the treasurer report",
+   "what": "**What happens.** On the treasurer's Reports and reconciliation screen (/ledger/reports), a voided card payment that carried the card convenience fee reads \"$41.40, refunded $40.00 · Voided\", as if $1.40 was kept. A void cancels the whole charge, the fee included. The month's summary already counts the whole $41.40 as voided, so the row and the summary disagree. Found on staging on Dec 23 (Cedar Hollow): Rosa Delgado's $40.00 dues payment with the $1.40 fee, NMI transaction 12967259952, voided by the treasurer's request and the President's approval.",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 80,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2121",
+   "issue": "HOA-2121",
+   "title": "Previewing a notification template that uses a variable works",
+   "what": "Preview fails for a notification template that uses a variable, because the template's list of variables is not saved where the screen reads it.",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "In Review · HOA-2121",
+   "order": 81,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2122",
+   "issue": "HOA-2122",
+   "title": "The Treasurer's list of homes behind names every home",
+   "what": "The Treasurer's list of homes behind can say 'Home without an address', because the Treasurer cannot read the home records and the server does not send the address.",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "In Review · HOA-2122",
+   "order": 82,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2123",
+   "issue": "HOA-2123",
+   "title": "The community subscription page names the plan and its version correctly",
+   "what": "The community's subscription page shows the plan's internal key instead of its name, and the record's change count instead of the plan version. The billing history says 'a annual plan', and the community records file is named with an internal id. The review asks for the plan name to be looked up on older records; Jacob chose on 2026-12-23 to leave them as they are (the name fills in at the next plan change), so that change is not built.",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "In Review · HOA-2123",
+   "order": 83,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2124",
+   "issue": "HOA-2124",
+   "title": "The open home panel shows a saved edit at once",
+   "what": "After Edit property saves, the open home panel on the Properties page still shows the old details until it is closed and opened again.",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "In Review · HOA-2124",
+   "order": 84,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2125",
+   "issue": "HOA-2125",
+   "title": "The staff visitor log shows each entry's time, newest first",
+   "what": "On the staff visitor Access Log, entries the server wrote show a dash instead of a time, and the entries are not listed newest first. Checked on staging on 2026-12-23: all 14 log rows hold a proper date, so no data repair is needed there. Production was not read.",
+   "area": "",
+   "affects": "Behind the scenes (security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "In Review · HOA-2125",
+   "order": 85,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2126",
+   "issue": "HOA-2126",
+   "title": "An architectural decision names who decided in plain words",
+   "what": "Homeowners read 'Decided by architectural_committee' under an architectural decision: the role's internal key instead of words.",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "In Review · HOA-2126",
+   "order": 86,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2127",
+   "issue": "HOA-2127",
+   "title": "The export window keeps a reason typed while it loads",
+   "what": "The export window clears the reason a person typed when the file's details arrive a moment later.",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "In Review · HOA-2127",
    "order": 87,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2128",
+   "issue": "HOA-2128",
+   "title": "The Waiting for you rows do not overlap on a phone",
+   "what": "On a phone, the Waiting for you rows on Financials overlap, so the next row covers the button of the row above.",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "In Review · HOA-2128",
+   "order": 88,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2129",
+   "issue": "HOA-2129",
+   "title": "A removed resident no longer shows a green Active label",
+   "what": "A resident removed from the community still shows a green Active label in the residents list, while the counts call them inactive.",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "In Review · HOA-2129",
+   "order": 89,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2133",
+   "issue": "HOA-2133",
+   "title": "An authenticator-app account is told text messages are unavailable when sign-ins are slowed",
+   "what": "Found on staging, Dec 23: after several sign-ins in a row as an authenticator-app test account, the 'Enter your code' sheet said 'Text messages are temporarily unavailable. Use an authenticator app, or try again later.' The sign-in service answers auth/quota-exceeded on the authenticator path too, and the message table words that code only for texts. Waiting a few minutes let the account sign in.",
+   "area": "",
+   "affects": "Behind the scenes (security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "In Review · HOA-2133",
+   "order": 90,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2134",
+   "issue": "HOA-2134",
+   "title": "Two agents cannot change one landing group at the same time",
+   "what": "Two agents can run the land-group tool's add on the same group at the same moment, and nothing stops them. On 2026-12-23 it happened on the group small-fixes: each add read the group's record at its start and saved it whole at its end, so two issues another agent had added vanished from the record while their code stayed on the group branch. The pull request text and the after-merge step read that record. Checks of both agents also ran on a folder whose code changed under them, so some green results did not prove one fixed version. The tool cannot repair it: it refuses to add a branch whose co",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 91,
    "source": "linear"
   }
  ]
