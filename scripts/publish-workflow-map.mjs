@@ -4,7 +4,7 @@
  * at /workflow-map. The page is a single self-contained file; its data is
  * embedded by the HOAhx repo's scripts/build-workflow-map.cjs.
  *
- *   npm run publish:workflow-map -- --source ../hoahx/workflow-map.html
+ *   npm run publish:workflow-map -- --source ../hoahx/docs/generated-reports/workflow-map.html
  *   npm run publish:workflow-map -- --check        # verify only, write nothing
  *
  * Refuses to write if the page has no embedded data, links to files that are
@@ -16,7 +16,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
-const sourceArg = args.includes('--source') ? args[args.indexOf('--source') + 1] : '../hoahx/workflow-map.html';
+const sourceArg = args.includes('--source') ? args[args.indexOf('--source') + 1] : ['../hoahx/docs/generated-reports/workflow-map.html', '../hoahx/workflow-map.html'].find((p) => existsSync(resolve(root, p))) ?? '../hoahx/docs/generated-reports/workflow-map.html';
 const checkOnly = args.includes('--check');
 const source = resolve(root, sourceArg);
 const target = resolve(root, 'go-live/workflow-map/workflow-map.html');
