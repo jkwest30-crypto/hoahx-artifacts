@@ -1,14 +1,14 @@
 {
  "one_record": true,
- "at": "2026-12-29T23:05:25-07:00",
- "date": "2026-12-29",
- "source": "runs/2026-12-29/linear",
+ "at": "2027-01-01T23:04:43-07:00",
+ "date": "2027-01-01",
+ "source": "linear/export",
  "label": "Needs a person",
  "assignee": "jacob",
  "counts": {
   "todo": 27,
-  "bugs": 152,
-  "labelled_not_his": 17
+  "bugs": 161,
+  "labelled_not_his": 19
  },
  "labelled_not_his": [
   "HOA-2042",
@@ -23,11 +23,13 @@
   "HOA-2185",
   "HOA-2187",
   "HOA-2211",
+  "HOA-2297",
+  "HOA-2301",
+  "HOA-2316",
   "HOA-27",
   "HOA-608",
   "HOA-77",
-  "HOA-78",
-  "HOA-798"
+  "HOA-78"
  ],
  "todo": [
   {
@@ -1024,7 +1026,7 @@
    "affects": "Behind the scenes",
    "severity": "normal",
    "state": "open",
-   "stateLabel": "In Review · HOA-1912",
+   "stateLabel": "In Progress · HOA-1912",
    "order": 28,
    "source": "linear"
   },
@@ -2638,6 +2640,123 @@
    "state": "open",
    "stateLabel": "",
    "order": 152,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2284",
+   "issue": "HOA-2284",
+   "title": "Staff cannot save an internal note on a community's Super Admin page",
+   "what": "On a community's page for HOA HX staff (Super Admin, the Notes tab), \"Post Note\" does not save. The screen writes the note straight to the database, and the security rules refuse every direct write of these notes, on purpose. The note stays in the box, no message says why, and nothing is saved.",
+   "area": "",
+   "affects": "Behind the scenes (security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 153,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2289",
+   "issue": "HOA-2289",
+   "title": "Changing the authenticator app fails at the backup codes step and can leave no key that counts, on an account with a passkey",
+   "what": "**What happens:** on an account that also has a passkey, a person changes their authenticator app to a new key (My Account, Privacy & Security, Two-factor sign-in, Change). The new code is accepted, then the last step, \"Save your backup codes\", stops with \"Verify your two-factor sign-in before creating backup codes.\" and \"Your new method works, but we couldn't create your backup codes.\"",
+   "area": "",
+   "affects": "Behind the scenes (privacy, security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 154,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2290",
+   "issue": "HOA-2290",
+   "title": "AutoPay charges the full dues again when a hand payment has not settled",
+   "what": "What happens: a homeowner who pays dues by hand shortly before their AutoPay turn is charged the full dues again by AutoPay when the hand payment is approved but not yet settled. In a 50-home practice run on 2026-12-30, 3 of 4 such homes were charged $150 again: each owed $190, paid $300 and kept a $110 credit. The app raised a double-payment alert for each and refunded nothing. The fourth was right because its hand payment had settled. Pressing Pay while the AutoPay sale is in flight is refused correctly.",
+   "area": "",
+   "affects": "Behind the scenes (money, privacy)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 155,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2291",
+   "issue": "HOA-2291",
+   "title": "AutoPay does not count a dues charge the treasurer posted by hand, so a home that paid it can be charged again",
+   "what": "What happens: when a period's dues charge was added to a home's ledger by the treasurer (\"Add ledger entry\") and not by the posting job, AutoPay does not see it as the period's charge. It looks only for the posting job's own line. So it nets no credit against it, and a homeowner who already paid that charge by hand can be charged the full dues again by AutoPay. The late-fee job, the completeness check and the missed-period check already treat a charge posted by hand as the period's charge; AutoPay is the one reader that does not.",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 156,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2292",
+   "issue": "HOA-2292",
+   "title": "Merchant application: the encryption error reads \"There was an issue on our end\" and logs its reason",
+   "what": "On staging, signed in as [jake@hoahx.com](<mailto:jake@hoahx.com>) with Google, Jacob pressed Continue on the merchant application's part 4 (\"Signer and guarantor\", screen 1, \"Who is authorized to sign for the HOA?\") and got the red banner \"Sensitive information could not be protected right now. Try again in a few minutes.\"",
+   "area": "",
+   "affects": "Behind the scenes (money, security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 157,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2293",
+   "issue": "HOA-2293",
+   "title": "Setup wizard: Launch community and Go to Launch readiness send the President back to the start of setup",
+   "what": "**What Jacob saw (staging, HOA setup wizard):** on the last step he pressed Launch community. The page loaded and went back to the very beginning of setup. Clicking through every screen showed his answers were saved. At the end the button now read \"Go to Launch readiness\", and pressing it went back to the beginning again. He had left the online payments application on \"Finish later\" before launching.",
+   "area": "",
+   "affects": "Behind the scenes (security)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 158,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2304",
+   "issue": "HOA-2304",
+   "title": "Merchant application: an action named like 'constructor' fails as an internal error instead of a clean refusal",
+   "what": "**What happens:** the merchant application operations (the community's own and the staff review) check that the action is known by reading it from a list. A name every JavaScript object carries, such as 'constructor' or 'toString', passes that check, so the call fails inside with an internal error and an error log line, instead of the clean 'Unknown action' refusal.",
+   "area": "",
+   "affects": "Behind the scenes (money)",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 159,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2305",
+   "issue": "HOA-2305",
+   "title": "A person with a role in a community who then gets a home there is never shown the resident setup",
+   "what": "**What happens:** when Add resident or a home invitation gives a home to someone who already has a role in that community (a board member, the HOA Administrator), the resident setup for that home never opens. The role entry keeps its finished setup, and Add resident can write a second membership row instead of adding the resident role to the person's existing one. The person holds both relationships (D-012), but the home side is never set up.",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 160,
+   "source": "linear"
+  },
+  {
+   "id": "HOA-2311",
+   "issue": "HOA-2311",
+   "title": "Statement month lists use the device's clock, so a Treasurer can be offered a month the server refuses",
+   "what": "On the Treasurer's monthly statement (the Statement month list), the months offered come from the clock of the person's own device, but the server decides which months have started by the community's time (Mountain Time).",
+   "area": "",
+   "affects": "Behind the scenes",
+   "severity": "normal",
+   "state": "open",
+   "stateLabel": "",
+   "order": 161,
    "source": "linear"
   }
  ]
